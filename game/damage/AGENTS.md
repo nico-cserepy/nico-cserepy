@@ -1,28 +1,28 @@
-Damage is the number of points of [health](/game/health) that a character in a [game](/game) loses through an attack.
-
-# Dictionary
-
-In the dictionary, damage is [harm](https://en.wiktionary.org/wiki/damage), and this is the sense meant here. In a game, the harm is counted in points. The plural, *damages*, can also mean [compensation](https://dictionary.cambridge.org/dictionary/english/damage), which is money that somebody gets for a harm. This other sense is not meant.
+Damage is the [health](/game/health) that a character in a [game](/game) loses through an attack.
 
 # Etymology
 
-*Damage* came [through French from Latin](https://en.wiktionary.org/wiki/damage). The Latin word behind it meant *loss*.
+*Damage* came into English [from French](https://en.wiktionary.org/wiki/damage). It goes back to the Latin [*damnum*](https://en.wiktionary.org/wiki/damnum#Latin), which meant *loss*.
+
+# Dictionary
+
+In the dictionary, damage is [harm](https://en.wiktionary.org/wiki/damage). This is the sense meant here, and the harm is the loss of health. The plural *damages* can also mean [compensation](https://dictionary.cambridge.org/dictionary/english/damage), the money that somebody gets for a harm. This sense is not meant.
 
 # Usage
 
-Other people use the word as well, and not all of them mean a loss of health.
+Other people use the word in both senses, and even where they mean harm, it need not be a loss of health.
 
 ## Law
 
-In law, [damages](https://en.wikipedia.org/wiki/Damages) are a compensation for a harm. This is another meaning, because the money makes up for the harm and is not the harm itself.
+In law, [damages](https://en.wikipedia.org/wiki/Damages) are a compensation. This is the other sense, because the compensation is not the harm itself.
 
 ## Biology
 
-In biology, a break in the DNA is a kind of [DNA damage](https://en.wikipedia.org/wiki/DNA_damage_(naturally_occurring)). This is harm, too, but nobody counts it in points of health. So it is another meaning.
+In biology, [DNA damage](https://en.wikipedia.org/wiki/DNA_damage_(naturally_occurring)) can be a break in the DNA, the substance that carries the genes. This is harm, but no character in a game loses health through it.
 
 ## Game
 
-In [video games](https://en.wikipedia.org/wiki/Glossary_of_video_game_terms), damage takes away health. A poison, for example, does this. This is the meaning here.
+In video games, a [poison](https://en.wikipedia.org/wiki/Glossary_of_video_game_terms) can do damage to the health of a character. This is the meaning here.
 
 # Health
 
@@ -30,19 +30,21 @@ In [video games](https://en.wikipedia.org/wiki/Glossary_of_video_game_terms), da
 min(hit, remaining)
 ```
 
-The example is a [fight](/game/fight) with invented numbers. The [hero](/game/hero) is a mage, who casts spells, and the [enemy](/game/enemy) is a wolf. `hit` is the strength of the hit, here 10 points for a frost spell. `remaining` is the health that the wolf has before it, here 30. `min` takes the smaller number, so the damage is 10.
+The line says how much health a hit really takes away. In the example, a [hero](/game/hero) [casts](/game/cast) a frost [spell](/game/spell) at an [enemy](/game/enemy), here a wolf.
 
-## Shield
-
-A shield can catch a part of the hit. Then only the remainder counts as `hit`.
+`hit` is the strength of the hit, here 10 points. `remaining` is the health that the wolf still has, here 30 points. `min` takes the smaller of two numbers, so the damage is 10 points.
 
 ## Overkill
 
-If the hit is stronger than the remaining health, the excess is called overkill. It is not damage, because there is no health left that it could take. If the wolf had only 4 points left, the frost spell would do 4 damage, and the other 6 points would be overkill.
+If the hit is larger than the remaining health, the excess is called overkill. It is not damage, because nobody can lose more health than they have.
+
+## Shield
+
+A shield takes a part of the hit in place of the character. Then `hit` is only the remainder that gets through the shield.
 
 ## Both sides
 
-The line is the same for the hero and the enemy. Both have the same kind of character sheet, which is a list of what a character can do.
+The hero and the enemy have the same kind of character sheet, the list of what a character can do. So the line also holds when the enemy hits the hero. For both, it starts from a hit whose strength is already known.
 
 # Estimate
 
@@ -50,7 +52,7 @@ The line is the same for the hero and the enemy. Both have the same kind of char
 (blunt + burn + soft) * land
 ```
 
-The estimate says in advance how much damage a spell does on average. `blunt` is the direct damage, `burn` is the damage in ticks, and `soft` is the indirect damage. `land` is the chance that the spell hits. For the frost spell, `blunt` is 10, `burn` and `soft` are 0, and `land` is 1. So the estimate is 10.
+The estimate says beforehand how much damage a spell is expected to do. It adds up three kinds of damage and multiplies the sum by `land`, the chance that the spell hits.
 
 ## Blunt
 
@@ -58,7 +60,7 @@ The estimate says in advance how much damage a spell does on average. `blunt` is
 (hit + lift) * pierce
 ```
 
-Blunt damage comes directly from the hit, and armor can make it smaller. `hit` is again the 10 points of the frost spell. `lift` is what extra power adds to it, here 0. `pierce` is the share that gets past the armor, here 1. So the blunt damage is 10.
+`blunt` is the direct damage that is left after the [armor](/game/armor). `hit` is again the 10 points of the frost spell. `lift` is what extra power adds to them, here 0. `pierce` is the part that gets past the armor.
 
 ## Pierce
 
@@ -66,15 +68,15 @@ Blunt damage comes directly from the hit, and armor can make it smaller. `hit` i
 max(through, magical)
 ```
 
-`through` is the share of a hit that the armor lets pass. `magical` is 1 for frost, because armor does not hold back this spell. `max` takes the larger number, so the pierce is 1, whatever armor the wolf has.
+`through` is the part of a blow that the armor lets pass. `magical` is 1.0 for a frost spell, because the spell bypasses the armor. `max` takes the larger of two numbers, so `pierce` is 1.0. All 10 points get through.
 
 ## Burn
 
-Burn is damage that comes in ticks, which are small portions one after another. Only the ticks within the lifetime count, and the lifetime is how long the enemy still lasts. The frost spell has no burn.
+`burn` is the damage that comes afterwards in ticks, which are small portions. How many ticks there are depends on the lifetime of the target, the time that it still has to live. A spell that works in this way is called a [dot](/game/spell/dot). The frost spell has no ticks, so its `burn` is 0.
 
 ## Soft
 
-Soft damage is what a spell brings about indirectly. The spell can make extra blows possible, or it can take away some of the enemy's armor, so that other hits do more damage. The frost spell does neither.
+A spell can also take armor away from the target. `soft` is the extra damage that blows do because of this armor loss. The frost spell takes no armor away, so its `soft` is 0.
 
 ## Land
 
@@ -82,11 +84,15 @@ Soft damage is what a spell brings about indirectly. The spell can make extra bl
 1.0 - miss / 100.0
 ```
 
-The land is the hit chance. `miss` says in percent how often the spell misses, here 0, so the land is 1. If 5 of 100 frost spells missed, the land would be 0.95 and the estimate 9.5.
+`miss` is the chance, in percent, that the spell misses. Here it is 0, so `land` is 1.0, and the spell is certain to hit.
+
+## Frost spell
+
+With a `blunt` of 10, a `burn` of 0, a `soft` of 0 and a `land` of 1.0, the estimate for the frost spell is 10 points. What the spell really does is seen only in the [fight](/game/fight).
 
 # Log
 
-The log is the record of the fight. For each hit it says who the caster was, who the target was and which fight it belongs to. The estimate is a [prediction](/agents/prediction), and the log shows what really happened, so the two can be compared.
+The log is the record of the fight. It holds each hit once, together with the caster, the target and the fight to which the hit belongs.
 
 ## Spell number
 
@@ -94,11 +100,39 @@ The log is the record of the fight. For each hit it says who the caster was, who
 number == source
 ```
 
-This line says whether a hit in the log comes from a certain spell. `number` is the number of that spell, and `source` is the spell number that the log gives for the hit. The sign `==` asks whether the two are equal. The name is not enough, because two spells can have the same name and different numbers.
+In the game, each spell has a number of its own. `number` belongs to the spell that somebody asks about, and `source` belongs to the spell that the hit came from. The sign `==` asks whether the two are equal. If they are, the hit counts for this spell.
 
-## Frost spell
+## Same name
 
-The estimate of 10 is only about the frost spell. The mage also strikes the wolf a blow and shoots at it with a wand, a stick that shoots magic. Both are left out of the comparison. Each hit of the frost spell is counted once.
+Two spells can have the same name and different numbers. So the numbers are compared and not the names.
+
+## Exclusions
+
+For the damage of the frost spell, the hero's blows are excluded. So are the shots from a wand, a stick that shoots magic.
+
+## Comparison
+
+The estimate is a [prediction](/agents/prediction), an expectation that is written down before the outcome is known. Afterwards, it can be compared with the log. But the two do not always attribute the same damage to a spell.
+
+# Credit
+
+The credit is the damage that is attributed to a spell. It holds for one rank of the spell, which is a weaker or stronger version of it, and for one level of the caster.
+
+## Forecast
+
+The forecast is the estimate from before the fight. It also credits the spell with an indirect gain, which is damage that the spell makes possible but does not do itself.
+
+## Direct hits
+
+The log credits the spell only with its own direct hits and its own ticks.
+
+## Armor loss
+
+The difference shows when a spell takes armor away and the later blows do more damage. The forecast credits this extra damage to the spell as `soft`. In the log, it belongs to the blows.
+
+## Double count
+
+If somebody adds the indirect gain to the damage in the log, it is counted twice, because the later blows already contain it. In a correct total, each hit counts once.
 
 # Rate
 
@@ -106,16 +140,4 @@ The estimate of 10 is only about the frost spell. The mage also strikes the wolf
 total / span
 ```
 
-The rate is the damage per second. `total` is the mage's damage in the whole fight, here 30: 10 from the frost spell, 5 from the blow and 15 from the wand. `span` is how many seconds the fight lasts, here 6. So the rate is 5 points per second.
-
-# Credit
-
-The credit says which damage is counted for which spell. The log counts only the direct hits of a spell and its ticks. The forecast, which is the estimate from above, also counts the indirect gain.
-
-## Armor loss
-
-A spell can take away some of the enemy's armor, and then the later blows do more damage. The forecast counts this gain for the spell. In the log it is a part of the blows.
-
-## Double count
-
-The indirect gain must not be added to the damage in the log. The blows there already contain it, so the same damage would be counted twice.
+The rate is the damage per second. `total` is the damage of the whole fight, here 30 points, and `span` is its length in seconds, here 6. So the rate is 5 points per second.
