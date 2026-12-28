@@ -1,68 +1,66 @@
 A purse is all the coins that a [hero](/game/hero) in a [game](/game) has available to spend.
 
+# Etymology
+
+*Purse* goes back to the Old English [*purs*](https://en.wiktionary.org/wiki/purse), which meant a bag. The first sentence speaks of the coins and not of a bag, so the origin alone does not say what the word means here.
+
 # Dictionary
 
-In the dictionary, a purse can be [a small bag for money](https://en.wiktionary.org/wiki/purse). It can also be [funds or a prize](https://www.merriam-webster.com/dictionary/purse). Funds are the nearest sense, because here the word means the coins that are available. The bag and the prize are not meant.
+In the dictionary, a purse can be a [bag for money](https://en.wiktionary.org/wiki/purse). It can also be [funds, or a sum of money that is offered as a prize](https://www.merriam-webster.com/dictionary/purse). The funds come closest to the sense here, because what counts is the coins that are available. The bag and the prize are not meant.
 
 ## Budget
 
-A *budget* is easily confused with a purse. A budget is the spending that somebody plans, and a purse is what is really there.
-
-# Etymology
-
-*Purse* goes back to the Old English [*purs*](https://en.wiktionary.org/wiki/purse), which meant *bag*.
+*Budget* is a neighbor of the word. A budget is the spending that somebody plans, and a purse is what is really there. Not everybody who says *purse* means this.
 
 # Usage
 
-Other people use the word as well, and none of the three examples is about a hero's coins.
-
-## Fishing
-
-In fishing, a [purse seine](https://www.fisheries.noaa.gov/national/bycatch/fishing-gear-purse-seines) is a net that is pulled shut like a bag with a drawstring. This is another meaning, because it comes from the shape of the bag and not from the money.
-
 ## Racing
 
-In racing, the purse is the [prize money](https://en.wikipedia.org/wiki/Purse_distribution). This is money, too, but it is there to be won and not to be spent.
+In racing, the purse is the [prize money](https://en.wikipedia.org/wiki/Purse_distribution). This is another meaning, because the money is there to be won and not yet to be spent.
 
 ## Congress
 
-The [power of the purse](https://history.house.gov/institution/origins-development/power-of-the-purse) is the power of Congress to tax and to spend. This comes close to the meaning here, because it is about income and expenses. But the money belongs to a state and not to a hero.
+The American Congress has the [power of the purse](https://history.house.gov/Institution/Origins-Development/Power-of-the-Purse), which is the power to tax and to spend. This is close to the meaning here, but the money belongs to a state and not to a hero.
+
+## Fishing
+
+In fishing, a [purse seine](https://www.fisheries.noaa.gov/national/bycatch/fishing-gear-purse-seines) is a net that is pulled shut like a bag with a drawstring. This is another meaning, because only the shape of the bag is left and there is no money in it.
 
 # Coins
 
-The coins in the purse are the limit for what the hero can spend. In [leveling](/game/leveling), where the goal is the next level, they are counted in copper. The example is a hero in World of Warcraft Forever who has an empty purse and wants to buy food and water.
+The example is a hero in World of Warcraft, in the version called Forever. In [leveling](/game/leveling), the coins are counted in copper. The purse is the limit for what the hero can spend. How tight this limit is depends on the prices.
 
 # Vendor
 
-A vendor is a character who sells things for coins. This one sells food, called [Tough Jerky](https://zephras.com/forever/enUS/item/117), and water, called [Refreshing Spring Water](https://zephras.com/forever/enUS/item/159). Each comes in a stack of 5, and each stack costs 25 copper.
+A vendor is a seller in the game. The hero looks at two goods there. One is [Tough Jerky](https://zephras.com/forever/enUS/item/117), which is dried meat, and the other is [Refreshing Spring Water](https://zephras.com/forever/enUS/item/159).
 
-## Base price
+## Price
 
-The 25 copper are the base price, which is the price without a discount.
+Each of the two is sold in a stack of 5 pieces, and each stack costs 25 copper. This is the base price, without any discount. The purse in the example is still empty, so the coins have to come from somewhere.
 
 # Quest
 
-A [quest](/game/quest) is a task with a reward. The one in the example, [Wolves Across the Border](https://zephras.com/forever/enUS/quest/33), pays no coins. Instead, the hero chooses a thing as the reward, and one choice is a pair of shoes, the Soft Fur-lined Shoes.
+A [quest](/game/quest) is a task for a reward. The one in the example is [Wolves Across the Border](https://zephras.com/forever/enUS/quest/33). It brings no cash, but the hero can choose a reward, and one choice is the Soft Fur-lined Shoes.
 
 ## Shoes
 
-The hero can wear the shoes or sell them. In the example the hero sells them, and this brings 7 copper.
+The hero can wear the shoes or sell them. Only the sale brings coins, and it brings 7 copper. That is not enough for a stack, so the hero needs something else to sell.
 
 # Loot
 
-Loot is what the hero takes from a defeated [enemy](/game/enemy). Here the hero [fights](/game/fight) against [young wolves](https://wowcensus.io/forever/npc/young-wolf) and takes [broken fangs](https://zephras.com/forever/enUS/item/7073) from them. The sale of one fang brings 6 copper.
+Loot is what the hero takes from an [enemy](/game/enemy) after its defeat. Here the [fight](/game/fight) is against a [young wolf](https://wowcensus.io/forever/npc/young-wolf), and the loot is a [Broken Fang](https://zephras.com/forever/enUS/item/7073). The sale of one fang brings 6 copper.
 
-## Chance
-
-Loot depends on chance, so there is no guarantee that a wolf leaves a fang. The hero may have to defeat more wolves than the number of fangs that are needed.
-
-## Fangs
+## Exact price
 
 ```rust
 (price - shoes) / sale
 ```
 
-This line says how many fangs bring exactly the price of one stack, together with the shoes. `price` is the 25 copper for the stack, `shoes` is the 7 from the shoes, and `sale` is the 6 from one fang. So 18 copper are still missing, and the hero needs 3 fangs.
+This line says how many fangs the hero needs to have exactly the price of one stack. `price` is the 25 copper for the stack, `shoes` is the 7 copper for the shoes, and `sale` is the 6 copper for one fang. The result is 3 fangs.
+
+## Chance
+
+Whether a wolf leaves a fang is a matter of chance, and there is no guarantee. So three defeated wolves need not bring three fangs. The example goes on with a hero who has them.
 
 # Balance
 
@@ -70,7 +68,11 @@ This line says how many fangs bring exactly the price of one stack, together wit
 previous + income - expense
 ```
 
-The balance is how many coins are in the purse after the hero has earned and spent some. `previous` is what was there before, here 0.
+The balance is what the purse holds after the coins have come in and gone out. The line needs three amounts, all of them in copper.
+
+## Previous
+
+`previous` is what the purse held before, which is 0 copper here. What is left at the end is carried to the next level, so the purse need not be empty there.
 
 ## Income
 
@@ -78,7 +80,7 @@ The balance is how many coins are in the purse after the hero has earned and spe
 fangs * sale + shoes
 ```
 
-The income is what the hero earns. The 3 fangs bring 18 copper and the shoes bring 7, so the income is 25.
+`income` is what the sales bring. With 3 fangs at 6 copper and the shoes at 7 copper, it is 25 copper.
 
 ## Expense
 
@@ -86,15 +88,11 @@ The income is what the hero earns. The 3 fangs bring 18 copper and the shoes bri
 stacks * price
 ```
 
-The expense is what the hero pays. `stacks` is the number of stacks, and `price` is the 25 copper for each.
+`expense` is what the purchase costs. `stacks` is how many stacks the hero attempts to buy. For either the jerky or the water, it is one stack and 25 copper. For both, it is two stacks and 50 copper.
 
 ## Attempt
 
-At first the expense is only an attempt, which the hero calculates before the payment. If the hero takes either the food or the water, `stacks` is 1 and the expense is 25, so the balance is 0. If the hero takes both, `stacks` is 2 and the expense is 50, so the balance is 25 below zero.
-
-## Next level
-
-The coins that are left carry over to the next level. There they are the new `previous`.
+With one stack, the balance is 0 copper. With both stacks, it is minus 25 copper. An attempt can be calculated in either case, but this does not mean that the hero can pay.
 
 # Payment
 
@@ -102,23 +100,19 @@ The coins that are left carry over to the next level. There they are the new `pr
 balance >= 0.0
 ```
 
-The hero can pay if this line is true. The sign `>=` means “at least”, so the purse may be empty afterwards, but the balance may not fall below zero.
+This line says whether the payment is possible. The sign `>=` means “at least”, so a balance of exactly zero is enough. The expense in it is only an attempt, because the question comes before the coins are gone.
 
-## Either purchase
+## Either or both
 
-The hero can pay for the food or for the water. In both cases the balance is 0, so the answer is yes.
+The hero can buy either the jerky or the water. For both, there is a shortfall of 25 copper.
 
-## Both
+## Each purchase
 
-The hero cannot pay for both. There is a shortfall of 25 copper, which is the price of a whole stack.
-
-## No credit
-
-The line has to be true after each purchase and not only at the end. Nobody gives the hero credit, so coins that come in later do not help now.
+The line has to be true for each purchase. There is no credit, so the hero cannot spend coins now that will only come in later.
 
 ## Other purchases
 
-Other purchases are paid from the same purse. A smith takes coins for a [repair](/game/repair), and a trainer takes them for a new rank of a [spell](/game/spell), which is a stronger form of it. What the hero spends on one of these is missing for the others.
+The same purse also pays for other things. The smith takes coins for a [repair](/game/repair), and the trainer takes them for a new rank of a [spell](/game/spell), which is another version of it. The balance shows what is possible, but not which purchase is the better one.
 
 # Extra coin
 
@@ -126,24 +120,28 @@ Other purchases are paid from the same purse. A smith takes coins for a [repair]
 shorter / extra
 ```
 
-Sometimes one of two purchases costs more than the other. This line says how many seconds each extra coin saves. `shorter` is how many seconds the more expensive purchase saves compared with the alternative, which is the cheaper one. `extra` is the difference between the two prices, and it has to be above zero.
+This line compares two purchases with different prices. It says how many seconds the hero saves for each extra coin. `shorter` is the number of seconds that the dearer purchase saves compared with the alternative. Such a saving is called [worth](/game/worth). `extra` is the difference between the two prices, and it has to be above zero.
 
 ## Equal prices
 
-The food and the water cost the same, so `extra` would be 0. Nobody can divide by zero, so the line does not apply to them. Then only the seconds are compared.
+If both prices are equal, there is no extra coin, and nothing can be divided by zero. This is the case with the jerky and the water, so the line does not apply to them.
 
-## Unused surplus
+## Surplus
 
-A surplus is what is left over after a purchase. As long as it is not used, it saves no time.
+Coins that stay unused save no time. This changes when the hero keeps them for a larger purchase.
 
 # Horse
 
-A horse is a large purchase that the hero has to save for. At level 40, the hero can take the riding lesson, called [Apprentice Riding](https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options). It costs 100 gold, and for a human hero the first horse is included. A horse in an extra colour costs 20 gold.
+A horse is such a purchase. The hero can ride one from level 40 and needs a lesson for it.
+
+## Lesson
+
+The lesson is called [Apprentice Riding](https://www.method.gg/wow-forever/how-to-get-a-mount-in-wow-forever-cost-requirement-and-mount-options) and costs 100 gold. Gold is another coin of the game. For a human hero, the first horse is included in the lesson. An extra horse in another colour costs 20 gold.
 
 ## Savings
 
-The savings for the lesson come from purchases that the hero skips. Whatever is not bought on the way stays in the purse.
+Every purchase that the hero skips leaves coins for the lesson. But a skipped purchase can also be one that would have saved time.
 
 ## Plan
 
-A plan contains all the purchases on the way and not only the horse. It is affordable if the hero can pay for each of them when its turn comes. Among the affordable plans, the hero takes the one with the fastest leveling.
+So the plan for the horse contains all the purchases on the way and not only the lesson. Of the plans that the purse can pay for, the hero takes the one with the fastest leveling.
