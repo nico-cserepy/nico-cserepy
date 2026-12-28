@@ -1,66 +1,84 @@
-A repository is a collection of files whose versions [Git](/git) records together.
-
-# Dictionary
-
-In the dictionary, a repository can be a [store for files](https://en.wiktionary.org/wiki/repository). This is the sense chosen here, and the store is kept by Git, a program that records versions. The word can also mean a [container](https://www.merriam-webster.com/dictionary/repository) in which things are kept. This sense is not meant.
-
-The word with the nearest sense is *project*. A project is a [plan](https://www.merriam-webster.com/dictionary/project), so it is something that people want to do. The repository holds the files that belong to it.
+A repository is a folder whose versions [Git](/git) records.
 
 # Etymology
 
-*Repository* goes back to a [Latin word for a store](https://en.wiktionary.org/wiki/repository).
+*Repository* goes back to the Latin [*repositorium*](https://en.wiktionary.org/wiki/repositorium#Latin), which could mean a *cabinet*. Today the word need not stand for a piece of furniture.
+
+# Dictionary
+
+In the dictionary, a repository can be a [store for files](https://en.wiktionary.org/wiki/repository). This is the sense chosen here, and the first sentence narrows it down: Git records the versions of the files. A repository can also be a [container](https://www.merriam-webster.com/dictionary/repository) for things of any kind, which is not meant.
+
+The word with the nearest sense is *project*. A project is a [plan](https://www.merriam-webster.com/dictionary/project), and a repository is the place where the files for it can lie.
 
 # Usage
 
-Other people use the word as well, and not all of them mean files that Git records.
-
-## Git
-
-The root is the top folder of a repository. With the command [`git ls-tree`](https://git-scm.com/docs/git-ls-tree), Git lists what a recorded folder contains, for example the root. This is the meaning here, too.
-
-## Registry
-
-A [registry](/git/registry) is a store on the web from which others fetch files. Docker Hub is a registry for images, and an image is a program packed together with what it needs. There a repository is a [collection of images](https://docs.docker.com/docker-hub/repos).
+Other people keep different things in a repository.
 
 ## University
 
-A university can keep its papers in a repository. The OAI has a [protocol](/web/protocol), a set of rules for messages, with which a program can [ask such a repository](https://www.openarchives.org/OAI/openarchivesprotocol.html) for descriptions of the papers. This repository is a service on the web and need not have anything to do with Git.
+A university can keep its papers in a repository. For such stores there are [common rules](https://www.openarchives.org/OAI/openarchivesprotocol.html). This is a store, too, but the word says nothing there about versions that Git records.
+
+## Registry
+
+Docker Hub is a [registry](/git/registry), a store on the web from which others fetch files. A repository there [holds images](https://docs.docker.com/docker-hub/repos). An image is a program packed together with what it needs, so this is another meaning.
+
+## Git
+
+In Git, the word has the meaning chosen here. The topmost folder of a repository is called the root, and the command `git ls-tree` can [list what is in it](https://git-scm.com/docs/git-ls-tree).
 
 # Example
 
-The example is this dictionary, which lies in a repository. Each word has a folder, and the names in the folder explain the word. The folder `agents/check`, for instance, belongs to the word [check](/agents/check), which is a row of questions that a computer answers about a proposed change.
+The example is a repository that contains a dictionary, such as this one. Each word has a folder of its own, and an [agent](/agents) works on the texts for its [principal](/agents/principal).
 
-# Entrance
+One of the folders is `agents/check`. It explains the word [check](/agents/check), which is an inspection of a [proposal](/agents/proposal). A proposal is a text that the agent offers and that the principal can accept or refuse.
 
-The entrance is what somebody sees first when they open the repository. It consists of the files and folders that are there now.
+# Contract
 
-## Root
+The contract is what the principal has accepted and what the agents keep to. It is the whole tree, which means all the folders and files, and not only the text about one word.
 
-At the root, a visitor sees only [names](/language/name), such as `agents`, `git` and `web`. So each name has to suggest by itself what lies in the folder.
+## Checkout
+
+A checkout is a copy of the files in which an agent works. A plain checkout is enough for reading the contract. No plugin is needed, which would be an addition to a program.
+
+## Draft
+
+A checkout can also contain a draft, which is a text that the principal has not accepted yet. A comparison with the accepted version shows where the two differ.
 
 ## Guide
 
-The guide is a text at the root. It gives the purpose of the repository and says in which order to read the rest. In this dictionary, it is the `AGENTS.md` in the top folder.
+The guide is a text in the root. It contains a [link](/web/link) to the dictionary, so an agent can look up there what a word in the contract means. The guide also belongs to what somebody finds first.
+
+# Entrance
+
+The entrance is what somebody finds when they open the repository. These are the files of the current version.
+
+## Removed file
+
+A [commit](/git/commit) is one recorded version. It can remove a file, and then the file is no longer at the entrance.
 
 ## History
 
-A commit is one recorded version of the whole repository, and the history is made of all the commits so far. A commit can remove a file. The deleted file is then no longer at the entrance, but it is still in the history. So if a file is absent, the history can show whether it was deleted.
-
-# Stranger
-
-A stranger is a [reader](/language/reader) who does not know the repository yet. Here it is a fresh [agent](/agents), a program that does something for somebody and has seen nothing of the earlier work. Its answers show whether the entrance can be understood without help.
+The history consists of all the recorded versions, and a deleted file is still in it. So if a file is absent, the agent can look for it there. The history shows what was in the repository, but what the repository is for has to be said elsewhere.
 
 ## Purpose
 
-The stranger sees only the root and says what the repository is for. If the answer is wrong, the root does not show the purpose clearly enough.
+The guide says what the purpose of the repository is. It also says in which order the files should be read.
 
-## Wrong folder
+## Names
 
-The stranger gets only the names at the root and says in which folder it would look for a certain word. If it chooses the wrong folder, the names are misleading, and a folder is renamed.
+The root also shows the [names](/language/name) of the top folders. In the example, one of them is `agents`, and the folder `check` lies inside it. How much these names say can be tried out with somebody who knows nothing else.
 
-## Proposed name
+# Stranger
 
-Before a new name is added, it is shown to a stranger as a proposed name. So a misleading name is noticed before it is in the repository.
+A stranger is somebody who does not know the repository yet. They see only the names in the root, and from these alone they say what its purpose is.
+
+## Fresh agent
+
+A fresh agent knows nothing of the earlier work, so it can be the stranger. In the example, it is asked where the word *check* is explained. If it chooses the wrong folder, the folder needs a better name and is renamed.
+
+## New folder
+
+Before a folder is added, its proposed name is tried out in the same way. The answer of a stranger can be right in one part and wrong in another.
 
 # Score
 
@@ -68,76 +86,56 @@ Before a new name is added, it is shown to a stranger as a proposed name. So a m
 (said - contradicted) / meant
 ```
 
-This [statement](/language/statement) says how well a reader has understood the repository. The reader looks at it and then says what it means. This is compared with what it was supposed to mean.
+This [statement](/language/statement) says how much of what the principal meant has reached a [reader](/language/reader), here the stranger. The sign `/` stands for a division.
 
 ## Meant
 
-The [principal](/agents/principal) is the person who decides about the repository. They write down what a reader should understand, as a list of claims. One claim could be that each word has a folder. `meant` is the number of these claims. It has to be positive, because nobody can divide by zero.
+`meant` is the number of claims that the principal wants to convey. A claim is a single thing that somebody says, for example that each folder stands for one word. There has to be at least one claim, because nothing can be divided by zero.
 
 ## Said
 
-`said` is the number of claims that the reader's answer matches. The answer need not use the same words, as long as it says the same thing.
+`said` is the number of matches, which are the claims that also appear in the reader's answer.
 
 ## Contradicted
 
-`contradicted` is the number of claims of which the reader says the opposite, for example that several words share one folder. A claim that the reader leaves out only adds nothing, but an opposite takes something away. So a mistake costs more than silence.
+`contradicted` is the number of opposites, which are the claims that the reader turns into their contrary. Each of them takes away as much as one match adds.
 
 ## Result
 
-If the answer matches every claim and contradicts none, the result is 1. If it contains more opposites than matches, the result is below zero.
+If the reader has said every claim and contradicted none, the score is 1. The more is missing or contradicted, the lower it is.
 
 ## Several readers
 
-One reader can misunderstand something by chance. So several readers look at the same repository, and their scores are compared. If all of them are low, the cause is probably the repository and not the reader.
-
-# Contract
-
-The contract is the agreement that everybody who works in the repository keeps to. It is the whole tree, which means all the folders and files of the accepted version, and not only the guide.
-
-## Checkout
-
-A checkout is one version of the repository, laid out as ordinary files on a computer. A plain checkout is enough for reading the contract. Nobody needs a plugin for it, which is an addition to a program.
-
-## Draft
-
-A checkout can also contain a draft, which has not been accepted yet. A comparison with the accepted version shows where the two differ. What is only in the draft is not part of the contract.
-
-## Link
-
-The guide at the root has a link to the dictionary. There an agent can look up what the words in the contract mean.
+Several readers can answer separately, and then their scores are compared. But a score only measures and corrects nothing.
 
 # Repair
 
-In a repair, an agent compares the repository with the accepted contract and suggests how to correct a difference.
+A repair is a change with which an agent corrects something in the repository, for example the name of a folder. It is compared with the accepted contract, so the principal can see what would be different.
 
 ## Missing license
 
-A [license](/git/license) is a permission that says what others may do with a work. If the contract names a license but the repository does not contain it, the agent makes a proposal, which is a change that waits for the principal's decision.
-
-## Unspecified license
-
-If the contract does not say which license is meant, the agent changes nothing. Otherwise it would have to guess, and the choice is the principal's.
+A [license](/git/license) is a permission that says what others may do with a work. If the repository has none, the agent can offer one in a proposal. As long as it is not specified which license is wanted, the agent changes nothing.
 
 ## Merge
 
-A merge takes the proposal into the accepted version. This step is the principal's. Until then, the repair is only a suggestion.
+The merge is the step with which the principal accepts the repair. From then on, it belongs to the version that every reader finds.
 
 # Readers
 
-Access to a repository is shared: whoever may read it can read all its folders. So a single folder cannot be hidden from some of the readers.
+The readers of a repository share one access. Whoever may read it can read all the folders, and no single folder is kept from them.
 
 ## Different audience
 
-An audience is the group of people for whom something is meant. Files for a different audience need a separate repository. For example, drafts that only the principal and the agents should see do not lie in the same repository as the published texts.
+If a text is meant for a different audience, it belongs in a separate repository.
 
 ## Different rules
 
-Files to which different rules apply also need a separate repository. Then everybody who opens one of the repositories finds only the rules that apply there.
+The same is true if different rules apply to some of the readers. In both cases, the separate repository may not exist yet.
 
 # Creation
 
-A new repository is created by the principal. An agent does not create one.
+A new repository is created by the principal. An agent does not create one, even if its work needs one.
 
-## Missing repository
+## Request
 
-If an agent needs a repository that does not exist, it sends the principal a request. It does not make a repository of its own in the meantime.
+If a repository is missing, the agent sends the principal a request. The principal then decides whether to create it.
