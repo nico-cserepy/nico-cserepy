@@ -1,95 +1,209 @@
-A proposal is a complete [page](/web/page) about one word that an [agent](/agents) offers to its [principal](/agents/principal), who answers with yes or no.
-
-# Dictionary
-
-In the dictionary, a proposal can be an offer, as [Merriam-Webster](https://www.merriam-webster.com/dictionary/proposal) and [Wiktionary](https://en.wiktionary.org/wiki/proposal) explain. This is the sense chosen here. A proposal can also be a [plan](https://en.wiktionary.org/wiki/proposal), which is not meant.
-
-The word with the nearest sense is *suggestion*. A suggestion can be a mere [idea](https://www.merriam-webster.com/dictionary/suggestion), but a proposal here is a finished page. An order is something else, because it leaves no choice. So is a report, because it asks for no decision.
+A proposal is a complete [page](/web/page) about one word that an [agent](/agents) offers to its [principal](/agents/principal) for a yes or no.
 
 # Etymology
 
-*Proposal* is made from the verb *propose* and the [suffix](https://en.wiktionary.org/wiki/proposal) *-al*. *Propose* goes back to a word for the [placement](https://en.wiktionary.org/wiki/propose) of a thing.
+*Proposal* goes back to the Latin [*propono*](https://en.wiktionary.org/wiki/propono#Latin), which means *to set forth*. The end of the word is a [suffix](https://en.wiktionary.org/wiki/proposal), a piece that is added to a word to make a new one.
+
+# Dictionary
+
+In the dictionary, a proposal can be an [offer](https://www.merriam-webster.com/dictionary/proposal) or [something that is offered](https://en.wiktionary.org/wiki/proposal). This is the sense chosen here. It can also be a [plan](https://en.wiktionary.org/wiki/proposal), which is not meant.
+
+The word with the nearest sense is *suggestion*. A suggestion can be a mere [idea](https://www.merriam-webster.com/dictionary/suggestion), but a proposal here is a complete page.
+
+Two other words are further away. A report asks for no decision, and an order leaves no choice. A proposal asks for a decision and leaves the choice open.
 
 # Usage
 
-Other people use the word as well, and not all of them offer a page about a word.
-
-## Git
-
-[Git](/git) is a program that records versions. On GitHub, a website for such versions, a change is proposed in a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). A proposal here has this form, too, but a pull request elsewhere can contain any change.
+Other people make offers, too, but what they offer is not a page about a word.
 
 ## Purchase
 
-When a government makes a purchase, a proposal is the [bid of a seller](https://www.acquisition.gov/far/15.203). This is an offer, too, but it is about a purchase and not about a word.
+In the rules for purchases by the government of the United States, a proposal is a [bid](https://www.acquisition.gov/far/15.203), the offer of somebody who wants to sell something.
 
 ## Python
 
-[Python](/computer/python) is a programming language. There a proposal describes a [new feature](https://peps.python.org/pep-0001) of the language. It also waits for a decision, but it is not about the meaning of a word.
+[Python](/computer/python) is a programming language. There a proposal can be about a new [feature](https://peps.python.org/pep-0001), which is something that the language is to be able to do.
+
+## Git
+
+[Git](/git) is a program that records versions, and GitHub is a website for projects recorded with it. There somebody proposes a change with a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). This is the form that a proposal has here, too, but what it offers is narrower.
 
 # Offer
 
-The example is the folder `game/interrupt`. An [interrupt](/game/interrupt) is an action with which a [hero](/game/hero) stops the [spell](/game/spell) of an [enemy](/game/enemy). The agent offers the principal the page about this one word.
+In the typical case, an agent works on a dictionary in which each word is a folder. The example is the folder `game/interrupt`. An [interrupt](/game/interrupt) is an action in a [game](/game) with which a [hero](/game/hero) stops the [spell](/game/spell) of an [enemy](/game/enemy).
 
-The page is complete, so the principal sees everything that a yes would accept. They need to answer only yes or no. A private detail does not belong in the offer.
+## One word
+
+The agent offers a page about this one word and about no other.
+
+## Complete page
+
+The page is complete. The principal gets the text itself and not only an outline of it.
+
+## Private detail
+
+The offer contains no private detail, even if one was mentioned in the conversation.
+
+## Yes or no
+
+The principal answers with yes or no. For either answer, it helps to know what the page is good for.
+
+# Reason
+
+The reason says why the dictionary should have the page.
+
+## Page
+
+For the page as a whole, the reason names the general aim. In the example, the aim is that every agent means the same thing by an interrupt.
+
+## Agent
+
+The reason also says which action of an agent will change. For example, an agent that has read the page no longer counts a stun as an interrupt. A stun stops all the actions of an enemy.
+
+## Mistake
+
+A changed action can prevent a mistake. After an interrupt, the enemy cannot use spells of the same kind for some time. After a stun, it can. An agent that confuses the two would give the hero wrong advice.
+
+## Earlier rule
+
+Sometimes there is already a rule about the same thing. If the page is a replacement for it, the reason says so.
+
+## Private motive
+
+The principal can also have a private motive for wanting the page. It stays in the conversation, so the page has to be written without it.
+
+# Attempt
+
+An attempt is one version of the page. The first one need not be the last.
+
+## Fresh writer
+
+Each attempt is made by a fresh writer. This is an agent that writes the text from the [names](/language/name) in the folder and does not know the conversation.
+
+## Commit
+
+Each attempt is recorded as a [commit](/git/commit), which is one version of the whole folder. What the principal needs is a single place where the page can be read.
 
 # Pull request
+
+This place is the pull request. It has a title, a description and a view of the changes.
+
+## Title
+
+The title is the path of the folder. In the example, it is `game/interrupt`.
+
+## Description
+
+The [description](/git/description) contains the whole text of the page, so the principal can read all of it there.
 
 ```rust
 description == text(files)
 ```
 
-A pull request shows the proposal on GitHub. Its title is the path of the folder, here `game/interrupt`, and its description contains the whole text. The line says whether this description is equal to the text in the files. If it is true, the principal reads exactly the text that the merge would accept.
+This [statement](/language/statement) is a line in the programming language Rust. `text(files)` is the text in the files of the proposal, and `==` means “is the same as”. If the line is false, the principal would be reading something other than what is offered.
 
 ## Diff
 
-The diff shows what the proposal changes, and it leaves nothing out. An old paragraph is red and a new one is green. If the paragraph about the enemy's spell is rewritten, the principal sees both versions of it.
+A diff shows what is different between two versions. It has no omission, so every change can be seen in it.
 
-# Reason
+## Old paragraph
 
-The reason says what the page is good for. It can be a mistake that the page prevents, an action that an agent will do differently, or an earlier rule that the page replaces. In the example, the mistake would be to call every blow against an enemy an interrupt.
+A paragraph of the earlier text that is to go is red.
 
-The page states only the general aim. A private motive stays in the conversation.
+## New paragraph
+
+A paragraph that is to be added is green. The colors show what would change, but not whether the new text is good.
 
 # Reader
 
-A [reader](/language/reader) has to learn two things from the proposal: what the word means and what consequence the merge has. In the example, these are what an interrupt is and that this meaning is valid after the merge.
+To find that out, somebody has to examine the page. The [reader](/language/reader) who decides is the principal, but others can look at it first.
+
+## Check
+
+A [check](/agents/check) is a row of questions about the proposal that a computer answers. It can find a missing heading, for example when the folder has the name `kick` and the text says nothing about a kick.
+
+## Meaning
+
+The check does not judge the meaning. A reader has to understand the page and ask whether it says what the principal means by the word.
 
 ## Fresh agent
 
-A fresh agent knows only the page and nothing of the conversation. If it cannot tell from the page what the hero does to the enemy, a part is missing. Then the page needs a revision.
+A fresh agent gets only the page and nothing else. If it can say afterwards what an interrupt is, it has learned this from the page and not from the conversation.
 
-## Missing heading
+## Missing part
 
-The [check](/agents/check) is a program that compares the page with its folder. It finds a missing heading before the principal reads the page.
+If a reader notices that a part is missing, the page needs a revision. This leads to a new attempt.
+
+## Merge
+
+The merge is the step with which the principal accepts the page. Before it, they should know its consequence, which is what will be different afterwards.
 
 # Decision
 
-The decision is the principal's. An open pull request creates no obligation. A closure without a merge is no acceptance, so a closed offer has to be submitted again before it can be accepted.
+The proposal puts a question to the principal: should this page be in the dictionary?
 
-## Correction
+## Open request
 
-A correction to the same question stays in the same proposal. For example, the sentence about the hero may be unclear. Then the agent has it written again and does not open a second pull request.
+As long as the request is open, the principal has no obligation. They need not say yes, and they need not answer at once.
+
+## Same question
+
+A correction can come while the request is open. If the question is still the same, the correction belongs to the same proposal.
 
 ## Separate choice
 
-A separate choice gets a separate proposal. What an interrupt is and what an enemy is are independent of each other, so each gets its own vote. In a single proposal, the principal could not say yes to one and no to the other.
+A separate choice needs a separate proposal. In the example, this would be a page about the stun.
+
+## Independent choice
+
+Two choices are independent if the principal can say yes to one and no to the other. Each of them gets a separate vote, so that a single yes does not have to cover both.
+
+## Closure
+
+The principal can also close the proposal without a merge. A closure is no acceptance.
+
+## Closed offer
+
+If a closed offer is to be accepted after all, it needs a resubmission, which means that the agent offers it again. The principal then has an offer before them to which they can say yes.
 
 # Acceptance
 
-An acceptance takes the offer unchanged. The law of contracts has the same idea in the [mirror image rule](https://www.law.cornell.edu/wex/mirror_image_rule). If a single word of the page changes, a new decision is needed. A yes to “stops a spell” is not a yes to “delays a spell”.
+An acceptance is a yes to the offer as it stands.
 
-# Attempt
+## Unchanged offer
 
-Each attempt at the page is a commit, which is one recorded version. It is written by a fresh writer, an agent that knows the names in the folder but not the conversation. So the proposal for `game/interrupt` can contain several commits, one for each attempt.
+In the law of contracts, an acceptance has to [match the offer exactly](https://www.law.cornell.edu/wex/mirror_image_rule). This is called the mirror image rule. Here, too, the yes is for the unchanged page.
+
+## Changed word
+
+A single changed word is enough to require a new decision. If the page first says that an interrupt *stops* a spell and then that it *delays* one, the yes to the first page is no yes to the second.
 
 # Merge
 
-The merge is the principal's yes, and only the principal gives it. It makes the text valid: from then on, *interrupt* means here what the page says.
+A yes in words is not yet the merge.
+
+## Principal
+
+The merge belongs to the principal. The agent makes the offer and leaves this step to them.
+
+## Validity
+
+With the merge, the page becomes valid. Until then, it is only an offer.
 
 ## Publication
 
-A branch is a name for the newest version in a line of work. A merge into the public branch is also a [publication](/web/publication), which makes the page open to everybody. A merge into a private branch publishes nothing.
+The merge can also be a [publication](/web/publication), which opens the page to everybody. Whether it is one depends on the branch, a line of work with a name, into which the page is merged.
+
+## Publication scope
+
+The publication covers what is merged into the public branch, and nothing beyond it.
+
+## Private branch
+
+A merge into a private branch is no publication. The page is accepted there, but it is not opened to everybody.
 
 # Other effect
 
-An [effect](/agents/effect) is a step that needs the principal's yes. Apart from the publication, the merge approves none. If the page about the interrupt also named a program to install, the merge would accept only the text. For the installation, the agent would need a separate consent.
+An [effect](/agents/effect) is a step for which the agent needs the principal's yes. The publication is one, and a page can speak of others, such as the installation of a program.
+
+The merge is no approval of such a step. The principal has accepted what the page says, and the step itself needs their separate consent.
