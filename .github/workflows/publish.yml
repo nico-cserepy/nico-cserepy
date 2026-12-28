@@ -1,0 +1,33 @@
+name: publish
+on:
+  push:
+    branches: [public]
+permissions:
+  contents: read
+concurrency: publish
+jobs:
+  copy:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: publication
+    steps:
+      - name: fetch
+        run: git clone --bare --single-branch --branch public "https://x:$TOKEN@github.com/$GITHUB_REPOSITORY" words
+        env:
+          TOKEN: ${{ github.token }}
+      - name: compare
+        run: test "$(git -C words log --min-parents=1 --format='%al %cl' public | sort -u)" = "$MERGE"
+        env:
+          MERGE: ${{ github.repository_owner_id }}+${{ github.repository_owner }} noreply
+      - name: count
+        run: test "$(git -C words rev-list --count --max-parents=0 public)" = 1
+      - name: unlock
+        run: umask 077; echo "$KEY" > key; echo "$HOST" > host
+        env:
+          KEY: ${{ secrets.KEY }}
+          HOST: github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl
+      - name: push
+        run: git -C words push "ssh://github.com/$GITHUB_REPOSITORY_OWNER/$GITHUB_REPOSITORY_OWNER" public:main
+        env:
+          GIT_SSH_COMMAND: ssh -l git -i ../key -o IdentitiesOnly=yes -o UserKnownHostsFile=../host
