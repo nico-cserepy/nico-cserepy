@@ -1,32 +1,32 @@
-Prey is an [enemy](/game/enemy) in a [game](/game) that the [hero](/game/hero) can attack and that is alone, of ordinary strength, not above the hero's level and at most two levels below it.
-
-# Dictionary
-
-In the dictionary, prey is first of all [an animal that a predator takes as food](https://www.merriam-webster.com/dictionary/prey). It can also be [a quarry or a victim](https://en.wiktionary.org/wiki/prey). A quarry is what somebody hunts, and a victim is somebody who is harmed. The first sense is the nearest one here, but the hero wants experience and not food.
-
-## Neighbor
-
-*Target* is a neighbor of the word. A target is whatever somebody aims at. A hero can aim at any enemy, even at one that is not prey.
+Prey is an [enemy](/game/enemy) in a [game](/game) that the [hero](/game/hero) chooses before the first blow: the hero can attack it, it is alone and of the ordinary kind, and its level is neither too high nor too low for the hero.
 
 # Etymology
 
-*Prey* goes back to the Latin [*praeda*](https://en.wiktionary.org/wiki/prey#Etymology_1), which meant *booty*, the things that somebody takes from others by force.
+*Prey* goes back to the Latin [*praeda*](https://en.wiktionary.org/wiki/praeda#Latin), which means *booty*, the things that a victor takes away. This leaves open whether the word stands for a thing or for a living being today.
+
+# Dictionary
+
+In the dictionary, prey is first of all [an animal that a predator takes as food](https://www.merriam-webster.com/dictionary/prey). A predator is an animal that eats other animals. Prey can also be [a quarry or a victim](https://en.wiktionary.org/wiki/prey), and a quarry is an animal that is being hunted.
+
+The animal is the nearest sense. But prey here is an enemy in a game, so it need not be an animal, and nobody has to eat it.
+
+## Neighbor
+
+*Target* is a neighbor of the word. A target is whatever somebody aims at, for any reason or none. Prey has been chosen for certain reasons, and outside of games these are different ones.
 
 # Usage
 
-Other people use the word for animals, and there it has nothing to do with a game.
-
 ## Zoology
 
-In zoology, prey is the animal that a [predator](https://en.wikipedia.org/wiki/Predation) kills and eats. This is another meaning, because a predator lives on its prey and does not collect experience points.
+In zoology, prey is what a [predator](https://en.wikipedia.org/wiki/Predation) kills and eats. This is another meaning, because the animal serves as food and does not belong to a game.
 
 ## Birds
 
-A [bird of prey](https://en.wikipedia.org/wiki/Bird_of_prey), also called a raptor, is a bird that hunts other animals. Here the word is part of the hunter's name, although the bird itself is not the prey.
+A [bird of prey](https://en.wikipedia.org/wiki/Bird_of_prey), also called a raptor, is a bird that hunts other animals. Here the word is part of a name, and the bird that has this name is the predator and not the prey.
 
 ## Foraging
 
-Foraging is the search for food. [Optimal foraging theory](https://en.wikipedia.org/wiki/Optimal_foraging_theory) compares the energy that an animal gains with the time that this takes. The hunt below is calculated in a similar way, but with experience in place of energy.
+Foraging is the search for food. A [theory about it](https://en.wikipedia.org/wiki/Optimal_foraging_theory) compares the energy that food brings with the time that it costs. This is still about food, but the hero makes a similar comparison. Before that, the hero has to know which enemies come into question at all.
 
 # Choice
 
@@ -34,19 +34,15 @@ Foraging is the search for food. [Optimal foraging theory](https://en.wikipedia.
 able && alone && ordinary && safe && rich
 ```
 
-The line says whether an enemy is prey. The sign `&&` means “and”, so all five words need a yes, and a single no is enough to rule the enemy out.
+An enemy is prey if this line is true. Each of the five words stands for a yes or no. The sign `&&` means “and”, so a single no is enough to rule the enemy out.
 
-## Hero
+## Moment
 
-The hero in the example is a mage, who casts spells, and the enemy is a wolf. The mage is [leveling](/game/leveling), which means fighting one opponent after another to reach the next level.
-
-## Before
-
-The mage makes the choice before the first blow. Afterwards the [fight](/game/fight) has already begun.
+The hero in the example is [leveling](/game/leveling), which means collecting experience until the next level is reached. The choice comes before the first blow, while the hero can still leave the enemy alone.
 
 ## Able
 
-`able` says whether the mage can attack the wolf at all.
+`able` says whether the hero can attack the enemy at all. The other four words are about what the hero would have to deal with then, and what it would bring.
 
 # Alone
 
@@ -54,15 +50,13 @@ The mage makes the choice before the first blow. Afterwards the [fight](/game/fi
 company == 0.0
 ```
 
-`company` is the number of other enemies that would join the fight. The sign `==` asks whether two numbers are equal, so the wolf is alone if nobody else would come.
+`company` is how many other enemies would join the [fight](/game/fight). The sign `==` means “is equal to”, so the enemy is alone only if nobody else would come.
 
-## Aggro
+## Company
 
-Some enemies attack as soon as they notice the hero. This is called aggro. If the mage goes to the wolf and another enemy notices it, the mage has to fight both.
+Other enemies can come for two reasons. One is [aggro](/game/aggro): they have noticed the hero themselves. The other is a [pack](/game/pack), a group of enemies who help each other. There the struck enemy calls the others.
 
-## Pack
-
-A pack is a group of enemies that belong together. If the mage attacks one wolf of a pack, that wolf can call the others.
+Even if nobody comes, the one enemy may be too strong.
 
 # Ordinary
 
@@ -70,15 +64,15 @@ A pack is a group of enemies that belong together. If the mage attacks one wolf 
 elite == 0.0
 ```
 
-`elite` is a number that is zero for an ordinary enemy. An elite is an enemy that is stronger than the ordinary ones, and a boss is one, too. Neither is prey, even if its level would fit.
-
-# Level
-
-The level in the lines below is the hero's, here the mage's.
+An elite enemy is stronger than an ordinary one, and a boss is elite, too. `elite` is a number, and for an ordinary enemy it is 0. But not all ordinary enemies are equally dangerous.
 
 # Danger
 
-The danger is the level of the enemy, here the wolf's. It is only this one number and does not say how the fight will end.
+The danger is the level of the enemy, given as a number. By itself, this number does not say whether the enemy is too strong, because that depends on who attacks it.
+
+# Level
+
+The level is the level of the hero. In the lines of this text, `level` always belongs to the hero, and the level of the enemy is called `danger`. So the two can be compared.
 
 # Safe
 
@@ -86,11 +80,13 @@ The danger is the level of the enemy, here the wolf's. It is only this one numbe
 danger <= level
 ```
 
-The sign `<=` means “at most”. So a wolf on the mage's own level is still safe, and a wolf one level higher is not.
+An enemy is safe if this line is true. The sign `<=` means “at most”, so an enemy on the same level as the hero is still safe.
 
 ## Higher enemy
 
-Against an enemy of a higher level, the mage misses more often. A spell that misses does no damage.
+Against an enemy on a higher level, the hero has to expect misses, which are attacks that do not hit. Such an enemy is not safe.
+
+The line sets a limit only at the top. An enemy far below the hero is safe as well, but this does not make it worth the effort.
 
 # Rich
 
@@ -98,7 +94,7 @@ Against an enemy of a higher level, the mage misses more often. A spell that mis
 danger >= minimum
 ```
 
-An enemy of a low level brings only a little experience, so it is not worth the time. The sign `>=` means “at least”, and `minimum` is the lowest level that is still rich.
+An enemy is rich if this line is true. The sign `>=` means “at least”. An enemy on a low level brings little experience, so the line sets a limit at the bottom.
 
 ## Minimum
 
@@ -106,7 +102,7 @@ An enemy of a low level brings only a little experience, so it is not worth the 
 level - 2.0
 ```
 
-The minimum lies two levels below the mage. A wolf two levels lower is still rich, and a wolf three levels lower is not. Together with the limit for `safe`, this leaves three levels: the mage's own and the two below it.
+The minimum is two levels below the hero. Together with the limit at the top, this leaves three levels: the hero's own and the two below it. Several enemies can lie within these limits, and the hero cannot attack all of them first.
 
 # Hunt
 
@@ -114,24 +110,23 @@ The minimum lies two levels below the mage. A wolf two levels lower is still ric
 points / (search + fight + rest + risk)
 ```
 
-The hunt is everything that one wolf costs the mage in time, from the search to the rest. The line gives its rate, which is how many experience points the mage gets per second. The numbers are invented, as in the text on leveling.
+The hunt is a number, too: the points of experience that an enemy brings per second. This number is called the rate. `points` is the experience, and the four words in the brackets are times in seconds.
 
-## Points
+## Times
 
-`points` is the experience that the wolf brings, here 50 points.
+- `search` is the walk to the enemy.
+- `fight` is how long the fight lasts.
+- `rest` is the [rest](/game/rest), the pause for recovery.
+- `risk` is the time that a defeat is expected to cost.
 
-## Seconds
+## Example
 
-`search` is the walk to the wolf, here 9 seconds. `fight` lasts 6 seconds. `rest` is the time until the mage's [health](/game/health) is full again, here 5 seconds. With a `risk` of 0, that makes 20 seconds, so the rate is 2.5 points per second.
-
-## Risk
-
-A defeat costs time, but it does not happen in every fight. `risk` is the number of seconds that defeats cost per fight on average. Against the wolf it is 0.
+The hero is a mage, who casts [spells](/game/spell), and the enemy is a wolf. The wolf brings 50 points. The walk takes 9 seconds, the fight 6 and the rest 5, and the risk is 0. That makes 20 seconds in all, so the rate is 2.5 points per second.
 
 ## Highest rate
 
-If several enemies are prey, the mage takes the one with the highest rate.
+If there are several enemies to choose from, the hero takes the one with the highest rate.
 
-## Policy
+## Level limits
 
-A [policy](/agents/policy) is a rule that says in advance what to do. The two level limits, for `safe` and for `rich`, are such a rule. The mage does not decide on them anew for each enemy.
+The limits at the top and at the bottom are a [policy](/agents/policy), a rule that says in advance what to do. So an enemy outside these limits is not prey, even if its rate would be higher.
