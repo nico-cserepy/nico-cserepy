@@ -1,52 +1,56 @@
-Evasion is a [spell](/game/spell) in a [game](/game) with which a rogue has a higher chance to dodge blows for a limited time.
-
-# Dictionary
-
-In the dictionary, evasion is the [avoidance of something or somebody](https://dictionary.cambridge.org/dictionary/english/evasion). This is the sense here, and what the rogue avoids is a blow. The word can also stand for avoiding [an argument](https://en.wiktionary.org/wiki/evasion), for example with an excuse, or for avoiding [a duty](https://dictionary.cambridge.org/dictionary/english/evasion). These two senses are not meant.
+Evasion is a [spell](/game/spell) in a [fight](/game/fight) in a [game](/game) that gives a rogue, for a limited time, a better chance to dodge blows.
 
 # Etymology
 
-*Evasion* came into English from French. It goes back to a [Latin word](https://en.wiktionary.org/wiki/evasion) that meant *escape*.
+*Evasion* came into English from [French](https://en.wiktionary.org/wiki/evasion). It goes back to the Latin [*evasio*](https://en.wiktionary.org/wiki/evasio#Latin), which meant *escape*. The origin leaves open what somebody escapes from.
+
+# Dictionary
+
+In the dictionary, evasion is the [avoidance of something](https://dictionary.cambridge.org/dictionary/english/evasion). This is the sense here, and what is avoided is a blow. The word can also mean that somebody avoids [an argument](https://en.wiktionary.org/wiki/evasion) or [a duty](https://dictionary.cambridge.org/dictionary/english/evasion). These two senses are not meant, but other people use the word for them.
 
 # Usage
 
-Other people use the word as well, and none of the three examples is about a blow.
+In all three examples, somebody avoids something, but it is never a blow.
 
 ## Transport
 
-In public transport, [fare evasion](https://en.wikipedia.org/wiki/Fare_evasion) means that somebody travels without paying the fare. This is another meaning, because the passenger avoids a payment.
+In transport, [fare evasion](https://en.wikipedia.org/wiki/Fare_evasion) means that somebody travels without paying the fare. This is another meaning, because a duty is avoided.
 
 ## Tax
 
-In [tax evasion](https://en.wikipedia.org/wiki/Tax_evasion), somebody conceals something from the tax office in order to pay less. This is another meaning, too, because it is about a duty.
+[Tax evasion](https://en.wikipedia.org/wiki/Tax_evasion) means that somebody conceals something in order to pay less tax. This is another meaning as well, and again it is about a duty.
 
 ## Debate
 
-In a debate, a speaker can [dodge a question](https://en.wikipedia.org/wiki/Question_dodging) by not answering it. This is another meaning, although the verb is the same as for a blow.
+In a debate, somebody can avoid a question instead of answering it. This is called [question dodging](https://en.wikipedia.org/wiki/Question_dodging). It is another meaning, too, although the word *dodge* is the same as in a fight.
 
 # Rogue
 
-The [hero](/game/hero) in the example is a rogue in a [fight](/game/fight) against two wolves. Evasion gives the rogue a higher chance to dodge. Whoever dodges a blow takes no [damage](/game/damage) from it. A chance is not a certainty, so some blows can still hit.
-
-## Shield
-
-A shield is different, because it catches a fixed amount of damage. How much Evasion prevents depends on how many blows come and how strong they are.
+In the example, the [hero](/game/hero) is a rogue, who fights at close range, and the [enemies](/game/enemy) are two wolves. To dodge a blow is to avoid it completely. Evasion is the spell with which the rogue raises the chance of this.
 
 ## Same sheet
 
-A character sheet lists what a character can do. The hero and the [enemy](/game/enemy) have the same kind of sheet. So Evasion works in the same way if the rogue is the enemy.
+A character sheet lists what a character can do. The hero and the enemy have the same kind of sheet. So an enemy can be a rogue with Evasion, too, and then it is the hero's blows that may be dodged.
+
+## Shield
+
+A shield also protects a character, but in a different way. It takes a fixed amount of [damage](/game/damage) in place of the character. With Evasion, no amount is fixed, because chance decides whether a blow is dodged.
 
 # Swings
 
-A swing here is one blow of an attacker, such as the bite of a wolf. Evasion works only against physical blows. The only swings that count are those of attackers whose target is the rogue.
+A swing is an attack with a physical blow, and the bite of a wolf is one, too. Evasion works only against swings.
 
 ## Frost spell
 
-A frost spell is not a physical blow. The rogue cannot dodge it with Evasion, so it is not counted.
+A frost spell is not a physical blow, so it is excluded. Evasion does not help the rogue against it.
+
+## Target
+
+A swing counts only if the rogue is the attacker's target. If a wolf bites somebody else, there is nothing for the rogue to dodge.
 
 ## Casting
 
-Whoever is casting a spell cannot dodge. A rogue who does this during Evasion loses the dodge for that time.
+Whoever is [casting](/game/cast) a spell loses the dodge during this time. So a swing that comes during a cast does not count either.
 
 # Window
 
@@ -54,31 +58,17 @@ Whoever is casting a spell cannot dodge. A rogue who does this during Evasion lo
 attackers * swings * blow * extra
 ```
 
-The window is the time in which Evasion works. The line says how much damage the rogue avoids in it on average. All numbers here are invented. With the values below, the result is 8 points of [health](/game/health).
+A [window](/computer/window) is a limited time, and here it is the time in which Evasion works. The line says how much damage the rogue avoids in one window because of the spell.
 
-## Attackers
-
-`attackers` is how many enemies strike at the rogue, here 2 wolves.
-
-## Swings per wolf
-
-`swings` is how many times each wolf bites during the window, here 1.
-
-## Blow
-
-`blow` is the damage of one bite that hits, here 8 points.
+`attackers` is how many enemies are attacking the rogue, here the 2 wolves. `swings` is how often each wolf bites during the window, here once. `blow` is the damage of one bite, here 8.
 
 ## Extra
 
-`extra` is the share of the blows that the rogue dodges only because of Evasion, here 0.5.
-
-## Alternative
-
-The alternative is the same rogue without Evasion. A blow that this rogue would dodge anyway is not a gain, so `extra` leaves it out.
+`extra` is the additional share of the swings that the rogue dodges, here 0.5. The comparison is with the same rogue without Evasion. The two bites would do 16 damage together, and half of this is 8. So the window is worth 8 damage.
 
 ## Average
 
-The result is an average and does not say what happens in a single fight. In the example there are two bites. The rogue may avoid both, one or none of them because of Evasion.
+This result is an average. In a single window, the rogue may dodge both bites or neither of them, so the real number is uncertain. With only one wolf, the average would be 4.
 
 # Button
 
@@ -86,36 +76,32 @@ The result is an average and does not say what happens in a single fight. In the
 ready && attackers > 1.0
 ```
 
-The rogue presses the button for Evasion if this line is true. The sign `&&` means “and”, so both parts have to be true. The sign `>` means “more than”, so there have to be at least two attackers.
+The rogue presses the button for Evasion when this line is true. `ready` is yes if the cooldown is over, which is the wait until the spell is possible again. The sign `&&` means “and”, and `>` means “more than”. So there have to be at least two attackers.
 
-## Ready
+## Pair
 
-`ready` means that the cooldown is over. The cooldown is the wait until the same spell is possible again.
-
-## Opening
-
-The opening is the beginning of the fight. If a pair of wolves attacks there, the line is true at once, as long as Evasion is ready.
+If both wolves are there from the opening, which is the beginning of the fight, they are a pair. The rogue can then press at once, as long as Evasion is ready.
 
 ## Add
 
-An add is an enemy that joins a fight later. If the rogue presses the button before its arrival, the press is too early. A part of the window then passes while only one enemy strikes.
+An add is another enemy who joins a fight that has already begun. The line becomes true only with its arrival. A press before that is too early, because a part of the window passes with a single attacker.
 
 ## Spellcaster
 
-A spellcaster attacks with spells, and Evasion does not help against them. So it is not counted in `attackers`. One wolf and one spellcaster make only one attacker, and the line is false.
+An enemy who attacks with spells is not counted, because Evasion does not work against them. With one wolf and one spellcaster, `attackers` is 1, and the line is false.
 
 ## Log
 
-The log is the record of the fight. It can contain an attack of an unknown kind. Whoever counts it as a blow may count too many attackers, because it could also have been a spell.
+The log is the record of the fight, and the attackers can be counted from it. If it contains an attack of an unknown kind, this may not have been a swing. Whoever counts it all the same gets too many attackers. The line can then be true although only one enemy is striking.
 
 # Emergency
 
-An emergency is the exception to the line of the button. A lone attacker is not enough for that line, but its next blow can be lethal. Then Evasion can save the rogue.
+An emergency is a fight in which even a lone attacker is dangerous, because its next blow could mean the rogue's [death](/game/fight/death). The line for the button is false here, since there is only one attacker. But a dodge could still save the rogue.
 
 ## Separate rule
 
-The emergency has a rule of its own. This rule looks at the rogue's health and not at the number of attackers.
+For this reason, the emergency has a separate rule. It does not look at the number of attackers but at the rogue's [health](/game/health).
 
 ## Routine fight
 
-In a routine fight, a single enemy is no danger to the rogue. Evasion would then be a waste of the cooldown, because it might be missing in the next emergency.
+A routine fight against one enemy is not an emergency. If the rogue presses the button there, the cooldown is wasted. Evasion may then not be ready when a second attacker comes or a blow could be lethal.
