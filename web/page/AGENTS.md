@@ -1,62 +1,54 @@
-A page is everything that a [reader](/language/reader) can see at one web address.
-
-# Dictionary
-
-In the dictionary, a page can be a [web page](https://en.wiktionary.org/wiki/page) or [what is found at one web address](https://www.merriam-webster.com/dictionary/page). This is the sense chosen here. A page can also be a [leaf of a book](https://en.wiktionary.org/wiki/page) or a [block of a computer's memory](https://www.merriam-webster.com/dictionary/page). These two senses are not meant.
-
-The word with the nearest sense is *document*. Here a document is only the content of a page, without the things around it.
+A page is everything that can be seen at one web address.
 
 # Etymology
 
-*Page* goes back to the Latin [*pagina*](https://en.wiktionary.org/wiki/page), which means a leaf of a book.
+*Page* goes back to the Latin [*pagina*](https://en.wiktionary.org/wiki/pagina#Latin), which means a written leaf.
+
+# Dictionary
+
+In the dictionary, a page can still be the [leaf of a book](https://en.wiktionary.org/wiki/page). It can also be a [block](https://www.merriam-webster.com/dictionary/page) of a computer's [memory](/computer/memory). These two senses are not meant.
+
+Here a page is a [web page](https://en.wiktionary.org/wiki/page), which is found at [one web address](https://www.merriam-webster.com/dictionary/page). The word with the nearest sense is *document*. A document is only the content, while a page is everything that can be seen at the address.
 
 # Usage
 
-Other people use the word as well, each for a purpose of their own.
-
-## Site
-
-Wikipedia describes a website as [pages that are linked to each other](https://en.wikipedia.org/wiki/Web_page). So the site is the whole, and a page is one part of it.
+Other people draw the line around a page in a similar way, or speak of what lies around it and on it.
 
 ## Accessibility
 
-WCAG 2.2 is a set of rules that help people with a disability to use the web. There a page is what belongs to [one address, including the pictures](https://www.w3.org/TR/WCAG22).
+A website is accessible if people with disabilities can use it, too. The guidelines for this count as one page what comes from [one address](https://www.w3.org/TR/WCAG22), together with its pictures. This is the sense chosen here.
+
+## Website
+
+A website is a group of [pages with a common domain](https://en.wikipedia.org/wiki/Website). A [domain](/web/domain) is the name that their addresses share. So a page is one part of a website and not the whole.
 
 ## YouTube
 
-YouTube is a website for videos. The page of a video can also show a [transcript](https://support.google.com/youtube/answer/15930243), which is the spoken words in writing.
+YouTube is a website for videos. The page of a video can also show its [transcript](https://support.google.com/youtube/answer/15930243), which is the spoken words in writing.
 
 # Address
 
-The example is an article on the web. At its address, the reader finds more than the article. There is also a menu, an advertisement and a cookie banner, which asks whether the site may store small files on the reader's computer. All of this is visible, so all of it belongs to the page.
+The example is an article on the web. A [reader](/language/reader) who opens its address sees the article, but also a menu and a cookie banner. A menu is a list of [links](/web/link). A cookie banner asks whether the website may store small files in the [browser](/web/browser). All of this belongs to the page, because it is visible at the address.
 
 ## Different advertisement
 
-On the next visit, a different advertisement stands beside the article. Now it is a different page, because something else is visible. But it is still the same document, because the words of the article are the same.
+The same address can show a different advertisement the next time. Then not everything visible is the same, so it is a different page. It is still the same document.
 
 # Content
 
-The content is the connected words of the author, in the example the sentences of the article. The document has exactly these words.
+A document stays the same as long as its words are the same. These words are the content of the page. In the article, they are the connected words of the author, which form sentences and paragraphs.
 
-An [agent](/agents) can write a summary of the document. The summary is in the agent's words and not in the author's, so it does not take the place of the document.
+## Summary
+
+An [agent](/agents) is to summarise the article for its [principal](/agents/principal), the person for whom it acts. The summary is made from the content and not from the whole page. So the agent has to separate the article from what stands around it.
 
 # Menu
 
-A menu leads to other pages. It can contain the same words as the article, but in the menu they are separate links. They are not connected, so the menu is not content.
+The words alone do not show the difference, because a menu can contain the same words as the article. In the menu, however, they are separate links. Nobody has connected them into a sentence.
 
-## Unfiltered view
+## Request for the menu
 
-A filter is a program that leaves out what is not content, such as the menu. If the [principal](/agents/principal) asks for the menu, the agent uses the unfiltered view, which shows the page with nothing left out.
-
-# Advertisement
-
-An advertisement consists of sentences, too, so it can look like content. Whether a passage is one is left to the agent's judgment.
-
-An advertisement can also stand in the middle of the article. If the agent reports its promise as something that the article says, this is a false attribution. The author of the article has promised nothing.
-
-# Picture
-
-Sometimes the main point of an article is in a picture, for example in a diagram. A summary made only from the words would miss it. So the summary contains a notice that the picture has been left out.
+Sometimes the principal asks about the menu itself. Then the agent uses the unfiltered view, in which nothing has been left out. For the summary, a filter removes the menu first.
 
 # Element
 
@@ -64,39 +56,47 @@ Sometimes the main point of an article is in a picture, for example in a diagram
 !(machine || control || role || hidden || anchor || mark)
 ```
 
-An element is one part of a page, such as a paragraph or a button. The filter keeps an element if this [statement](/language/statement) is true. The sign `!` means “not” and `||` means “or”. So a single yes among the six words is enough for the element to be rejected.
+An element is a part of a page in HTML, the language in which web pages are written. The filter applies this [statement](/language/statement) to each element. The sign `!` means “not”, and `||` means “or”. So an element stays only if none of the six words is true for it.
 
 ## Machine
 
-`machine` is true for an element that is not made of prose. Some of these hold instructions or information for the browser, the program that shows the page: `head`, `script`, `style`, `template` and `noscript`. Others hold pictures, sound or something from elsewhere: `svg`, `canvas`, `video`, `audio`, `iframe` and `object`.
+`machine` is true for elements that are meant for the browser or hold something other than prose. These are `head`, `script`, `style`, `template`, `noscript`, `iframe`, `object`, `svg`, `canvas`, `audio` and `video`.
 
 ## Control
 
-`control` is true for an element that the reader uses and does not read as prose. These are a button, a form field, a dialog, which is a small window with a question, and `nav`, which holds a menu. The footer at the bottom of the page counts as a control, too.
+`control` is true for elements with which a reader operates the page. Among them are a button, a form field, a `dialog` and `nav`, which holds links for finding the way. The `footer`, the block at the end, counts as well.
 
 ## Role
 
-A role is a word in an element that says what the element is for. `role` is true for `navigation`, `menuitem`, `tab`, `search`, `dialog`, `button` and `contentinfo`. In this way, the filter also finds a button that was built from an ordinary element.
-
-## Textbox
-
-The role `textbox` is not in this list, so it is allowed. A sample of code can stand in a textbox, and it would otherwise be lost.
+An element can also state its role, which says what it is used for. `role` is true for `navigation`, `menuitem`, `tab`, `search`, `dialog`, `button` and `contentinfo`, the role for information about the page. A textbox is allowed, because it can contain a code sample.
 
 ## Hidden
 
-Every element begins with an opening tag, which says what kind of element it is. `hidden` is true if this tag contains `hidden`, `aria-hidden`, `display: none` or `visibility: hidden`. Only the tag counts. If an article explains the word `hidden` in its prose, the prose is kept.
+`hidden` is true if the opening tag says that the element is not shown. The opening tag is the beginning of an element, with its name and its settings. Four settings count: the attribute `hidden`, `aria-hidden`, `display: none` and `visibility: hidden`. If such words stand in the prose, they are allowed, because there they hide nothing.
 
 ## Anchor
 
-An anchor is a link that marks a place on the page. `anchor` is true if the link consists of a lone sign, which is `¶`, `§` or `#`. In the middle of a sentence, such a sign is not a link, so it stays.
+An anchor is a link to a place on a page. `anchor` is true if it consists of a lone sign, which can be `¶`, `§` or `#`.
 
 ## Mark
 
-A mark is a word with which the site itself labels an element. `mark` is true for `interface`, `noprint`, `print-hidden`, `data-nosnippet`, `mw-portlet` and `mw-editsection`. For example, `noprint` says that the element is left out when the page is printed.
+Some websites mark the parts that do not belong to the content. `mark` is true for the marks `interface`, `noprint`, `print-hidden`, `data-nosnippet`, `mw-portlet` and `mw-editsection`. The last two come from MediaWiki, the program behind Wikipedia.
 
 ## Rejection
 
-If an element is rejected, its descendants are rejected as well. These are all the elements inside it, for example the links in a menu. The rejection ends where the element ends. So the prose after the controls is kept, even if the article begins right below a row of buttons.
+If an element is rejected, its descendants are rejected with it. These are all the elements inside it, such as the links in a menu. Prose that comes after the controls stays.
+
+# Advertisement
+
+None of the six words asks whether an element is an advertisement. So an advertisement can still stand among the words of the article. To recognise it, the agent needs its own judgment.
+
+## False attribution
+
+If the agent takes the advertisement for a part of the article, the summary attributes its claims to the author. The principal then believes that the author has said something that only the advertisement says.
+
+# Picture
+
+An advertisement can put too much into the summary, and a picture can leave a gap in it. The main point of an article may be in a picture, for example in a chart. If the summary does not include it, the agent adds a notice that the picture has been omitted.
 
 # Video
 
@@ -104,28 +104,32 @@ If an element is rejected, its descendants are rejected as well. These are all t
 reject || (watch && (show || metadata || segment)) || (!watch && (listed || address))
 ```
 
-A website for videos has little prose, so it has a line of its own. An element is kept if this line is true. The sign `&&` means “and”. `watch` says whether the page is the one on which a single video is watched. The other words stand for the elements that are kept.
+The main point can also be in a video. A page with videos has a statement of its own, and what it says yes to is kept. The sign `&&` means “and”. `watch` is true on a watch page, where a single video is played.
 
 ## Cookie button
 
-`reject` is the button that refuses the cookies. It is kept on every page, because the banner can appear on any of them.
+`reject` is true for the button with which somebody refuses cookies. It is kept on every page, whether `watch` is true or not.
 
-## Watch page
+## List
 
-On the watch page, three things are kept. `show` is the button that shows the transcript, and `segment` is one piece of the transcript. `metadata` is the information about the video: its title, channel, description and chapters. The comments and the suggestions for other videos are excluded.
+On any other page, videos can stand in a list. `listed` is true for a title in this list that is a link. The title tells the agent which video it is, and the link leads to the watch page.
 
-## Other page
-
-On any other page, such as a list of videos, the links to the videos are kept. `listed` is true for a title in the list that is a link. `address` is true for a link whose address leads to a watch page.
-
-## Address
+## Video address
 
 ```rust
 id.len() == 11
 ```
 
-The address of a watch page starts with a fixed beginning, the prefix. After it comes the `id`, which stands for one video. This line says whether the `id` is 11 characters long. `address` is true only if the prefix is there and this line is true as well.
+`address` is true for a link to a watch page. Such a link begins with the prefix that all watch pages share. It also contains the id, which stands for one video only. The line says yes if the id is eleven characters long.
 
-## Buttons
+## Watch page
 
-An agent needs the buttons, for example to open the transcript, but the filter under “Element” rejects them. So they are collected before the filter and put in a separate list, which skips it. This list contains only controls and no prose, so it cannot be mistaken for content.
+On the watch page, `metadata` is true for the title, the channel, the description and the chapters, which are the parts of the video. `segment` is true for a piece of the transcript. Comments and suggestions for other videos are excluded.
+
+## Transcript button
+
+`show` is true for the button that shows the transcript. Without the transcript, the agent has only words about the video and not the words spoken in it.
+
+## Separate list
+
+The filter for articles rejects buttons, but the agent needs some of them. So the buttons are collected before the filter, in a separate list that skips it. This list contains only controls and no prose, so nothing in it is taken for content.
