@@ -1,51 +1,9 @@
-[invariant](/invariant)  
-    [Statement](/statement) that is true in every state that can be reached
-
-[term](/term)  
-    [Word](/word) for what does not change in English since 1795  
-    [Thing](/thing) in mathematics that stays the same since 1851
-
-[state](/state)  
-    [Statement](/statement) that something only grows
-
-[limit](/limit)  
-    [Statement](/statement) that says which number a thing never passes
-
-[order](/order)  
-    [Statement](/statement) that one thing never happens before another
-
-[agent](/agent)  
-    [Statement](/statement) that each agent can check alone if everything about one thing lies there
-
-[definition](/definition)  
-    [Statement](/statement) that is true of the thing and of nothing else while every other line is only true of the thing
-
-[event](/event)  
-    [Statement](/statement) that something happens at last if it also names a limit for the time
-
-[commit](/commit)  
-    [Statement](/statement) whose reason stands in the message of the commit that added it
-
-[group](/group)  
-    [Statement](/statement) that puts all things of one name into a larger group
-
-[number](/number)  
-    [Statement](/statement) that says how many there are such as exactly one or at least one
-
-[same](/same)  
-    [Statement](/statement) that two values are always equal
-
-[label](/label)  
-    [Statement](/statement) whose label says what should have been true
-
-[not](/not)  
-    [Statement](/statement) that something never happens
-
-[step](/step)  
-    [Statement](/statement) that a step leaves something as it was
-
-[or](/or)  
-    [Statement](/statement) that holds under a condition because it is also true if the condition fails
-
-[part](/part)  
-    [Statement](/statement) that says which part a thing always has
+An invariant is a [statement](/statement) that stays true in every state a program can reach.  
+If the program finds that an invariant is broken, its [label](/label) gives the [text](/text) that should have been true.  
+A [limit](/limit) is the simplest invariant, because in no state does one [number](/number) pass the other.  
+The state may change at every [step](/step), but the invariant [never](/never) stops being true.  
+An invariant can also fix an [order](/order), such as that a principal's [permission](/permission) comes before the act.  
+A [proof](/proof) of it takes two steps, and the first one shows that the invariant is true in the first [state](/state).  
+Two parts of a [queue](/queue) can each keep the invariant and break it together, so the [build](/build) takes them one after another.  
+It goes on to show that every [act](/act) allowed by a [rule](/rule) of the program keeps the invariant true.  
+The term has been an English word for what stays unchanged since 1795.

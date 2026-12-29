@@ -1,30 +1,10 @@
-[macro](/macro)  
-    [Name](/name) that a build replaces with the text that it stands for
-
-[term](/term)  
-    [Word](/word) for long in Greek under the name makros  
-    [Word](/word) for one short order that stands for many in computing since 1959
-
-[name](/name)  
-    [Name](/name) that can stand inside the text of another macro
-
-[build](/build)  
-    [Name](/name) of which nothing is left when the program runs
-
-[invariant](/invariant)  
-    [Name](/name) that may never lead back to itself
-
-[keyword](/keyword)  
-    [Name](/name) that becomes a keyword if its text changes the code of a definition
-
-[link](/link)  
-    [Name](/name) that a link calls as an exclamation mark does in Rust
-
-[program](/program)  
-    [Name](/name) that works on the signs of a program before it runs while a function works on its values
-
-[bracket](/bracket)  
-    [Name](/name) whose text gets brackets so that the signs around it cannot split it
+A macro is a [rule](/rule) that a build uses to turn a short text into longer code.  
+The [bracket](/bracket) around them keeps both together when the code becomes a [part](/part) of longer code.  
+A macro can use another one, so a [build](/build) ends only if some [step](/step) leaves no macro in the code.  
+In the example below the [name](/name) `reader` stands for a macro that puts `|` between two parts.  
+The computer never sees the macro, because the [program](/program) holds only the longer [text](/text).  
+The [sign](/sign) `|` in the code makes a [statement](/statement) that is true if either part is true.  
+The term comes from a Greek word for long and has meant a short command that stands for many since 1959.
 
 [code](/code)  
 ```rust

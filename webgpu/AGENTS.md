@@ -1,63 +1,24 @@
-[WebGPU](https://www.w3.org/TR/webgpu/)  
-    [Interface](/interface) through which a program gives work to the graphics processor of any maker
-
-[limit](/limit)  
-    [Number](https://www.w3.org/TR/webgpu/#limits) that a program asks for and that every adapter has to reach at least
-
-[host](/host)  
-    [Place](https://www.w3.org/TR/webgpu/#programming-model-timelines) where the host prepares commands while the device has a time of its own
-
-[buffer](/buffer)  
-    [Row](https://www.w3.org/TR/webgpu/#buffer-usage) of bytes whose size and uses are fixed from the start  
-    [Step](https://www.w3.org/TR/webgpu/#buffer-mapping) after which the host can read a buffer and the device cannot use it
-
-[device](/device)  
-    [Thing](https://www.w3.org/TR/webgpu/#devices) that owns every buffer and every pipeline that a program makes  
-    [Event](https://www.w3.org/TR/webgpu/#dom-gpudevice-lost) in which a program loses its device and everything in it
-
-[pipeline](/pipeline)  
-    [Row](https://www.w3.org/TR/webgpu/#pipelines) of steps that a program chooses with one command
-
-[label](/label)  
-    [Text](https://www.w3.org/TR/webgpu/#dom-gpuobjectbase-label) that nearly everything can carry so that a message can name it
-
-[staging](/staging)  
-    [Memory](https://www.w3.org/TR/webgpu/#dom-gpubufferdescriptor-mappedatcreation) that the host fills before a new buffer begins its work  
-    [Step](https://www.w3.org/TR/webgpu/#dom-gpuqueue-writebuffer) that copies values through the queue without another buffer
-
-[texture](/texture)  
-    [Group](https://www.w3.org/TR/webgpu/#textures) of values that a shader can read as a picture
-
-[agenda](/agenda)  
-    [Row](https://www.w3.org/TR/webgpu/#command-buffers) of commands that a program can hand in only once
-
-[sandbox](/sandbox)  
-    [Rule](https://www.w3.org/TR/webgpu/#security-uninitialized) that a program may never see memory that it did not fill
-
-[batch](/batch)  
-    [Number](https://www.w3.org/TR/webgpu/#dom-gpucomputepassencoder-dispatchworkgroupsindirect) of groups that a device writes itself for the next start
-
-[canvas](/canvas)  
-    [Part](https://www.w3.org/TR/webgpu/#canvas-rendering) of a page that hands a new texture to each new picture
-
-[adapter](/adapter)  
-    [Adapter](https://www.w3.org/TR/webgpu/#adapters) for each graphics processor that a program may use
-
-[kit](/kit)  
-    [Group](https://www.w3.org/TR/webgpu/#gpubindgroup) of resources that has to fit the layout of a pipeline
-
-[queue](/queue)  
-    [Place](https://www.w3.org/TR/webgpu/#queues) where commands begin to have an effect
-
-[pass](/pass)  
-    [Part](https://www.w3.org/TR/webgpu/#compute-passes) in which all commands calculate  
-    [Part](https://www.w3.org/TR/webgpu/#render-passes) in which all commands draw
-
-[module](/module)  
-    [Text](https://www.w3.org/TR/webgpu/#shader-modules) that a device checks before a pipeline can use it
-
-[recorder](/recorder)  
-    [Thing](https://www.w3.org/TR/webgpu/#command-encoding) that writes commands down while nothing happens on the device
-
-[sampler](/sampler)  
-    [Rule](https://www.w3.org/TR/webgpu/#samplers) for mixing neighbors and for what lies beyond the edge
+[WebGPU](https://www.w3.org/TR/webgpu/): [Interface](/interface) through which a program gives work to the graphics processor of any maker.  
+[adapter](/adapter): [Adapter](https://www.w3.org/TR/webgpu/#adapters) for each graphics processor that a program may use.  
+[agenda](/agenda): [Row](https://www.w3.org/TR/webgpu/#command-buffers) of commands that a program can hand in only once.  
+[batch](/batch): [Number](https://www.w3.org/TR/webgpu/#dom-gpucomputepassencoder-dispatchworkgroupsindirect) of groups that a device writes itself for the next start.  
+[buffer](/buffer): [Row](https://www.w3.org/TR/webgpu/#buffer-usage) of bytes whose size and uses are fixed from the start.  
+[Step](https://www.w3.org/TR/webgpu/#buffer-mapping) after which the host can read a [buffer](/buffer) and the device cannot use it.  
+[canvas](/canvas): [Part](https://www.w3.org/TR/webgpu/#canvas-rendering) of a page that hands a new texture to each new picture.  
+[device](/device): [Thing](https://www.w3.org/TR/webgpu/#devices) that owns every buffer and every pipeline that a program makes.  
+[Event](https://www.w3.org/TR/webgpu/#dom-gpudevice-lost) in which a program loses its [device](/device) and everything in it.  
+[Place](https://www.w3.org/TR/webgpu/#programming-model-timelines) where the [host](/host) prepares commands while the device has a time of its own.  
+[kit](/kit): [Group](https://www.w3.org/TR/webgpu/#gpubindgroup) of resources that has to fit the layout of a pipeline.  
+[label](/label): [Text](https://www.w3.org/TR/webgpu/#dom-gpuobjectbase-label) that nearly everything can carry so that a message can name it.  
+[limit](/limit): [Number](https://www.w3.org/TR/webgpu/#limits) that a program asks for and that every adapter has to reach at least.  
+[module](/module): [Text](https://www.w3.org/TR/webgpu/#shader-modules) that a device checks before a pipeline can use it.  
+[pass](/pass): [Part](https://www.w3.org/TR/webgpu/#compute-passes) in which all commands calculate.  
+[pass](/pass): [Part](https://www.w3.org/TR/webgpu/#render-passes) in which all commands draw.  
+[pipeline](/pipeline): [Row](https://www.w3.org/TR/webgpu/#pipelines) of steps that a program chooses with one command.  
+[queue](/queue): [Place](https://www.w3.org/TR/webgpu/#queues) where commands begin to have an effect.  
+[recorder](/recorder): [Thing](https://www.w3.org/TR/webgpu/#command-encoding) that writes commands down while nothing happens on the device.  
+[sampler](/sampler): [Rule](https://www.w3.org/TR/webgpu/#samplers) for mixing neighbors and for what lies beyond the edge.  
+[sandbox](/sandbox): [Rule](https://www.w3.org/TR/webgpu/#security-uninitialized) that a program may never see memory that it did not fill.  
+[staging](/staging): [Memory](https://www.w3.org/TR/webgpu/#dom-gpubufferdescriptor-mappedatcreation) that the host fills before a new buffer begins its work.  
+[staging](/staging): [Step](https://www.w3.org/TR/webgpu/#dom-gpuqueue-writebuffer) that copies values through the queue without another buffer.  
+[texture](/texture): [Group](https://www.w3.org/TR/webgpu/#textures) of values that a shader can read as a picture.

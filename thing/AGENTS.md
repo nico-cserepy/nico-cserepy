@@ -1,16 +1,5 @@
-[thing](/thing)  
-    [Part](/part) of a world that a word can name
-
-[term](/term)  
-    [Event](/event) at which people met to decide in Old English  
-    [Work](/work) or subject that such a meeting was about  
-    [Part](/part) of the world without life in later English
-
-[part](/part)  
-    [Part](/part) and whole at the same time because each of the two words explains the other
-
-[name](/name)  
-    [Part](/part) that keeps its name while other parts of it change
-
-[definition](/definition)  
-    [Word](/word) that every dictionary has to leave open because each definition needs an earlier one
+Thing is a [word](/word) that can stand for anything at all, from a number to a principal.  
+[deprecation](/deprecation): A [definition](/definition) needs a more exact word because this one is too broad.  
+For example, a change in the state is an [event](/event), and this word says more than thing does.  
+To find a better word, ask what it is a [part](/part) of or what a [principal](/principal) wants to do with it.  
+The term named a [group](/group) of people meeting to decide in Old English and later the matter they discussed.

@@ -1,14 +1,7 @@
-[never](/never)  
-    [Sign](/sign) that the statement after it is false at every moment
-
-[term](/term)  
-    [Word](/word) for not ever in Old English
-
-[keyword](/keyword)  
-    [Keyword](/keyword) that makes a limit out of the keyword exceed
-
-[not](/not)  
-    [Sign](/sign) that does the work of not before the statement is there
+[Sign](/sign) that the statement after it is false at every moment.  
+[Keyword](/keyword) that makes a limit out of the [keyword](/keyword) exceed.  
+[Sign](/sign) that does the work of [not](/not) before the statement is there.  
+term: Word for not ever in Old English.
 
 [code](/code)  
 ```rust

@@ -104,7 +104,16 @@ fn lines(part: &Part) -> Vec<String> {
     vec![write(part)]
 }
 
-struct Page { folder: String, name: String, meaning: String, text: String, code: Option<String> }
+/// The text is the page as a reader sees it. The rows hold the same statements for this program: the definition with its keywords on the second line, and then each role with its lines.
+/// So the form of a page can change without a change here.
+struct Page { folder: String, name: String, meaning: String, text: String, rows: String, pairs: Vec<(String, String)>, code: Option<String> }
+/// A statement without the prose before the word that plays the role. A rule and its label begin there.
+fn bare(line: &str, all: &page::Library) -> String { page::entity(line, all).map_or(line, |e| &line[e.0..]).into() }
+fn rows(folder: &str, word: &page::Word, all: &page::Library) -> String {
+    let mut out = format!("[{folder}](/{folder})\n{}\n", page::define(&bare(&word.meaning.join(" "), all), all));
+    for (role, lines) in &word.blocks { out += &format!("\n[{role}](/{role})\n{}\n", lines.iter().map(|l| bare(l, all)).collect::<Vec<_>>().join("\n")) }
+    out
+}
 
 fn block(text: &str, marker: &str) -> Option<String> {
     let after = text.split_once(marker)?.1;
@@ -259,13 +268,17 @@ fn stored(place: &str, kind: &str, text: &str) -> String {
     fs::write(format!("{place}/blobs/sha256/{digest}"), text).unwrap();
     format!("\"mediaType\":\"{kind}\",\"digest\":\"sha256:{digest}\",\"size\":{}", text.len())
 }
-fn artifact(place: &str, tag: &str, meaning: &str, files: Vec<(&str, String)>) -> String {
+/// Each statement is an annotation too, with its role as the key. A role that an older page still uses twice holds both lines.
+fn artifact(place: &str, tag: &str, meaning: &str, pairs: &[(String, String)], files: Vec<(&str, String)>) -> String {
     let layers: Vec<String> = files.iter().map(|(name, text)| {
         let kind = if name.ends_with(".rs") { "text/x-rust" } else if name.ends_with(".wgsl") { "text/wgsl" } else { "text/markdown" };
         format!("{{{},\"annotations\":{{\"org.opencontainers.image.title\":{}}}}}", stored(place, kind, text), quoted(name))
     }).collect();
     let empty = stored(place, "application/vnd.oci.empty.v1+json", "{}");
-    let about = if meaning.is_empty() { String::new() } else { format!(",\"annotations\":{{\"org.opencontainers.image.description\":{}}}", quoted(meaning)) };
+    let mut notes: BTreeMap<&str, String> = BTreeMap::new();
+    if !meaning.is_empty() { notes.insert("org.opencontainers.image.description", meaning.into()); }
+    for (role, text) in pairs { notes.entry(role).and_modify(|t| { t.push('\n'); t.push_str(text) }).or_insert(text.clone()); }
+    let about = if notes.is_empty() { String::new() } else { format!(",\"annotations\":{{{}}}", notes.iter().map(|(key, text)| format!("{}:{}", quoted(key), quoted(text))).collect::<Vec<_>>().join(",")) };
     let manifest = format!("{{\"schemaVersion\":2,\"mediaType\":\"application/vnd.oci.image.manifest.v1+json\",\"artifactType\":\"text/markdown\",\"config\":{{{empty}}},\"layers\":[{}]{about}}}", layers.join(","));
     format!("{{{},\"annotations\":{{\"org.opencontainers.image.ref.name\":{}}}}}", stored(place, "application/vnd.oci.image.manifest.v1+json", &manifest), quoted(tag))
 }
@@ -277,7 +290,7 @@ struct Said { numbers: Vec<String>, shader: String }
 /// that links to one. It takes the keywords in their order and ignores each word without a link, so the definition itself becomes a function.
 fn keywords(pages: &[Page]) -> (String, BTreeMap<String, Said>) {
     let arms: Vec<(&str, Vec<(&str, &str)>)> = pages.iter().filter_map(|p| Some((p.name.as_str(), p.code.as_ref()?.lines().map(|l| l.split_once(" => ").filter(|l| l.0.starts_with(['$', '[']))).collect::<Option<Vec<_>>>()?))).collect();
-    let said: Vec<(&str, &str)> = pages.iter().filter_map(|p| Some((p.name.as_str(), p.text.lines().nth(1)?.trim()))).filter(|(_, line)| line.starts_with('[') && arms.iter().any(|a| line.contains(&format!("[{0}](/{0})", a.0)) || line.split(' ').any(|w| w == a.0))).collect();
+    let said: Vec<(&str, &str)> = pages.iter().filter_map(|p| Some((p.name.as_str(), p.rows.lines().nth(1)?.trim()))).filter(|(_, line)| line.starts_with('[') && arms.iter().any(|a| line.contains(&format!("[{0}](/{0})", a.0)) || line.split(' ').any(|w| w == a.0))).collect();
     if said.is_empty() { return Default::default() }
     let mut out = String::from("/// The state is { name [numbers] (sign) (body) }, and each word hands it on to the next one.\nmacro_rules! read {\n    ({ $n:ident [$($p:ident)*] ($($s:tt)*) ($($b:tt)+) }) => { #[allow(dead_code)] pub mod $n {\n        pub fn holds($($p: f32),*) -> bool { $($s)* ($($b)+) }\n        pub const NUMBERS: &[&str] = &[$(stringify!($p)),*];\n        pub const SHADER: &str = concat!(\"fn \", stringify!($n), \"_holds(\", $(stringify!($p), \": f32, \",)* \") -> bool { return \", stringify!($($s)* ($($b)+)), \"; }\");\n    } };\n    ({ $n:ident $p:tt $s:tt () }) => { #[allow(dead_code)] pub mod $n { pub const NUMBERS: &[&str] = &[]; pub const SHADER: &str = \"\"; } };\n");
     for (word, lines) in &arms {
@@ -303,48 +316,22 @@ fn keywords(pages: &[Page]) -> (String, BTreeMap<String, Said>) {
 #[path = "../page/main.rs"]
 mod page;
 
-// Read only direct numbered statements. A folder such as fight/order is
-// a section, and numbered files buried in old examples are not statements.
-fn numbered<'a>(paths: impl Iterator<Item=&'a str>, mut get: impl FnMut(&str) -> String)
-    -> (page::Library, BTreeMap<&'a str, page::Word>) {
-    let mut rows = Vec::new();
-    let mut words = BTreeMap::new();
+/// The pages of a commit, each made of its files.
+fn library<'a>(paths: impl Iterator<Item=&'a str> + Clone, mut get: impl FnMut(&str) -> String) -> (page::Library, BTreeMap<&'a str, page::Word>) {
+    let mut words: BTreeMap<&str, page::Word> = BTreeMap::new();
     let mut all = page::Library::default();
-    for path in paths {
-        let Some((folder, tail)) = path.split_once('/') else { continue };
-        if tail == "AGENTS.md" { all.words.insert(folder.into()); }
-        let (block, index) = tail.split_once('/').unwrap_or(("", tail));
-        let Ok(number) = index.parse::<usize>() else { continue };
-        if tail == "1" { words.insert(folder, page::Word::default()); }
-        if number.to_string() == index { rows.push((number, folder, block, path)); }
+    for path in paths.clone() { if let Some((folder, "AGENTS.md")) = path.split_once('/') { all.words.insert(folder.into()); } }
+    for (folder, path) in page::sentences(paths.clone()) { page::place(words.entry(folder).or_default(), path, get(&format!("{folder}/{path}")).trim_end().into()) }
+    for (folder, word) in &words {
+        all.words.insert(folder.to_string());
+        if let Some(thing) = &word.thing { all.outside.insert(folder.to_string(), thing.clone()); }
+        if page::keyword(&word.code) { all.keywords.insert(folder.to_string()); }
+        for role in word.blocks.keys() { all.add(folder, role) }
     }
-    rows.sort_unstable();
-    for (number, folder, block, path) in rows {
-        let Some(word) = words.get_mut(folder) else { continue };
-        if number == 0 && !block.is_empty() && block != "code" { continue }
-        let text = get(path).trim_end().to_owned();
-        match (block, number) {
-            ("", 0) => {
-                all.outside.insert(folder.into(), text.clone());
-                word.thing = Some(text);
-            }
-            ("code", 0) => {
-                if page::keyword(&text) { all.keywords.insert(folder.into()); }
-                word.code = text;
-            }
-            ("", _) => {
-                all.words.insert(folder.into());
-                word.meaning.push(text);
-            }
-            _ => {
-                all.add(folder, block);
-                word.blocks.entry(block.into()).or_default().push(text);
-            }
-        }
-    }
+    for (folder, path) in page::sentences(paths.clone()) { if path.split_once('/').is_some_and(|p| p.0 == page::OLD) { all.old.insert(folder.into(), get(&format!("{folder}/{path}")).trim_end().into()); } }
+    all.expect(&paths.collect::<Vec<_>>());
     (all, words)
 }
-
 
 /// A predicate can require a yes from all or any of the predicates it names.
 /// Read the same sentence on a numbered page and on its published copy.
@@ -359,7 +346,7 @@ fn requirements(text: &str) -> Option<Part> {
         };
         for line in body.lines() {
             let sentence = unlinked(line.trim());
-            let Some(list) = sentence.strip_prefix("Predicate that needs a yes from ") else { continue };
+            let Some((_, list)) = sentence.split_once("needs a yes from ") else { continue };
             let words: Vec<_> = list.split(&format!(" {sign} ")).collect();
             assert!(words.len() > 1 && words.iter().all(|w| !w.is_empty() && w.bytes().all(|c| c.is_ascii_lowercase())), "invalid predicate list: {list}");
             let parts = words.into_iter().map(word).reduce(|a,b| join(sign,a,b)).unwrap();
@@ -376,20 +363,22 @@ fn main() {
     let paths = git(&["ls-tree", "-r", "--full-tree", "--name-only", &args[0]], "");
     // Resolve all candidate blobs at the same revision in one Git request.
     let entries: Vec<_> = paths.lines().filter(|path| {
-        path.ends_with("/AGENTS.md") || (path.matches('/').count() <= 2 &&
-            path.rsplit('/').next().unwrap().parse::<usize>().is_ok())
+        path.ends_with("/AGENTS.md") || path.matches('/').count() <= 2 && !path.rsplit('/').next().unwrap().contains('.')
     }).collect();
     let objects: Vec<_> = entries.iter().map(|p| format!("{}:{p}", args[0])).collect();
     let files: BTreeMap<_,_> = entries.iter().copied().zip(page::contents(&objects)).collect();
-    let (library, words) = numbered(entries.iter().copied(), |path| files[path].clone());
+    let (library, mut words) = library(entries.iter().copied(), |path| files[path].clone());
+    page::tell(&args[0], words.values_mut(), &library);
     for (folder, word) in &words {
         let errors = page::wrong(folder, word, &library);
         assert!(errors.is_empty(), "{}", errors.join("\n"));
         pages.push(Page {
             folder: folder.to_string(),
             name: folder.replace('-', "_"),
-            meaning: word.meaning.join(" "),
+            meaning: bare(&word.meaning.join(" "), &library),
             text: page::write(folder, word, &library),
+            rows: rows(folder, word, &library),
+            pairs: page::pairs(word).into_iter().map(|(role, text)| { let line = page::heard(&page::line(&role, &text, &library)); (role, line) }).chain(word.thing.iter().map(|t| (page::SOURCE.to_string(), t.clone()))).collect(),
             code: (!word.code.is_empty()).then(|| word.code.clone()),
         });
     }
@@ -402,11 +391,11 @@ fn main() {
         let Some(meaning) = short.or_else(|| text.split("\n\n").find_map(|b| b.split_once('\n').filter(|b| b.0.starts_with('[') && (b.0.ends_with(&format!("](/{folder})")) || b.0.strip_suffix("](/term)").is_some_and(|n| n[1..].replace(' ', "-") == folder.rsplit('/').next().unwrap()) || b.0.ends_with(')') && b.0[1..].split_once("](https://").is_some_and(|l| l.0.to_lowercase().replace(' ', "-") == folder.rsplit('/').next().unwrap()))).map(|b| unlinked(b.1.trim())))) else { continue };
         let name = folder.rsplit('/').next().unwrap().replace('-', "_");
         let block = code(&text);
-        pages.push(Page { folder: folder.into(), name, meaning, text, code: block });
+        pages.push(Page { folder: folder.into(), name, meaning, rows: text.clone(), text, pairs: vec![], code: block });
     }
     let mut joined = BTreeSet::new();
     for p in &pages {
-        if let Some(part) = requirements(&p.text.replace("  \n", "\n")) {
+        if let Some(part) = requirements(&p.rows) {
             assert!(p.code.is_none(), "{} also has code", p.name);
             joined.insert(p.name.clone());
             rules.insert(p.name.clone(), part);
@@ -456,8 +445,8 @@ fn main() {
     let label = |word: &String| {
         if let Some(p) = pages.iter().find(|p| p.name == *word && (said.contains_key(word) || joined.contains(word))) { return p.meaning.clone() }
         let Some((page, code)) = pages.iter().find(|p| p.name == *word).and_then(|p| Some((p, p.code.as_ref()?))) else { return String::new() };
-        if page.meaning.starts_with("Predicate ") && !page.text.contains(&format!("`{code}`")) { return page.meaning.clone() }
-        page.text.lines().find(|l| l.contains(&format!("`{code}`"))).map(|l| unlinked(l.trim())).unwrap_or_else(|| git(&["log", "-1", "--full-history", "--diff-filter=AM", "--format=%s", &args[0], "--", &format!("{}/code", page.folder)], "").trim().to_string())
+        if page.meaning.starts_with("Predicate ") && !page.rows.contains(&format!("`{code}`")) { return page.meaning.clone() }
+        page.rows.lines().find(|l| l.contains(&format!("`{code}`"))).map(|l| unlinked(l.trim())).unwrap_or_else(|| git(&["log", "-1", "--full-history", "--diff-filter=AM", "--format=%s", &args[0], "--", &format!("{}/code", page.folder)], "").trim().to_string())
     };
     rust += &format!("#[allow(dead_code)] const LABELS: [&str; {}] = [{}];\n", order.len(), order.iter().map(|w| quoted(&label(w))).collect::<Vec<_>>().join(", "));
     let mut wgsl = format!("const WORDS: u32 = {words}u;\n");
@@ -556,7 +545,7 @@ fn main() {
             whole_files.push((name, git(&["show", &format!("{}:{path}", args[0])], "")));
         }
     }
-    all_manifests.push(artifact(place, "latest", "", whole_files));
+    all_manifests.push(artifact(place, "latest", "", &[], whole_files));
     for p in pages {
         let mut files = vec![("AGENTS.md", p.text.clone()), ("README.md", p.text)];
         let (rs, wg) = (format!("{}.rs", p.name), format!("{}.wgsl", p.name));
@@ -564,7 +553,7 @@ fn main() {
             files.push((&rs, src.clone() + "\n"));
             if src.lines().all(|l| !part(l) || small(l)) { files.push((&wg, src + "\n")); }
         }
-        all_manifests.push(artifact(place, &p.folder.replace('/', "."), &p.meaning, files));
+        all_manifests.push(artifact(place, &p.folder.replace('/', "."), &p.meaning, &p.pairs, files));
     }
     fs::write(format!("{place}/index.json"), format!("{{\"schemaVersion\":2,\"mediaType\":\"application/vnd.oci.image.index.v1+json\",\"manifests\":[{}]}}", all_manifests.join(","))).unwrap();
 }
@@ -574,10 +563,18 @@ mod tests {
     use super::*;
 
     #[test]
-    fn numbered_sections_are_not_words() {
+    fn sentences_of_both_forms_make_a_page() {
         let files = BTreeMap::from([
+            ("exam/type/trial", "An exam is a type of trial that somebody writes\n"),
+            ("exam/step/order", "The first step follows an order"),
+            ("exam/code/0", "x > y"),
+            ("exam/code/rule", "The code of an exam follows no rule"),
+            ("exam/main.rs", "ignored"),
+            ("type/1", "Rule that sorts"),
+            ("code/1", "Rule for a computer"),
             ("trial/1", "Step that tests a rule\n"),
             ("step/1", "Act in a row"),
+            ("rule/1", "Step that somebody follows"),
             ("order/1", "Rule that puts one thing before another"),
             ("trial/order/10", "Step at the end"),
             ("trial/order/2", "Step after the first"),
@@ -586,37 +583,72 @@ mod tests {
             ("trial/main.rs", "ignored"),
             ("archive/cache/1", "ignored"),
         ]);
-        let (all, words) = numbered(files.keys().copied(), |p| files[p].into());
-        assert_eq!(words.len(), 3);
+        let (all, words) = library(files.keys().copied(), |p| files[p].into());
+        assert_eq!(words.len(), 7);
+        assert_eq!(page::write("exam", &words["exam"], &all), "An exam is a type of [trial](/trial) that somebody writes.  \nThe [code](/code) of an exam follows no [rule](/rule).  \nThe first [step](/step) follows an [order](/order).\n\n[code](/code)  \n```rust\nx > y\n```\n");
+        assert_eq!(page::atoms("exam", &words["exam"], &all)[0], ("exam/type/trial".into(), "An exam is a type of trial that somebody writes".into()));
         let word = &words["trial"];
         assert_eq!(word.code, "x > y");
         assert_eq!(word.blocks["order"], ["Step at the start", "Step after the first", "Step at the end"]);
         let rendered = page::write("trial", word, &all);
-        assert!(rendered.starts_with("[trial](/trial)  \n\u{a0}\u{a0}\u{a0}\u{a0}[Step](/step) that tests a rule"));
+        assert!(rendered.starts_with("[Step](/step) that tests a rule.  \n[order](/order): [Step](/step) at the start.  \n"));
         assert!(rendered.contains("[code](/code)"));
         assert!(page::wrong("trial", word, &all).is_empty());
+    }
+
+    #[test]
+    fn a_word_without_a_page_gets_no_link() {
+        let files = BTreeMap::from([
+            ("exam/type/trial", "An exam is a type of trial that somebody writes"),
+            ("exam/step/order", "The first step follows an order"),
+            ("exam/sign/rule", "It follows a rule"),
+            ("step/AGENTS.md", "older"),
+            ("term/1", "Step in a row"),
+            ("word/1", "Step in a row"),
+            ("deprecation/type/rule", "A deprecation is a rule about words"),
+            ("trial/deprecation/rule", "A rule needs a more exact word"),
+            ("exam/term/word", "The term comes from a word for weighing"),
+            ("trial/type/step", "A trial is a step that tests a rule"),
+            ("site/0", "Some Site https://example.org/"),
+            ("site/type/trial", "Some Site is a trial that anybody can visit"),
+        ]);
+        let (all, words) = library(files.keys().copied(), |p| files[p].into());
+        assert!(page::wrong("exam", &words["exam"], &all).is_empty());
+        let rendered = page::write("exam", &words["exam"], &all);
+        assert!(rendered.contains("The first [step](/step) follows an order."), "{rendered}");
+        assert!(rendered.contains("sign: It follows a rule."), "{rendered}");
+        assert!(rendered.contains("An exam is a type of [trial](/trial) that somebody writes."), "{rendered}");
+        assert!(rendered.contains("The term comes from a word for weighing."), "{rendered}");
+        assert_eq!(page::write("deprecation", &words["deprecation"], &all), "A deprecation is a rule about words.  \n[trial](/trial): A rule needs a more exact word.\n");
+        let site = "[Some Site](https://example.org/) is a [Trial](/trial) that anybody can visit.\n";
+        assert_eq!(page::sketch(&words["site"], &all), site);
+        let read = page::read(site).unwrap();
+        assert_eq!((read.thing.as_deref(), read.meaning[0].as_str()), (Some("Some Site https://example.org/"), "Some Site is a Trial that anybody can visit"));
+        assert!(page::sketch(&words["exam"], &all).contains("The first [step](/step) follows an [Order](/order)."));
     }
 
     #[test]
     fn outside_names_and_passages_keep_their_addresses() {
         let files = BTreeMap::from([
             ("product/1", "Thing that somebody makes"),
+            ("reference/1", "Product that leads to another"),
             ("item/0", "Some Name https://example.org/"),
             ("item/1", "Product that people use"),
             ("item/product/1", "[Product](https://example.org/#use) for two people"),
         ]);
-        let (all, words) = numbered(files.keys().copied(), |p| files[p].into());
+        let (all, words) = library(files.keys().copied(), |p| files[p].into());
         let word = &words["item"];
         assert!(page::wrong("item", word, &all).is_empty());
         let rendered = page::write("item", word, &all);
-        assert!(rendered.starts_with("[Some Name](https://example.org/)"));
-        assert!(rendered.contains("[Product](https://example.org/#use) for two people"));
+        assert!(rendered.starts_with("[Some Name](https://example.org/): [Product](/product) that people use.  \n"));
+        assert!(rendered.contains("[product](/product): [Product](https://example.org/#use) for two people."));
     }
 
     #[test]
     fn requirements_survive_publication() {
         for (sign, op) in [("and", "&"), ("or", "|")] {
             let text = format!("[{sign}](/{sign})  \n    [Predicate](/predicate) that needs a yes from ready {sign} idle");
+            assert_eq!(write(&requirements(&format!("[{sign}](/{sign})\nPredicate, spry needs a yes from ready {sign} idle")).unwrap()), format!("ready {op} idle"));
             assert_eq!(write(&requirements(&text).unwrap()), format!("ready {op} idle"));
         }
         assert!(requirements("[or](/or)\n[Statement](/statement) about a choice").is_none());

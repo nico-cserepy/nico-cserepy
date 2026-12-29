@@ -1,16 +1,7 @@
-[order](/order)  
-    [Rule](/rule) that says which of two things comes first or that neither does
-
-[term](/term)  
-    [Row](/row) of threads in Latin under the name ordo  
-    [Row](/row) in which one thing follows another in English since the late 14th century  
-    [Expression](/expression) that tells somebody to do something
-
-[invariant](/invariant)  
-    [Rule](/rule) that an invariant can often replace by saying which events must be there together
-
-[event](/event)  
-    [Rule](/rule) that puts one event before another only if it could have influenced it
-
-[parallel](/parallel)  
-    [Rule](/rule) that says how long a work takes at least because its longest row has to wait
+An order is a [rule](/rule) that says which of two parts of a group comes first or whether neither does.  
+In causal order an [act](/act) comes before an [event](/event) if the act could have changed it.  
+An [invariant](/invariant) is worth more than an order, because the [statement](/statement) stays true in every state whichever part comes first.  
+For example, one principal sends a [message](/message) before the other can take the [step](/step) that it asks for.  
+If every [computer](/computer) takes a larger [number](/number) than any it has seen, whatever comes later has the larger one.  
+When two parts of the [work](/work) run in [parallel](/parallel), neither has to come first.  
+The term meant a [row](/row) of threads in Latin and a sequence in English by the late fourteenth century.

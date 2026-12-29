@@ -1,14 +1,6 @@
-[not](/not)  
-    [Sign](/sign) that turns the answer of a statement from yes to no or from no to yes
-
-[term](/term)  
-    [Word](/word) that is short for an older one with the meaning no thing
-
-[statement](/statement)  
-    [Sign](/sign) that changes nothing if it stands twice
-
-[state](/state)  
-    [Sign](/sign) that lets an answer turn from yes to no when a new event appears
-
-[language](/language)  
-    [Sign](/sign) that the languages Rust and WGSL write as `!`
+The word not is a [sign](/sign) that turns yes into no and no into yes.  
+An [agent](/agent) who finds no statement about an event in the log knows only that nobody added one.  
+At the [event](/event) itself, the [predicate](/predicate) that it has not happened changes from yes to no.  
+In a [language](/language) such as Rust or WGSL the [code](/code) for not is `!`.  
+A [reduction](/reduction) takes out two signs for not in one [step](/step), because the second one undoes the first.  
+The term is short for an older word meaning nothing.
