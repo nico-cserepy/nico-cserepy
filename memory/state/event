@@ -1,0 +1,1 @@
+If an event changes several numbers, an invocation that reads the state too soon can still see some old numbers and some new ones

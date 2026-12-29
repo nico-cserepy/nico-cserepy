@@ -1,0 +1,1 @@
+A shader can keep a private value that only one invocation sees

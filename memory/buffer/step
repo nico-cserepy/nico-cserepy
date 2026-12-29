@@ -1,0 +1,1 @@
+A buffer can keep what one step writes until the next step reads it

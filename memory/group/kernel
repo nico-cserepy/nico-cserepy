@@ -1,0 +1,1 @@
+In WGSL the invocations of a kernel in one group can share memory that starts at zero

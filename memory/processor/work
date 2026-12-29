@@ -1,0 +1,1 @@
+Even with shared memory, a processor must wait for the work that writes a result to finish before reading it
