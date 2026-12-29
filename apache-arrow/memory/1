@@ -1,0 +1,1 @@
+[Number](https://arrow.apache.org/docs/format/Columnar.html#buffer-alignment-and-padding) of 64 bytes as the best step between the starts of two columns

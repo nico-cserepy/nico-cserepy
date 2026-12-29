@@ -1,0 +1,1 @@
+[Row](https://arrow.apache.org/docs/format/Columnar.html#validity-bitmaps) of bits that says which values are missing

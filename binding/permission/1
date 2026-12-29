@@ -1,0 +1,1 @@
+Rule that also says whether a shader may only read the resource or write to it too

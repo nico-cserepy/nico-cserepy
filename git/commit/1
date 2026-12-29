@@ -1,0 +1,1 @@
+[Commit](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects#_git_commit_objects) that points to one tree and to the commits before it

@@ -1,0 +1,1 @@
+[Order](https://toji.dev/webgpu-best-practices/bind-groups.html#group-indices-matter) that puts what changes least often into the first group

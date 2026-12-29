@@ -1,0 +1,1 @@
+[Limit](https://arxiv.org/html/2607.17571#S3.SS3) that no step may read and write one buffer through two bindings

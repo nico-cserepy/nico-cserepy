@@ -1,0 +1,1 @@
+[Rule](https://bevy.org/learn/quick-start/getting-started/ecs/#your-first-system) as an ordinary function in Rust that runs for all matching things

@@ -1,0 +1,1 @@
+[Group](https://toji.dev/webgpu-best-practices/bind-groups.html#bind-group-reuse) that several pipelines share if they agree on its form

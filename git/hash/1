@@ -1,0 +1,1 @@
+[Hash](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects#_object_storage) that Git calculates from the kind and the length and the content

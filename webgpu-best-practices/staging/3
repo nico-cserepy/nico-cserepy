@@ -1,0 +1,1 @@
+[Row](https://toji.dev/webgpu-best-practices/buffer-uploads.html#buffers-that-are-written-to-frequently) of used buffers that wait for their next turn

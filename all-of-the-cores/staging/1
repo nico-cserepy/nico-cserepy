@@ -1,0 +1,1 @@
+[Buffer](https://surma.dev/things/webgpu/#:~:text=then%20map%20the%20staging%20buffer%20to%20the%20host%20machine) that the device fills and that the host can then read

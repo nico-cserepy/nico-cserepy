@@ -1,0 +1,1 @@
+[Row](https://webgpufundamentals.org/webgpu/lessons/webgpu-copying-data.html#efficiently-using-mappable-buffers) of several buffers in turn so that a program never waits for one

@@ -1,0 +1,1 @@
+[Program](https://nvidia.github.io/warp/stable/index.html#:~:text=JIT%20compiles%20them%20to%20efficient%20kernel%20code) that becomes fast code for the main processor or for CUDA when somebody starts it

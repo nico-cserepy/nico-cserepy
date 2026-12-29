@@ -1,0 +1,1 @@
+[Rule](https://webgpufundamentals.org/webgpu/lessons/webgpu-limits-and-features.html#dont-request-everything) to ask only for the limits that a program needs

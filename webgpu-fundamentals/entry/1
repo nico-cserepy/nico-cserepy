@@ -1,0 +1,1 @@
+[Part](https://webgpufundamentals.org/webgpu/lessons/webgpu-wgsl.html#shaders-only-use-what-their-entry-point-accesses) of a text that asks for no binding because nothing on its way uses one

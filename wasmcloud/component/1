@@ -1,0 +1,1 @@
+[Component](https://wasmcloud.com/docs/concepts/components/#webassembly-wasm-components-are-stateless-sandboxed-binaries) that keeps nothing between two calls

@@ -1,0 +1,1 @@
+[Row](https://codelabs.developers.google.com/your-first-webgpu-app#:~:text=commonly%20referred%20to%20as%20a%20ping%20pong%20pattern) of two buffers of which one holds the last state while a shader writes the next one

@@ -1,0 +1,1 @@
+Row whose length fits steps of four bytes if `bytes % 4 == 0`

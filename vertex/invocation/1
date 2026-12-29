@@ -1,0 +1,1 @@
+Shader that gets the number of its corner under the name `vertex_index`

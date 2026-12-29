@@ -1,0 +1,1 @@
+[Event](https://webgpufundamentals.org/webgpu/lessons/webgpu-compute-shaders.html#races-in-compute-shaders) in which two runs write to one place and nobody knows who wins

@@ -1,0 +1,1 @@
+[Column](https://arrow.apache.org/docs/format/Columnar.html#dictionary-encoded-layout) of numbers that point into a second column with each different value once

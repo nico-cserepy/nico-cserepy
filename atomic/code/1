@@ -1,0 +1,1 @@
+Step such as `atomicAdd(&count[0], 1)` that adds one to a shared number

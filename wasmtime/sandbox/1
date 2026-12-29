@@ -1,0 +1,1 @@
+[Rule](https://docs.wasmtime.dev/security.html#filesystem-access) that a program reaches only the folders that its host hands in

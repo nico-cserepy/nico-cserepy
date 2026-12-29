@@ -1,0 +1,1 @@
+[Memory](https://toji.dev/webgpu-best-practices/buffer-uploads.html#buffers-that-are-written-once-and-never-change) at the start for values that never change again

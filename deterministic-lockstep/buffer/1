@@ -1,0 +1,1 @@
+[Buffer](https://gafferongames.com/post/deterministic_lockstep/#playout-delay-buffer) that waits a moment so that a late message still arrives in time

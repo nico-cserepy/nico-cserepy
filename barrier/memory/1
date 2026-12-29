@@ -1,0 +1,1 @@
+Step `workgroupBarrier()` after which a workgroup can read what its runs wrote
