@@ -1,0 +1,1 @@
+Even when several steps run together, an atomic step leaves no state in which anyone sees it half done
