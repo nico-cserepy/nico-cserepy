@@ -8,6 +8,9 @@
 [computer](/computer)  
     [Processor](/processor) with its own memory if a graphics processor does the work beside it
 
+[name](/name)  
+    [Computer](/computer) that answers only to its own name so that no page from outside can read it under a borrowed one
+
 [agent](/agent)  
     [Computer](/computer) that leaves to an agent whatever no predicate decides
 

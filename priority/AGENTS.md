@@ -17,11 +17,11 @@
 [value](/value)  
     [Value](/value) that is lost if a decision comes one day later
 
-[proposal](/proposal)  
-    [Order](/order) of all proposals because a new word and a message wait for the same yes
-
 [proof](/proof)  
     [Order](/order) with the lowest total loss as Wayne Smith proved in 1956 for work on one machine
+
+[proposal](/proposal)  
+    [Order](/order) of all proposals because a new word and a message wait for the same yes
 
 [recommender](/recommender)  
     [Rule](/rule) with two measures that everybody can read instead of many hidden weights

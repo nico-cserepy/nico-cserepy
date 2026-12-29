@@ -7,8 +7,8 @@
 [component](/component)  
     [Part](https://component-model.bytecodealliance.org/design/why-component-model.html#components) that says in its interface what it needs and what it offers
 
-[world](/world)  
-    [World](https://component-model.bytecodealliance.org/design/worlds.html#wit-worlds) that lists everything a component can reach
-
 [sandbox](/sandbox)  
     [Place](https://webassembly.org#:~:text=sandboxed%20execution%20environment) with a memory of its own that a program cannot leave
+
+[world](/world)  
+    [World](https://component-model.bytecodealliance.org/design/worlds.html#wit-worlds) that lists everything a component can reach

@@ -25,6 +25,9 @@
 [statement](/statement)  
     [Statement](/statement) that begins with one link and stays true without its neighbors
 
+[publication](/publication)  
+    [Step](/step) that stops as a whole if one file shows the home folder of a computer or the mail address of a person
+
 [role](/role)  
     [Role](/role) that the title plays in another subject and that heads one section
 
@@ -33,3 +36,6 @@
 
 [build](/build)  
     [Page](/page) that a build makes from its statements and that nobody writes by hand
+
+[tautonym](/tautonym)  
+    [Page](/page) at the root because the name above it is the first thing that a reader sees

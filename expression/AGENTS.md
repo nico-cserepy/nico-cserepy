@@ -21,11 +21,11 @@
 [statement](/statement)  
     [Text](/text) that a program splits into statements while the exact words stay in the store
 
-[commit](/commit)  
-    [Message](/message) of one commit that names who spoke and when
-
 [event](/event)  
     [Event](/event) that starts one step of the host and adds its statements to the state
+
+[commit](/commit)  
+    [Message](/message) of one commit that names who spoke and when
 
 [hash](/hash)  
     [Text](/text) with the same hash whenever the words are the same

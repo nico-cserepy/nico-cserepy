@@ -6,7 +6,8 @@
     [Act](/act) towards a result since the 1540s
 
 [order](/order)  
-    [Act](/act) that waits for the one before it
+    [Act](/act) that waits for the one before it  
+    [Act](/act) that an agent delays if nobody can undo it and waiting costs nothing
 
 [processor](/processor)  
     [Step](/step) that thousands of things can take together on a graphics processor

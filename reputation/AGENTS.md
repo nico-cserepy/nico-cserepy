@@ -11,8 +11,8 @@
 [commit](/commit)  
     [Value](/value) that others can check if commits show who said what and when
 
-[group](/group)  
-    [Value](/value) that is highest if nobody else joins the same skills and interests
-
 [publication](/publication)  
     [Value](/value) that grows out of all publications under one name
+
+[group](/group)  
+    [Value](/value) that is highest if nobody else joins the same skills and interests

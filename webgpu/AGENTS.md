@@ -31,14 +31,14 @@
 [agenda](/agenda)  
     [Row](https://www.w3.org/TR/webgpu/#command-buffers) of commands that a program can hand in only once
 
+[sandbox](/sandbox)  
+    [Rule](https://www.w3.org/TR/webgpu/#security-uninitialized) that a program may never see memory that it did not fill
+
 [batch](/batch)  
     [Number](https://www.w3.org/TR/webgpu/#dom-gpucomputepassencoder-dispatchworkgroupsindirect) of groups that a device writes itself for the next start
 
 [canvas](/canvas)  
     [Part](https://www.w3.org/TR/webgpu/#canvas-rendering) of a page that hands a new texture to each new picture
-
-[sandbox](/sandbox)  
-    [Rule](https://www.w3.org/TR/webgpu/#security-uninitialized) that a program may never see memory that it did not fill
 
 [adapter](/adapter)  
     [Adapter](https://www.w3.org/TR/webgpu/#adapters) for each graphics processor that a program may use

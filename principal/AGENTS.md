@@ -16,7 +16,7 @@
     [Name](/name) of one place on the web that says who a principal from outside is because only its owner can change what stands there
 
 [expression](/expression)  
-    [Group](/group) of expressions that a program fetches again from that place whenever the principal of the agent sends an expression
+    [Group](/group) of expressions that a program fetches again so that nothing new from this principal is missing
 
 [dictionary](/dictionary)  
     [Human](/human) or group with whom somebody shares words although each of them keeps a dictionary of their own

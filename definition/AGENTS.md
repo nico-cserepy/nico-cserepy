@@ -7,7 +7,8 @@
     [Place](/place) in a program where somebody writes a function
 
 [reader](/reader)  
-    [Text](/text) with which a reader decides whether a word fits a thing
+    [Text](/text) with which a reader decides whether a word fits a thing  
+    [Text](/text) that a reader checks after each change against the first example the page ever gave
 
 [invariant](/invariant)  
     [Statement](/statement) that is true of every thing with this name and of no other thing

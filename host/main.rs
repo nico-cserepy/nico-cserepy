@@ -22,7 +22,16 @@ fn objects(place: &str, newest: &str, published: Option<&String>) -> (usize, Vec
 }
 fn answer(mut door: TcpStream, things: &(usize, Vec<u8>)) -> Option<()> {
     let mut line = String::new();
-    BufReader::new(door.try_clone().ok()?).read_line(&mut line).ok()?;
+    let mut request = BufReader::new(door.try_clone().ok()?);
+    request.read_line(&mut line).ok()?;
+    // A page from outside can give this computer a name of its own and then read what stands here. So only the two real names get an answer.
+    let (mut name, own) = (String::new(), door.local_addr().ok()?);
+    loop {
+        let mut row = String::new();
+        if request.read_line(&mut row).ok()? < 3 { break }
+        if let Some(asked) = row.to_ascii_lowercase().strip_prefix("host:") { name = asked.trim().into() }
+    }
+    if name != own.to_string() && name != format!("localhost:{}", own.port()) { write!(door, "HTTP/1.1 403 Forbidden\r\nContent-Length: 0\r\nConnection: close\r\n\r\n").ok()?; return None }
     let path = line.split(' ').nth(1)?.split('?').next()?.to_string();
     // Only these five paths have an answer, and every answer is something to read.
     let (kind, body) = match path.as_str() {

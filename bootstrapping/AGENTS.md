@@ -17,8 +17,8 @@
 [value](/value)  
     [Step](/step) that has to be useful alone because nobody waits for the last one
 
-[language](/language)  
-    [Work](/work) that a new language needs because nobody else speaks it yet
-
 [dictionary](/dictionary)  
     [Dictionary](/dictionary) that anybody can read so that the next one does not begin with nothing
+
+[language](/language)  
+    [Work](/work) that a new language needs because nobody else speaks it yet

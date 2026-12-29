@@ -7,11 +7,11 @@
 [build](/build)  
     [Statement](/statement) that needs no trust if a second build gives the same file
 
-[hash](/hash)  
-    [Statement](/statement) about one file that holds only if the hash is equal
-
 [reader](/reader)  
     [Statement](/statement) that says which source to read and not that the source is good
+
+[hash](/hash)  
+    [Statement](/statement) about one file that holds only if the hash is equal
 
 [component](/component)  
     [Statement](/statement) that is worth most for a component that runs on the computer of the reader

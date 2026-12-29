@@ -5,11 +5,11 @@
     [Thing](/thing) that somebody has brought forth in Latin under the name productum  
     [Number](/number) that a multiplication gives in English since the early 15th century
 
-[limit](/limit)  
-    [Thing](/thing) that can do only what its maker has put into it
-
 [principal](/principal)  
     [Thing](/thing) that others use without asking its maker each time
+
+[limit](/limit)  
+    [Thing](/thing) that can do only what its maker has put into it
 
 [service](/service)  
     [Thing](/thing) that stays with whoever has it even if its maker stops

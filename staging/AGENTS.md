@@ -8,11 +8,11 @@
 [commit](/commit)  
     [Step](/step) in Git that collects changes in an index before one commit
 
-[buffer](/buffer)  
-    [Buffer](/buffer) that the host fills and from which the device copies
-
 [publication](/publication)  
     [Step](/step) that writes the chosen rows as commits and offers them to others
+
+[buffer](/buffer)  
+    [Buffer](/buffer) that the host fills and from which the device copies
 
 [memory](/memory)  
     [Memory](/memory) that the host fills while the buffer begins if the values never change again

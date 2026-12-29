@@ -20,6 +20,9 @@
 [message](/message)  
     [Component](/component) that sends a message if the principal has said yes to its words
 
+[sandbox](/sandbox)  
+    [Component](/component) that gets the same request twice in a copy of the world so the host can compare the states after each attempt
+
 [decoder](/decoder)  
     [Component](/component) that turns an answer of the state into an act
 

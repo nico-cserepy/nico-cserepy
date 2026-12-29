@@ -98,6 +98,8 @@ pub fn circles(meanings: &BTreeMap<String, String>, all: &Library) -> BTreeSet<V
 pub const KINDS: [&str; 4] = [PAST, "spec", "product", "service"];
 pub const PAST: &str = "term";
 pub const CODE: &str = "code";
+/// The page that a reader sees before any other.
+pub const FIRST: &str = "tautonym";
 #[derive(Default)]
 pub struct Word { pub thing: Option<String>, pub meaning: Vec<String>, pub blocks: BTreeMap<String, Vec<String>>, pub code: String }
 #[derive(Default)]
@@ -154,6 +156,11 @@ pub fn atoms(folder: &str, word: &Word) -> Vec<(String, String)> {
     all
 }
 
+/// What no stranger may see: the home folder of a computer or the mail address of a person. A sign alone, as in this line of code, is none.
+pub fn hidden(text: &str) -> bool {
+    let sign = |c: Option<char>| c.is_some_and(|c| c.is_ascii_alphanumeric());
+    text.split_whitespace().any(|word| ["/Users/", "/home/"].iter().any(|home| word.split_once(home).is_some_and(|(before, after)| !sign(before.chars().next_back()) && sign(after.chars().next()))) || word.split_once('@').is_some_and(|(name, place)| sign(name.chars().next_back()) && sign(place.chars().next()) && place.split_once('.').is_some_and(|(_, end)| sign(end.chars().next()))))
+}
 pub fn git(args: &[&str], input: &[u8]) -> Vec<u8> {
     let mut child = Command::new("git").args(args).stdin(Stdio::piped()).stdout(Stdio::piped()).spawn().unwrap();
     let mut door = child.stdin.take().unwrap();
@@ -212,7 +219,13 @@ pub fn main() {
             new.push(("100644".into(), format!("{folder}/AGENTS.md"), write(folder, word, &all)));
             new.push(("120000".into(), format!("{folder}/README.md"), "AGENTS.md".into()));
         }
+        // The first page explains the name above it. Both files are the same blob, because a profile may not follow a link between files.
+        for name in words.get(FIRST).map_or(vec![], |_| vec!["AGENTS.md", "README.md"]) { new.push(("100644".into(), name.into(), write(FIRST, &words[FIRST], &all))) }
     }
+    // Every file passes here on its way to strangers, whoever has proposed it. One hidden thing stops the whole publication.
+    let shown: Vec<_> = files.iter().filter(|f| !f.2.starts_with(".github/")).collect();
+    let bad: Vec<&str> = shown.iter().zip(contents(&shown.iter().map(|f| f.1.clone()).collect::<Vec<_>>())).filter(|(f, text)| hidden(text) || hidden(&f.2)).map(|(f, _)| f.2.as_str()).collect();
+    if !bad.is_empty() { eprintln!("not for strangers: {}", bad.join(" ")); exit(1) }
     let mut stream: Vec<u8> = vec![];
     for (i, (_, _, text)) in new.iter().enumerate() { stream.extend(format!("blob\nmark :{}\ndata {}\n{text}\n", i + 1, text.len()).bytes()) }
     let who = String::from_utf8(git(&["var", "GIT_COMMITTER_IDENT"], b"")).unwrap();

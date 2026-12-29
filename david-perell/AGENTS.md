@@ -10,11 +10,11 @@
 [definition](/definition)  
     [Definition](https://perell.com/essay/the-microwave-economy/#:~:text=t%20differentiate%20solitude%20from%20loneliness) that separates near neighbors such as solitude and loneliness
 
-[expression](/expression)  
-    [Act](https://perell.com/essay/why-you-should-write/#:~:text=Re%2Dwriting%20is%20re%2Dthinking) of writing that shows a gap in the thought itself
-
 [reader](/reader)  
     [Human](https://perell.com/note/write-for-yourself/#:~:text=Thinking%20about%20thousands%20of%20people%20at%20once%20will%20drive%20you%20crazy) as the one reader for whom a text is written
+
+[expression](/expression)  
+    [Act](https://perell.com/essay/why-you-should-write/#:~:text=Re%2Dwriting%20is%20re%2Dthinking) of writing that shows a gap in the thought itself
 
 [publication](/publication)  
     [Step](https://perell.com/essay/what-the-hell-is-going-on/#:~:text=information%20scarcity%20to%20information%20abundance) that everybody can take so that power moves to whoever chooses what others see
@@ -31,24 +31,27 @@
 [automation](/automation)  
     [Rule](https://perell.com/essay/the-checklist-habit/#:~:text=Make%20checklists%20for%20every%20repeated%20process) for each repeated work that grows with every mistake
 
-[feed](/feed)  
-    [Row](https://perell.com/essay/never-ending-now/#:~:text=only%20consumed%20content%20created%20within%20the%20last%2024%20hours) in which people mostly see what somebody made within the last day
-
-[wiki](/wiki)  
-    [Group](https://perell.com/essay/wiki-strategy/#:~:text=the%20gold%20standard%20for%20internal%20linking) of links between the texts of one author that lets a reader stay
-
 [compression](/compression)  
     [Text](https://perell.com/essay/expression-is-compression/#:~:text=The%20New%20York%20City%20subway%20map%20distorts) that keeps what the reader needs to choose a way although it bends every distance  
     [Step](https://perell.com/essay/expression-is-compression/#:~:text=It%20takes%2050%20gallons%20of%20sap) that boils fifty parts of sap down to one part of syrup
 
+[feed](/feed)  
+    [Row](https://perell.com/essay/never-ending-now/#:~:text=only%20consumed%20content%20created%20within%20the%20last%2024%20hours) in which people mostly see what somebody made within the last day
+
 [reputation](/reputation)  
     [Reputation](https://perell.com/note/build-a-personal-monopoly/#:~:text=your%20unique%20intersection%20of%20skills) for one mixture of skills that nobody else has
+
+[wiki](/wiki)  
+    [Group](https://perell.com/essay/wiki-strategy/#:~:text=the%20gold%20standard%20for%20internal%20linking) of links between the texts of one author that lets a reader stay
 
 [context](/context)  
     [Text](https://perell.com/essay/news-in-the-age-of-abundance/#:~:text=Social%20media%20has%20a%20context%20of%20no%20context) that stands alone in a feed without what came before it
 
 [evergreen](/evergreen)  
     [Rule](https://perell.com/essay/how-i-produce-a-podcast/#:~:text=we%20remove%20ideas%20that%20will%20age%20the%20podcast) to remove every idea that will grow old
+
+[goal](/goal)  
+    [Goal](https://perell.com/essay/annual-review-2019/#:~:text=publicly%20commit%20to%20my%20goals) that somebody says in public so that others can ask about it
 
 [incentive](/incentive)  
     [Number](https://perell.com/essay/teaching-like-a-state/#:~:text=We%20should%20not%20assume%20everything%20important%20can%20be%20measured) that hides everything which nobody can count
@@ -69,9 +72,6 @@
 
 [curation](/curation)  
     [Text](https://perell.com/note/the-soulja-boy-strategy/#:~:text=I%20pull%20a%20Soulja%20Boy%20and%20include%20my%20own%20links) that says what a reader will learn from each link
-
-[goal](/goal)  
-    [Goal](https://perell.com/essay/annual-review-2019/#:~:text=publicly%20commit%20to%20my%20goals) that somebody says in public so that others can ask about it
 
 [serendipity](/serendipity)  
     [Text](https://perell.com/essay/serendipity/#:~:text=Serendipity%20is%20a%20skill) that calls serendipity a skill and tells everybody to publish what they look for  

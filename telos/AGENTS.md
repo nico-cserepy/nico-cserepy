@@ -24,8 +24,8 @@
 [host](/host)  
     [Part](/part) that a host carries out because it needs no more talk
 
-[tree](/tree)  
-    [Tree](/tree) that holds the public pages and the private expressions under one root
-
 [publication](/publication)  
     [Part](/part) that is public because nobody can help with a purpose that they do not know
+
+[tree](/tree)  
+    [Tree](/tree) that holds the public pages and the private expressions under one root

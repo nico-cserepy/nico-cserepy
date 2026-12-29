@@ -7,6 +7,9 @@
 [permission](/permission)  
     [Rule](/rule) that begins where somebody can undo a mistake
 
+[predicate](/predicate)  
+    [Rule](/rule) that says whether to act once when the answer changes to yes or to keep something on while the answer stays yes
+
 [value](/value)  
     [Rule](/rule) that brings value every time without another word if it fits the telos
 
