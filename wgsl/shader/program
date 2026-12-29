@@ -1,0 +1,1 @@
+A shader is a [program](https://www.w3.org/TR/WGSL/#shader-stages-sec) that runs at the vertex, fragment or compute stage

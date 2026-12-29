@@ -1,0 +1,1 @@
+A helper function can add to the count but its [code](https://www.w3.org/TR/WGSL/#function-restriction) may never call the helper itself, even indirectly

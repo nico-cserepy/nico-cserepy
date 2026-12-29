@@ -1,0 +1,1 @@
+To count matches, each compute invocation, or run, can take its grid position as a [sign](https://www.w3.org/TR/WGSL/#builtin-inputs-outputs) of which input to check

@@ -1,0 +1,1 @@
+If the helper adds a [value](https://www.w3.org/TR/WGSL/#:~:text=WGSL%20has%20very%20limited%20implicit%20conversions) of another numeric type, the statement usually needs an explicit conversion first

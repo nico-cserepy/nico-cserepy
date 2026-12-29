@@ -1,0 +1,1 @@
+Each invocation can use private memory, share a [resource](https://www.w3.org/TR/WGSL/#address-space) with its workgroup and read storage that other workgroups can also reach

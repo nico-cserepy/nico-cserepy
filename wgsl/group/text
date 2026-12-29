@@ -1,0 +1,1 @@
+The shader's [text](https://www.w3.org/TR/WGSL/#compute-shader-workgroups) says how many invocations form one group called a workgroup

@@ -1,0 +1,1 @@
+A shared count of type `atomic<u32>` holds an unsigned whole number in a [row](https://www.w3.org/TR/WGSL/#integer-types) of 32 bits

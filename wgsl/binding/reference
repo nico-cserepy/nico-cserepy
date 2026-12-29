@@ -1,0 +1,1 @@
+A group number selects a set of resources and a binding number completes the [reference](https://www.w3.org/TR/WGSL/#resource-interface) by selecting one resource within it

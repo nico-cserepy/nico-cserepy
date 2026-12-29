@@ -1,0 +1,1 @@
+To keep every match in the total, each invocation can add to the shared count in one atomic [step](https://www.w3.org/TR/WGSL/#atomic-builtin-functions)
