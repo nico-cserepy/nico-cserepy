@@ -4,7 +4,7 @@
 [term](/term)  
     [Act](/act) of saying in public in Latin under the name praedicare  
     [Thing](/thing) that a sentence says about somebody in English since the 15th century  
-    Program that answers yes or no
+    [Program](/program) that answers yes or no
 
 [statement](/statement)  
     [Statement](/statement) that sees only the state

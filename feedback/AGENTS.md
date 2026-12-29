@@ -14,13 +14,13 @@
     [Expression](/expression) that says less because the agent only acts for its principal
 
 [invariant](/invariant)  
-    Label of an invariant that got the answer no
+    [Label](/label) of an invariant that got the answer no
 
 [publication](/publication)  
     [Reply](/reply) of others to an early and short text that shows whether a longer one is worth the work
 
-[automation](/automation)  
-    Event in which a rule makes a mistake in front of its owner
-
 [pull](/pull)  
     [Pull](/pull) because the principal then takes a statement over as their own
+
+[automation](/automation)  
+    [Event](/event) in which a rule makes a mistake in front of its owner

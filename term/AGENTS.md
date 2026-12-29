@@ -16,26 +16,26 @@
 [principal](/principal)  
     [Name](/name) that a principal from outside keeps in their own spelling and that never heads a section
 
-[page](/page)  
-    [Page](/page) that is a definition and also an index of the places where the role is used
-
 [role](/role)  
     [Role](/role) that a thing plays if the definition is true of it
 
 [group](/group)  
-    Group of all things that ever played this role if the name has a capital letter
+    [Group](/group) of all things that ever played this role if the name has a capital letter
 
-[blob](/blob)  
-    [Blob](/blob) that holds nothing but this one word
-
-[etymology](/etymology)  
-    [Word](/word) whose past shows why it fits
+[page](/page)  
+    [Page](/page) that is a definition and also an index of the places where the role is used
 
 [scope](/scope)  
     [Name](/name) that takes a narrower role in each section of its page
 
+[blob](/blob)  
+    [Blob](/blob) that holds nothing but this one word
+
 [compression](/compression)  
     [Word](/word) so short that a writer has to decide what matters most
+
+[etymology](/etymology)  
+    [Word](/word) whose past shows why it fits
 
 [word](/word)  
     [Word](/word) that stands alone so that a second thing of the same kind needs a word of its own

@@ -14,11 +14,11 @@
 [expression](/expression)  
     [Row](/row) in which old expressions give the first words and new ones show which word is missing
 
+[value](/value)  
+    [Step](/step) that has to be useful alone because nobody waits for the last one
+
 [language](/language)  
     [Work](/work) that a new language needs because nobody else speaks it yet
 
 [dictionary](/dictionary)  
     [Dictionary](/dictionary) that anybody can read so that the next one does not begin with nothing
-
-[value](/value)  
-    [Step](/step) that has to be useful alone because nobody waits for the last one

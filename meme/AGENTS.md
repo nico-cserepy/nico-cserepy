@@ -1,5 +1,5 @@
 [meme](/meme)  
-    Group of exactly two expressions that have the same meaning
+    [Group](/group) of exactly two expressions that have the same meaning
 
 [term](/term)  
     [Word](/word) that Richard Dawkins made in 1976 for what people copy from each other  

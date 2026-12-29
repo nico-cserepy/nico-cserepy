@@ -2,7 +2,7 @@
     [Part](/part) of a world that a word can name
 
 [term](/term)  
-    Event at which people met to decide in Old English  
+    [Event](/event) at which people met to decide in Old English  
     [Work](/work) or subject that such a meeting was about  
     [Part](/part) of the world without life in later English
 

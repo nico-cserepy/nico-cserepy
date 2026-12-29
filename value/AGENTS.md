@@ -9,14 +9,14 @@
 [principal](/principal)  
     [Number](/number) that differs from one principal to another
 
-[statement](/statement)  
-    [Number](/number) that is zero for a true statement that changes nothing
-
 [agent](/agent)  
     [Number](/number) that an agent can only guess until its principal corrects the guess
 
-[diff](/diff)  
-    [Value](/value) of the diff and not of the whole
+[statement](/statement)  
+    [Number](/number) that is zero for a true statement that changes nothing
 
 [state](/state)  
     [Number](/number) that falls to zero as soon as the principal already has the thing
+
+[diff](/diff)  
+    [Value](/value) of the diff and not of the whole

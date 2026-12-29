@@ -4,14 +4,14 @@
 [term](/term)  
     [Word](/word) that joins contrary with fact in philosophy since 1946
 
-[diff](/diff)  
-    [Diff](/diff) between what happened and what would have happened anyway
-
 [value](/value)  
     [State](/state) that a value needs for comparison because only the difference to it counts
+
+[diff](/diff)  
+    [Diff](/diff) between what happened and what would have happened anyway
 
 [proposal](/proposal)  
     [State](/state) without the proposal that a principal compares with the state after it
 
 [world](/world)  
-    World that a graphics processor can calculate beside the real one
+    [World](/world) that a graphics processor can calculate beside the real one

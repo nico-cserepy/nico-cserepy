@@ -9,23 +9,23 @@
 [state](/state)  
     [Text](/text) that always gets the same answer from the same state
 
+[limit](/limit)  
+    [Limit](/limit) of 25 words for each statement and of one link for each that is no definition
+
+[commit](/commit)  
+    [Text](/text) whose reason stands in the message of its commit
+
 [page](/page)  
     [Text](/text) that begins with the role that a thing plays and goes on with what is always true of it
 
 [language](/language)  
     [Text](/text) in a language that a reader can answer with yes or no
 
-[commit](/commit)  
-    [Text](/text) whose reason stands in the message of its commit
-
 [diff](/diff)  
     [Part](/part) that somebody can accept or refuse alone
 
-[limit](/limit)  
-    [Limit](/limit) of 25 words for each statement and of one link for each that is no definition
+[blob](/blob)  
+    [Blob](/blob) that a store keeps only once
 
 [meme](/meme)  
     [Part](/part) of a meme if a line of code says the same
-
-[blob](/blob)  
-    [Blob](/blob) that a store keeps only once

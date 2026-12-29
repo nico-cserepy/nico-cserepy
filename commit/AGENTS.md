@@ -1,5 +1,5 @@
 [commit](/commit)  
-    Event that keeps a tree together with its reason and the commit before it
+    [Event](/event) that keeps a tree together with its reason and the commit before it
 
 [term](/term)  
     [Act](/act) of bringing together in Latin under the name committere  
@@ -9,16 +9,16 @@
     [Name](/name) for exactly one tree
 
 [order](/order)  
-    Event that comes after the commit which it names as its parent
+    [Event](/event) that comes after the commit which it names as its parent
 
 [hash](/hash)  
     [Hash](/hash) that stands for the whole past
-
-[blob](/blob)  
-    [Place](/place) of the reason because a blob knows neither its name nor its maker
 
 [proposal](/proposal)  
     [Text](/text) in which an agent says why it offers a page
 
 [label](/label)  
     [Statement](/statement) in the first line of its message that says what a new rule demands
+
+[blob](/blob)  
+    [Place](/place) of the reason because a blob knows neither its name nor its maker

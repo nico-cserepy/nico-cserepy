@@ -9,11 +9,11 @@
 [publication](/publication)  
     [Publication](/publication) under a good name because a bad text harms this name
 
+[proof](/proof)  
+    [Act](/act) that shows that somebody believes a statement and not that the statement is true
+
 [automation](/automation)  
     [Automation](/automation) because whoever lets a rule act for them pays for its mistakes
 
 [stake](/stake)  
     [Act](/act) that others believe because it costs more for somebody who only pretends
-
-[proof](/proof)  
-    [Act](/act) that shows that somebody believes a statement and not that the statement is true

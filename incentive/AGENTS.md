@@ -8,11 +8,11 @@
 [reputation](/reputation)  
     [Thing](/thing) that makes a yes honest because the accepted text stands under the name of whoever says it
 
-[agent](/agent)  
-    [Thing](/thing) that can differ between an agent and its principal
-
 [limit](/limit)  
     [Thing](/thing) that is missing when somebody gets paid for each judgment and not for being right
+
+[agent](/agent)  
+    [Thing](/thing) that can differ between an agent and its principal
 
 [automation](/automation)  
     [Thing](/thing) that makes a yes honest because the accepted rule then acts for whoever says it

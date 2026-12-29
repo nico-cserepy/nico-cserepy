@@ -8,8 +8,8 @@
 [language](/language)  
     [Sign](/sign) whose meaning comes from the rules of a language and not from its shape
 
-[signal](/signal)  
-    [Sign](/sign) that somebody sends at a cost
-
 [number](/number)  
     [Number](/number) that stands for the same sign on every computer in the standard Unicode
+
+[signal](/signal)  
+    [Sign](/sign) that somebody sends at a cost

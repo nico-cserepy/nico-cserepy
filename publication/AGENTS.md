@@ -8,11 +8,11 @@
 [permission](/permission)  
     [Step](/step) that needs a permission for every part because nobody can take it back
 
-[automation](/automation)  
-    [Text](/text) that others believe more if its author lets it run as an automation
-
 [signal](/signal)  
     [Signal](/signal) that shows under one name what somebody believes
+
+[automation](/automation)  
+    [Text](/text) that others believe more if its author lets it run as an automation
 
 [reputation](/reputation)  
     [Step](/step) that builds the reputation of one name if the text was useful to others

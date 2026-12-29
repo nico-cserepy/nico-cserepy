@@ -21,9 +21,9 @@
 [proposal](/proposal)  
     [Expression](/expression) that answers a proposal which says who would read the part and what this helps
 
+[entry](/entry)  
+    [Expression](/expression) about exactly the resources that an entry reaches
+
 [telos](/telos)  
     [Expression](/expression) that opens a part of a telos to nobody or to named readers or to everybody  
     [Part](/part) of a telos that stays private because others could prevent it or because it belongs to somebody else
-
-[entry](/entry)  
-    [Expression](/expression) about exactly the resources that an entry reaches

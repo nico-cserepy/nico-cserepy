@@ -1,8 +1,8 @@
 [row](/row)  
-    Group in which each thing has its place after another
+    [Group](/group) in which each thing has its place after another
 
 [term](/term)  
-    Group of things in a line in Old English under the name raew
+    [Group](/group) of things in a line in Old English under the name raew
 
 [order](/order)  
     [Order](/order) that names a first and a next for every place

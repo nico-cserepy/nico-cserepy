@@ -8,8 +8,8 @@
 [statement](/statement)  
     [Sign](/sign) that keeps the parts of a statement together when it stands inside another
 
-[language](/language)  
-    [Sign](/sign) that WGSL demands where a line joins and with or
-
 [tree](/tree)  
     [Sign](/sign) that a tree does not need because its levels already show what belongs together
+
+[language](/language)  
+    [Sign](/sign) that WGSL demands where a line joins and with or

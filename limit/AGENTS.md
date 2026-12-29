@@ -1,5 +1,5 @@
 [limit](/limit)  
-    [Number](/number) that a principal or a thing [never](/never) lets another number exceed
+    [Number](/number) that a principal or a thing [never](/never) lets another number [exceed](/exceed)
 
 [term](/term)  
     [Place](/place) where one field ends and another begins in Latin under the name limes  
@@ -11,6 +11,9 @@
 [predicate](/predicate)  
     [Number](/number) on the right side of the predicate `asked <= most`
 
+[buffer](/buffer)  
+    [Number](/number) of 268435456 bytes for one buffer if a program asks for nothing more
+
 [group](/group)  
     [Number](/number) of 65535 workgroups in one direction of a start
 
@@ -19,9 +22,6 @@
 
 [adapter](/adapter)  
     [Number](/number) that every adapter has to reach
-
-[buffer](/buffer)  
-    [Number](/number) of 268435456 bytes for one buffer if a program asks for nothing more
 
 [code](/code)  
 ```rust

@@ -11,4 +11,4 @@
     [Row](/row) in the order of the dates that belong to the passages themselves
 
 [event](/event)  
-    Event with a date and a place where others can read it
+    [Event](/event) with a date and a place where others can read it

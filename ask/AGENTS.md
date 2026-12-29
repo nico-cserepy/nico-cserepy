@@ -8,11 +8,11 @@
 [state](/state)  
     [Step](/step) after which every statement can use the answer
 
-[predicate](/predicate)  
-    [Step](/step) that is not a predicate because the world can change the answer
-
 [permission](/permission)  
     [Step](/step) that a rule of the principal stops if it would delete something or merge a proposal
+
+[predicate](/predicate)  
+    [Step](/step) that is not a predicate because the world can change the answer
 
 [same](/same)  
     [Step](/step) that takes the known answer if somebody asked the same before

@@ -11,11 +11,11 @@
 [processor](/processor)  
     [Interface](/interface) such as WebGPU through which a program reaches the graphics processor of any maker
 
-[message](/message)  
-    [Place](/place) with rules for more than the order of messages
-
 [component](/component)  
     [Place](/place) that shows everything a component can do outside itself
+
+[message](/message)  
+    [Place](/place) with rules for more than the order of messages
 
 [spec](/spec)  
     [Place](/place) and not the spec that describes it

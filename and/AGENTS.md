@@ -10,8 +10,8 @@
 [order](/order)  
     [Sign](/sign) that gives the same answer in any order
 
-[language](/language)  
-    [Sign](/sign) that the languages Rust and WGSL write as `&`
-
 [parallel](/parallel)  
     [Sign](/sign) that lets many helpers join their answers without waiting
+
+[language](/language)  
+    [Sign](/sign) that the languages Rust and WGSL write as `&`

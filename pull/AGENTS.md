@@ -14,11 +14,11 @@
 [agent](/agent)  
     [Text](/text) from which every agent answers from then on
 
-[diff](/diff)  
-    [Expression](/expression) that says yes to the diff and not to the page around it
-
 [publication](/publication)  
     [Step](/step) that lets everybody read the accepted text under the name of its principal
+
+[diff](/diff)  
+    [Expression](/expression) that says yes to the diff and not to the page around it
 
 [signal](/signal)  
     [Signal](/signal) that a proposal was useful

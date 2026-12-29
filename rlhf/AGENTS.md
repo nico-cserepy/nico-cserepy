@@ -1,5 +1,5 @@
 [RLHF](https://arxiv.org/abs/2203.02155)  
-    Algorithm that trains a language model with feedback from people who judge its answers
+    [Algorithm](/algorithm) that trains a language model with feedback from people who judge its answers
 
 [feedback](/feedback)  
     [Order](https://arxiv.org/abs/2203.02155#:~:text=a%20dataset%20of%20rankings%20of%20model%20outputs) in which people put several answers of one model

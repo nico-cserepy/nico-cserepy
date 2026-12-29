@@ -8,8 +8,8 @@
 [state](/state)  
     [Statement](/statement) that something only grows
 
-[definition](/definition)  
-    [Statement](/statement) that is true of the thing and of nothing else while every other line is only true of the thing
+[limit](/limit)  
+    [Statement](/statement) that says which number a thing never passes
 
 [agent](/agent)  
     [Statement](/statement) that each agent can check alone if everything about one thing lies there
@@ -17,35 +17,35 @@
 [order](/order)  
     [Statement](/statement) that one thing never happens before another
 
+[definition](/definition)  
+    [Statement](/statement) that is true of the thing and of nothing else while every other line is only true of the thing
+
 [commit](/commit)  
     [Statement](/statement) whose reason stands in the message of the commit that added it
 
 [event](/event)  
     [Statement](/statement) that something happens at last if it also names a limit for the time
 
-[limit](/limit)  
-    [Statement](/statement) that says which number a thing never passes
-
 [group](/group)  
     [Statement](/statement) that puts all things of one name into a larger group
-
-[same](/same)  
-    [Statement](/statement) that two values are always equal
 
 [number](/number)  
     [Statement](/statement) that says how many there are such as exactly one or at least one
 
-[not](/not)  
-    [Statement](/statement) that something never happens
+[same](/same)  
+    [Statement](/statement) that two values are always equal
 
 [label](/label)  
     [Statement](/statement) whose label says what should have been true
 
-[part](/part)  
-    [Statement](/statement) that says which part a thing always has
+[not](/not)  
+    [Statement](/statement) that something never happens
 
 [step](/step)  
     [Statement](/statement) that a step leaves something as it was
+
+[part](/part)  
+    [Statement](/statement) that says which part a thing always has
 
 [or](/or)  
     [Statement](/statement) that holds under a condition because it is also true if the condition fails

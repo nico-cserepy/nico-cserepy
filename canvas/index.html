@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8"><title>graph</title><meta name="viewport" content="width=device-width">
+<style>
+:root { color-scheme: light dark; --page: #fcfcfb; --ink: #1c1c1a; --soft: #6b6a66 }
+@media (prefers-color-scheme: dark) { :root { --page: #1a1a19; --ink: #f2f1ee; --soft: #a3a29d } }
+body { margin: 0; height: 100vh; display: flex; flex-direction: column; background: var(--page); color: var(--ink); font: 14px system-ui }
+p { margin: 12px 16px; display: flex; flex-wrap: wrap; gap: 6px 20px } b { font-weight: 600; font-variant-numeric: tabular-nums } span { color: var(--soft) }
+i { display: inline-block; width: 9px; height: 9px; border-radius: 9px; margin-right: 5px } a { color: inherit }
+canvas { flex: 1; min-height: 0; width: 100%; display: block } pre { margin: 0 16px 12px; min-height: 3.6em; white-space: pre-wrap; color: var(--soft); font: 12px ui-monospace, monospace }
+</style>
+<p id="numbers">…</p><canvas></canvas><pre id="text">Point at a commit to read it.</pre>
+<script type="module">
+// The address is the question: ?after=<place> shows what came after it, ?row=<place> shows one thing and its links.
+const ask = new URLSearchParams(location.search), show = document.querySelector('#numbers'), said = document.querySelector('#text');
+const get = async path => { const r = await fetch(path); if (!r.ok) throw Error(path); return r };
+
+// The encoder runs in the JavaScript engine of the browser. It gets nothing but the bytes in its own memory.
+async function run(program, input) {
+  const { memory, room, block } = (await WebAssembly.instantiate(program, {})).instance.exports;
+  const from = room(input.length); new Uint8Array(memory.buffer).set(input, from);
+  const at = block(from, input.length), size = new DataView(memory.buffer).getUint32(at, true);
+  return new Uint8Array(memory.buffer.slice(at + 4, at + 4 + size));
+}
+
+try {
+  const [objects, program, code, published] = await Promise.all([get('objects').then(r => r.arrayBuffer()), get('encoder.wasm').then(r => r.arrayBuffer()), get('main.wgsl').then(r => r.text()), get('published').then(r => r.text())]);
+  const start = performance.now(), bytes = await run(program, new Uint8Array(objects)), took = performance.now() - start;
+  const block = new Uint32Array(bytes.buffer), [things, links] = block, column = i => block.subarray(block[4 + i], block[5 + i]);
+  const kinds = [0, 0, 0, 0, 0]; for (const k of column(1)) kinds[k]++;
+  const after = Number(ask.get('after') ?? 0), row = ask.has('row') ? Number(ask.get('row')) : -1;
+  const part = (name, value, color) => { const s = document.createElement('span'), b = document.createElement('b'); if (color) { const i = document.createElement('i'); i.style.background = color; s.append(i) } b.textContent = value.toLocaleString('en'); b.style.color = 'var(--ink)'; s.append(b, ' ' + name); return s };
+  const way = (text, to) => { const a = document.createElement('a'); a.href = to; a.textContent = text; return a };
+  show.replaceChildren(part('commits', kinds[1], '#eb6834'), part('trees', kinds[2], '#1baf7a'), part('blobs', kinds[3], '#2a78d6'), part('links', links), part('not published yet', things - Number(published)), part('ms to encode', Math.round(took)), way('all', '?'), way('only new', '?after=' + published));
+
+  const adapter = await navigator.gpu?.requestAdapter(); if (!adapter) throw Error('This browser has no WebGPU.');
+  const device = await adapter.requestDevice({ requiredLimits: { maxStorageBufferBindingSize: Math.max(bytes.length, 134217728), maxBufferSize: Math.max(bytes.length, 268435456) } });
+  device.addEventListener('uncapturederror', e => said.textContent = e.error.message);
+  const canvas = document.querySelector('canvas'), context = canvas.getContext('webgpu'), format = navigator.gpu.getPreferredCanvasFormat();
+  context.configure({ device, format, alphaMode: 'premultiplied' });
+  const data = device.createBuffer({ label: 'block', size: bytes.length, usage: GPUBufferUsage.STORAGE, mappedAtCreation: true }); new Uint8Array(data.getMappedRange()).set(bytes); data.unmap();
+  const view = device.createBuffer({ label: 'view', size: 32, usage: GPUBufferUsage.UNIFORM | GPUBufferUsage.COPY_DST });
+  const module = device.createShaderModule({ label: 'canvas', code });
+  const form = device.createBindGroupLayout({ entries: [{ binding: 0, visibility: GPUShaderStage.VERTEX, buffer: { type: 'read-only-storage' } }, { binding: 1, visibility: GPUShaderStage.VERTEX, buffer: {} }] });
+  const layout = device.createPipelineLayout({ bindGroupLayouts: [form] }), blend = { color: { srcFactor: 'one', dstFactor: 'one-minus-src-alpha' }, alpha: { srcFactor: 'one', dstFactor: 'one-minus-src-alpha' } };
+  const pipe = (vertex, fragment, topology) => device.createRenderPipelineAsync({ label: vertex, layout, vertex: { module, entryPoint: vertex }, fragment: { module, entryPoint: fragment, targets: [{ format, blend }] }, primitive: { topology } });
+  const [lines, dots] = await Promise.all([pipe('line', 'thread', 'line-list'), pipe('thing', 'dot', 'triangle-strip')]);
+  const group = device.createBindGroup({ layout: form, entries: [{ binding: 0, resource: { buffer: data } }, { binding: 1, resource: { buffer: view } }] });
+  let chosen = row;
+  const draw = () => {
+    canvas.width = canvas.clientWidth * devicePixelRatio; canvas.height = canvas.clientHeight * devicePixelRatio;
+    device.queue.writeBuffer(view, 0, new Float32Array([canvas.width / devicePixelRatio, canvas.height / devicePixelRatio, after, things - 1, Number(published), chosen]));
+    const encoder = device.createCommandEncoder(), pass = encoder.beginRenderPass({ colorAttachments: [{ view: context.getCurrentTexture().createView(), loadOp: 'clear', storeOp: 'store', clearValue: [0, 0, 0, 0] }] });
+    pass.setBindGroup(0, group); pass.setPipeline(lines); pass.draw(2, links - column(2)[after], 0, column(2)[after]); pass.setPipeline(dots); pass.draw(4, things - after, 0, after); pass.end();
+    device.queue.submit([encoder.finish()]);
+  };
+  const tell = i => { const [start, text] = [column(8), new Uint8Array(bytes.buffer, block[4 + 9] * 4)], hash = [...column(0).subarray(8 * i, 8 * i + 8)].map(w => w.toString(16).padStart(8, '0')).join(''); said.textContent = `${i}  ${['', 'commit', 'tree', 'blob', 'tag'][column(1)[i]]}  ${hash}\n` + new TextDecoder().decode(text.subarray(start[i], Math.min(start[i + 1], start[i] + 1200))).split('\n\n').slice(column(1)[i] === 1 ? 1 : 0).join('\n').slice(0, 300) };
+  // The place under the pointer is the nearest commit, because commits are the only things with a reason.
+  const commits = [...column(1).keys()].filter(i => column(1)[i] === 1 && i >= after);
+  canvas.onpointermove = e => { const x = ((e.offsetX / canvas.clientWidth * 2 - 1) + 0.97) / 1.94 * (things - 1 - after) + after; chosen = commits.reduce((a, b) => Math.abs(b - x) < Math.abs(a - x) ? b : a, commits[0]); tell(chosen); draw() };
+  canvas.onpointerleave = () => { chosen = row; if (row >= 0) tell(row); draw() };
+  if (row >= 0) tell(row);
+  new ResizeObserver(draw).observe(canvas);
+} catch (problem) { said.textContent = String(problem) }
+</script>
+</html>

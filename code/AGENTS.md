@@ -3,7 +3,7 @@
 
 [term](/term)  
     [Part](/part) of a tree and later a book of wooden tablets in Latin under the name codex  
-    Group of laws in English since about 1300  
+    [Group](/group) of laws in English since about 1300  
     [Text](/text) of a program
 
 [definition](/definition)  
@@ -12,11 +12,11 @@
 [name](/name)  
     [Text](/text) that uses other pages by their names
 
-[statement](/statement)  
-    [Statement](/statement) with the fewest signs that are enough
-
 [predicate](/predicate)  
     [Predicate](/predicate) wherever a yes or no is enough
+
+[statement](/statement)  
+    [Statement](/statement) with the fewest signs that are enough
 
 [build](/build)  
     [Part](/part) that a build joins with all others into one program
