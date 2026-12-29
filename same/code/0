@@ -1,0 +1,1 @@
+fn same(world: &World, word: &str) -> Option<String> { below(world, word).filter(|commit| tree(world, word) == root(world, commit)) }
