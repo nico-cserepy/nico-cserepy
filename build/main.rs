@@ -270,21 +270,34 @@ fn artifact(place: &str, tag: &str, meaning: &str, files: Vec<(&str, String)>) -
     format!("{{{},\"annotations\":{{\"org.opencontainers.image.ref.name\":{}}}}}", stored(place, "application/vnd.oci.image.manifest.v1+json", &manifest), quoted(tag))
 }
 
+/// A definition that its keywords turned into a function: the names of its numbers and its text for the graphics processor.
+struct Said { numbers: Vec<String>, shader: String }
+
 /// A page whose code is nothing but arms of a macro makes its word a keyword. One macro gets the arms of all keywords and reads every definition
 /// that links to one. It takes the keywords in their order and ignores each word without a link, so the definition itself becomes a function.
-fn keywords(pages: &[Page]) -> String {
+fn keywords(pages: &[Page]) -> (String, BTreeMap<String, Said>) {
     let arms: Vec<(&str, Vec<(&str, &str)>)> = pages.iter().filter_map(|p| Some((p.name.as_str(), p.code.as_ref()?.lines().map(|l| l.split_once(" => ").filter(|l| l.0.starts_with(['$', '[']))).collect::<Option<Vec<_>>>()?))).collect();
     let said: Vec<(&str, &str)> = pages.iter().filter_map(|p| Some((p.name.as_str(), p.text.lines().nth(1)?.trim()))).filter(|(_, line)| line.starts_with('[') && arms.iter().any(|a| line.contains(&format!("[{0}](/{0})", a.0)) || line.split(' ').any(|w| w == a.0))).collect();
-    if said.is_empty() { return String::new() }
-    let mut out = String::from("/// The state is { name [parts] (sign) (body) }, and each word hands it on to the next one.\nmacro_rules! read {\n    ({ $n:ident [$($p:ident)*] ($($s:tt)*) ($($b:tt)+) }) => { #[allow(dead_code)] pub mod $n {\n        pub fn holds($($p: f32),*) -> bool { $($s)* ($($b)+) }\n        pub const SHADER: &str = concat!(\"fn \", stringify!($n), \"_(\", $(stringify!($p), \": f32, \",)* \") -> bool { return \", stringify!($($s)* ($($b)+)), \"; }\");\n    } };\n    ({ $n:ident $p:tt $s:tt () }) => {};\n");
+    if said.is_empty() { return Default::default() }
+    let mut out = String::from("/// The state is { name [numbers] (sign) (body) }, and each word hands it on to the next one.\nmacro_rules! read {\n    ({ $n:ident [$($p:ident)*] ($($s:tt)*) ($($b:tt)+) }) => { #[allow(dead_code)] pub mod $n {\n        pub fn holds($($p: f32),*) -> bool { $($s)* ($($b)+) }\n        pub const NUMBERS: &[&str] = &[$(stringify!($p)),*];\n        pub const SHADER: &str = concat!(\"fn \", stringify!($n), \"_holds(\", $(stringify!($p), \": f32, \",)* \") -> bool { return \", stringify!($($s)* ($($b)+)), \"; }\");\n    } };\n    ({ $n:ident $p:tt $s:tt () }) => { #[allow(dead_code)] pub mod $n { pub const NUMBERS: &[&str] = &[]; pub const SHADER: &str = \"\"; } };\n");
     for (word, lines) in &arms {
         for (from, to) in lines { out += &format!("    ({{ $n:ident {from} }} [{word}] $l:tt $($r:tt)*) => {{ read!{{ {{ $n {to} }} $($r)* }} }};\n") }
         out += &format!("    ($s:tt [{word}] $l:tt $($r:tt)*) => {{ compile_error!(\"this keyword does not fit here: {word}\"); }};\n    ($s:tt {word} $($r:tt)*) => {{ compile_error!(\"this keyword needs its link: {word}\"); }};\n");
     }
     out += "    ($s:tt [$w:ident] $l:tt $($r:tt)*) => { compile_error!(concat!(\"this link has no macro: \", stringify!($w))); };\n    ($s:tt $w:tt $($r:tt)*) => { read!{ $s $($r)* } };\n}\n";
     // The first word says what kind of thing it is, and only the words after it change the code.
-    for (name, line) in said { let rest = line.split_once(')').map_or("", |l| l.1).replace(['`', '\''], " "); out += &format!("read!{{ {{ {name} [] () () }}{rest} }}\n") }
-    out
+    for (name, line) in &said { let rest = line.split_once(')').map_or("", |l| l.1).replace(['`', '\''], " "); out += &format!("read!{{ {{ {name} [] () () }}{rest} }}\n") }
+    // Only Rust itself runs a macro, so a small program asks it for what the graphics processor needs.
+    let place = env::temp_dir().join(format!("build-{}", id()));
+    fs::create_dir_all(&place).unwrap();
+    let ask = said.iter().map(|(name, _)| format!("println!(\"{name}\\t{{}}\\t{{}}\", {name}::NUMBERS.join(\" \"), {name}::SHADER);")).collect::<String>();
+    fs::write(place.join("said.rs"), format!("{out}fn main() {{ {ask} }}\n")).unwrap();
+    let done = Command::new("rustc").args(["--edition", "2021", "-A", "warnings", "-o"]).arg(place.join("said")).arg(place.join("said.rs")).status().expect("rustc").success();
+    let answer = if done { Command::new(place.join("said")).output().unwrap().stdout } else { vec![] };
+    fs::remove_dir_all(&place).ok();
+    if !done { exit(1) }
+    let found = String::from_utf8(answer).unwrap().lines().filter_map(|l| { let mut l = l.split('\t'); let (name, numbers, shader) = (l.next()?, l.next()?, l.next()?); (!shader.is_empty()).then(|| (name.into(), Said { numbers: numbers.split(' ').map(String::from).collect(), shader: shader.into() })) }).collect();
+    (out, found)
 }
 fn main() {
     let args: Vec<String> = env::args().skip(1).collect();
@@ -304,12 +317,15 @@ fn main() {
         }
         pages.push(Page { folder: folder.into(), name, meaning, text, code: block });
     }
-    let mut fields = BTreeSet::new();
+    let (macros, said) = keywords(&pages);
+    // One rule is said once. The sentence counts, because a human and the program read the same words there.
+    for name in said.keys() { if leaves.remove(name).is_some() { eprintln!("{name} says its rule twice, so only its definition counts") } }
+    let mut fields: BTreeSet<String> = said.iter().flat_map(|(name, s)| s.numbers.iter().map(move |n| format!("{name}_{n}"))).collect();
     for src in leaves.values() {
         let mut locals = BTreeSet::new();
         leaf_fields(src, &mut locals, &mut fields);
     }
-    let mut open: BTreeSet<String> = rules.iter().filter(|(_, p)| !uses(p).is_empty()).flat_map(|(w, p)| uses(p).into_iter().chain([w.clone()])).chain(leaves.keys().cloned()).collect();
+    let mut open: BTreeSet<String> = rules.iter().filter(|(_, p)| !uses(p).is_empty()).flat_map(|(w, p)| uses(p).into_iter().chain([w.clone()])).chain(leaves.keys().chain(said.keys()).cloned()).collect();
     let mut order: Vec<String> = vec![];
     while !open.is_empty() {
         let mut next: Vec<String> = open.iter().filter(|w| rules.get(*w).map_or(true, |p| uses(p).iter().all(|u| u == *w || order.contains(u)))).cloned().collect();
@@ -324,11 +340,16 @@ fn main() {
     if env::var("BUILD_NO_REF").is_err() {
         git(&["update-ref", "refs/heads/build", &format!("refs/tree/{root}")], "");
     }
-    eprintln!("{} trees, {} of them new, {} words in {} u32 slots, {} leaf predicates, {} world fields", store.trees, store.new.len(), order.len(), words, leaves.len(), fields.len());
+    eprintln!("{} trees, {} of them new, {} words in {} u32 slots, {} leaf predicates, {} world fields", store.trees, store.new.len(), order.len(), words, leaves.len() + said.len(), fields.len());
 
     let mut rust = format!("#[allow(dead_code)] const WORDS: usize = {words};\n#[allow(dead_code)] const NAMES: [&str; {}] = [{}];\n", order.len(), order.iter().map(|w| format!("\"{w}\"")).collect::<Vec<_>>().join(", "));
-    // The label of a rule is the first line of the commit that last changed its code, so a no can say what should have been true.
-    let label = |word: &String| pages.iter().find(|p| p.name == *word && p.code.is_some()).map_or(String::new(), |p| git(&["log", "-1", "--full-history", "--diff-filter=AM", "--format=%s", &args[0], "--", &format!("{}/code", p.folder)], "").trim().to_string());
+    // The label of a rule is its own sentence, so a no can say what should have been true: the definition, or else the line that repeats the code.
+    // Only if the page says nothing about the rule, the first line of the commit that last changed the code has to do.
+    let label = |word: &String| {
+        if let Some(p) = pages.iter().find(|p| p.name == *word && said.contains_key(word)) { return p.meaning.clone() }
+        let Some((page, code)) = pages.iter().find(|p| p.name == *word).and_then(|p| Some((p, p.code.as_ref()?))) else { return String::new() };
+        page.text.lines().find(|l| l.contains(&format!("`{code}`"))).map(|l| unlinked(l.trim())).unwrap_or_else(|| git(&["log", "-1", "--full-history", "--diff-filter=AM", "--format=%s", &args[0], "--", &format!("{}/code", page.folder)], "").trim().to_string())
+    };
     rust += &format!("#[allow(dead_code)] const LABELS: [&str; {}] = [{}];\n", order.len(), order.iter().map(|w| quoted(&label(w))).collect::<Vec<_>>().join(", "));
     let mut wgsl = format!("const WORDS: u32 = {words}u;\n");
     if !fields.is_empty() {
@@ -346,6 +367,11 @@ fn main() {
         rust += &format!("#[allow(dead_code)] fn leaf_{name}(w: &World) -> bool {{\n{}}}\n", rewrite_leaf(src, &fields, false));
         wgsl += &format!("fn leaf_{name}(w: World) -> bool {{\n{}}}\n", rewrite_leaf(src, &fields, true));
     }
+    for (name, s) in &said {
+        let numbers = s.numbers.iter().map(|n| format!("w.{name}_{n}")).collect::<Vec<_>>().join(", ");
+        rust += &format!("#[allow(dead_code)] fn leaf_{name}(w: &World) -> bool {{ {name}::holds({numbers}) }}\n");
+        wgsl += &format!("{}\nfn leaf_{name}(w: World) -> bool {{ return {name}_holds({numbers}); }}\n", s.shader);
+    }
     for line in pages.iter().filter_map(|p| p.code.as_ref()).flat_map(|c| c.lines()).filter(|l| small(l)) { rust += &format!("{line}\n"); wgsl += &format!("{line}\n"); }
     let program: String = pages.iter().filter_map(|p| p.code.as_ref()).flat_map(|c| c.lines()).filter(|l| part(l) && !small(l)).map(|l| format!("{l}\n")).collect();
     rust += "#[allow(dead_code)] fn graph(bits: &[u32; WORDS]) -> bool {\n";
@@ -360,10 +386,11 @@ fn main() {
     rust += &format!("  return {body};\n}}\n");
     wgsl += &format!("  return {body};\n}}\n");
 
-    if !leaves.is_empty() {
+    let leaf = |w: &String| leaves.contains_key(w) || said.contains_key(w);
+    if !leaves.is_empty() || !said.is_empty() {
         let mut derived = BTreeSet::new();
         for w in &order {
-            if leaves.contains_key(w) {
+            if leaf(w) {
                 derived.insert(w.clone());
             } else if let Some(p) = rules.get(w) {
                 let u = uses(p);
@@ -378,7 +405,7 @@ fn main() {
             if !derived.contains(w) { continue; }
             let slot = i / 32;
             let bit = i % 32;
-            if leaves.contains_key(w) {
+            if leaf(w) {
                 rust += &format!("  let {w}_ = leaf_{w}(w);\n  if {w}_ {{ bits[{slot}] |= 1u32 << {bit}; }}\n");
                 wgsl += &format!("  let {w}_ = leaf_{w}(w);\n  if {w}_ {{ bits[{slot}u] |= 1u << {bit}u; }}\n");
             } else if let Some(p) = rules.get(w) {
@@ -402,7 +429,7 @@ fn main() {
         wgsl += "    default: { return false; }\n  }\n}\n";
     }
 
-    rust += &keywords(&pages);
+    rust += &macros;
 
     let Some(place) = args.get(1) else { print!("{rust}"); return };
     pages.sort_by_key(|p| (order.iter().position(|w| *w == p.name).unwrap_or(order.len()), p.name.clone()));
