@@ -1,0 +1,1 @@
+Two components can call each other's functions through an interface while each keeps its own memory
