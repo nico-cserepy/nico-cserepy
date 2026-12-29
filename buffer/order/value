@@ -1,0 +1,1 @@
+If one program changes the value of a byte and another reads it, the order can affect what the second program reads

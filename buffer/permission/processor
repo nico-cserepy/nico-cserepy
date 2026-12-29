@@ -1,0 +1,1 @@
+While the host has permission to read a mapped WebGPU buffer, the graphics processor cannot use that buffer until the host unmaps it
