@@ -1,0 +1,1 @@
+With overflow checks on, adding one to the largest whole [number](https://doc.rust-lang.org/book/ch03-02-data-types.html#integer-types) a type can hold crosses its limit and can stop a test
