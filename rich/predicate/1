@@ -1,0 +1,1 @@
+Predicate that says yes only if `danger >= level - 2.0`
