@@ -1,0 +1,1 @@
+[Rule](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html#ownership-rules) that each value has one owner and disappears with this owner
