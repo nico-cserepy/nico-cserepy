@@ -1,0 +1,1 @@
+An agent can use a hook to check files locally before each new commit
