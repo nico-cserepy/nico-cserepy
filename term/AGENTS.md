@@ -1,0 +1,41 @@
+[term](/term)  
+    [Name](/name) that has exactly one definition in the dictionary
+
+[term](/term)  
+    [Place](/place) where something ends in Latin under the name terminus  
+    Limit in time in English since about 1200  
+    [Word](/word) with one exact sense since the late 14th century  
+    [Rule](/rule) in a contract
+
+[definition](/definition)  
+    [Name](/name) that its definition can replace in every sentence
+
+[dictionary](/dictionary)  
+    [Name](/name) that joins the dictionary only if a statement cannot do without it
+
+[principal](/principal)  
+    [Name](/name) that a principal from outside keeps in their own spelling and that never heads a section
+
+[page](/page)  
+    [Page](/page) that is a definition and also an index of the places where the role is used
+
+[role](/role)  
+    [Role](/role) that a thing plays if the definition is true of it
+
+[blob](/blob)  
+    Blob that holds nothing but this one word
+
+[etymology](/etymology)  
+    [Word](/word) whose past shows why it fits
+
+[group](/group)  
+    Group of all things that ever played this role if the name has a capital letter
+
+[scope](/scope)  
+    [Name](/name) that takes a narrower role in each section of its page
+
+[compression](/compression)  
+    [Word](/word) so short that a writer has to decide what matters most
+
+[word](/word)  
+    [Word](/word) that stands alone so that a second thing of the same kind needs a word of its own

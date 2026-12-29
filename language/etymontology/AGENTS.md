@@ -34,7 +34,7 @@ The principal is the one for whom an [agent](/agents) acts. The agent can make a
 
 The example is the folder `game/interrupt`. In a [game](/game), a [hero](/game/hero) uses an [interrupt](/game/interrupt) to stop the [cast](/game/cast) of an [enemy](/game/enemy), which is the use of a [spell](/game/spell). A lockout follows, a time in which the enemy cannot use spells of the same kind.
 
-In a computer, an interrupt is a [signal](https://en.wikipedia.org/wiki/Interrupt). The [name](/language/name) is the same, but the [scope](/language/scope) is different, which is the area in which a name has one meaning. For the scope of the game, the choice is the stopped cast with its lockout. This is the meaning for which the agent needs the principal's consent.
+In a computer, an interrupt is a [signal](https://en.wikipedia.org/wiki/Interrupt). The [name](/language/name) is the same, but the [scope](/scope) is different, which is the area in which a name has one meaning. For the scope of the game, the choice is the stopped cast with its lockout. This is the meaning for which the agent needs the principal's consent.
 
 # Proposal
 

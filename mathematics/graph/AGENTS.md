@@ -206,7 +206,7 @@ A word can also be used in a private text. This use is a tie, too, but showing i
 
 ## Scope
 
-A tie holds only within a [scope](/language/scope), the area in which a word has one meaning. It also belongs to one revision, which is one version of the text. If the meaning is revised, the ties of the word have to be looked at again.
+A tie holds only within a [scope](/scope), the area in which a word has one meaning. It also belongs to one revision, which is one version of the text. If the meaning is revised, the ties of the word have to be looked at again.
 
 # Trace
 

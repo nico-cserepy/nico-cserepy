@@ -1,21 +1,16 @@
-[RDF](https://www.w3.org/TR/rdf11-concepts) is a standard for graphs on the web in which things and their relations are named by addresses. It is an example of name in the same sense as in this dictionary: a name there stands for one thing, and this thing can even be a whole graph, a group of connections taken together. The difference is that a name in RDF is an address, while a name in this dictionary is a word.
+[name](/name)  
+    [Word](/word) that stands for exactly one thing within its scope
 
-[Etymology](/etymology) is the history of one word, from its origin to the meaning that it has now. The word name was *nama* in Old English, and even then it had two meanings: the word that people used for a person or a thing, and reputation, which is what others think of somebody. A verb of the same origin, *namian*, meant to give somebody or something a name. Both meanings are still in use today, and in programming a name can refer to a part of a program. Here, a name is a word that stands for one thing within its scope, the area in which the word has this one meaning. The sense of reputation is not meant.
+[term](/term)  
+    [Word](/word) for a person or a thing in Old English under the name nama  
+    Reputation of somebody since about 1300  
+    [Word](/word) that leads to a part of a program
 
-[Computer](/computer) is a machine that runs programs, which are instructions written for it. In a program, a name refers to one part of it, such as a function, a rule that gives exactly one answer to each input. A computer can also find an unknown name: with a language model, a program that has learned from many texts how words are used, it searches by meaning and gets from a description of the thing to its name.
+[scope](/scope)  
+    [Scope](/scope) in which the name keeps this one meaning for a reader
 
-[Human](/human) is a living person. A human needs a name for a thing before writing about it. Whoever meets the name has to know which one thing it stands for, and in this dictionary that is the same on every page. Somebody who does not know the name can search with a phrase that describes the thing, such as *spell-stop* for *interrupt*, the name of an action in a game that stops an opponent's spell.
+[meme](/meme)  
+    [Part](/part) of a meme whose other part is the thing or its definition
 
-[Principal](/principal) is somebody who has means of their own, such as money, and decides about their use, either alone or through an agent. The agent, who acts for the principal, proposes a name for a thing, and the principal chooses the word. Another word is a synonym, a second name for the same thing, only if both words stand for exactly that thing.
-
-[Folder](/folder) is a place on a computer that holds files and other folders. Each name in this dictionary has a folder that bears it, and all these folders lie side by side at the top. The text in each of them is in a file called AGENTS.md, so the file name alone does not say which text is meant. The path does, because it joins the two names: interrupt/AGENTS.md, for example.
-
-[Commit](/commit) is one version of a whole folder that Git has recorded, together with its author, its time and its reason. When a text is changed, its path, which consists of the names of its folder and its file, can stay the same. So the name alone does not say whether the old or the new text is meant. The commit and the path together are an address for one exact text.
-
-[Graph](/graph) is a set of points together with the ties that join one point to another. A name can stand for one point or for a group of ties. The interrupt, an action in a game that stops an opponent's spell, is such a point, and one of its ties leads to the use of the spell. The name of its folder is the name for all its ties together, so one name is enough to speak of the whole group.
-
-[Git](/git) is a program that records the versions of a folder, so that an agent can still read the older ones. It stores the name of a file and its content in two different places: the name stands in a list of what is in the folder, and the content is stored without it. So a file name is not part of the content, and the same text can lie in two places under different names.
-
-[Scope](/scope) is the area in which a word has one particular meaning; here it is the whole dictionary. A name stands for one thing only within its scope; outside, the same word can mean something else. In this dictionary, a name therefore has one meaning on every page, and a second meaning gets a second name. If another page means only a part of what a name covers, the name is too big and becomes two.
-
-[Reification](/reification) is the step that turns an action or a thought into a thing with a name, so that something can be said about it. Before anybody can write about an action, it needs a name: *interrupt*, for example, names the action in a game that stops an opponent's spell. The thing that gets a name can be of any kind, a file or a group as well as an action.
+[human](/human)  
+    [Word](/word) with which a human can speak about a thing that is not there

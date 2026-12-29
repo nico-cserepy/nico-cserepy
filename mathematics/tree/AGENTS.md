@@ -80,7 +80,7 @@ A branch is itself a tree and is therefore called a subtree. Its root is the poi
 
 ## Scope
 
-In this dictionary, a branch is also a [scope](/language/scope), the area in which a word has one meaning. The meaning of `game/interrupt` belongs to the branch `game`. In another branch, the same word can mean something else.
+In this dictionary, a branch is also a [scope](/scope), the area in which a word has one meaning. The meaning of `game/interrupt` belongs to the branch `game`. In another branch, the same word can mean something else.
 
 ## Rename
 

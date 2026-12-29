@@ -84,7 +84,7 @@ The same spelling can have another meaning. In `agents/scope/two-meanings/comput
 
 ## Scope
 
-The [scope](/language/scope) is the area in which a word has one meaning. It leads from each use to the nearest [definition](/language/definition) that fits. For the interrupt in the folder of the position, this is `game/interrupt`. The interrupt in the computer does not fit there, so it is not listed under this meaning.
+The [scope](/scope) is the area in which a word has one meaning. It leads from each use to the nearest [definition](/language/definition) that fits. For the interrupt in the folder of the position, this is `game/interrupt`. The interrupt in the computer does not fit there, so it is not listed under this meaning.
 
 ## Tie
 

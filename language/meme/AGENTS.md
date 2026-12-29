@@ -130,7 +130,7 @@ An [agent](/agents) that meets a name in a text has one string and looks for the
 
 ## Lookup
 
-The agent looks for a folder with this name. The [scope](/language/scope), which is the area in which a name has one meaning, decides which folder counts.
+The agent looks for a folder with this name. The [scope](/scope), which is the area in which a name has one meaning, decides which folder counts.
 
 ## Nearest fit
 

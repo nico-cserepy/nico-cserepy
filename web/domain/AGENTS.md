@@ -10,7 +10,7 @@ In the dictionary, a domain can be a [field](https://en.wiktionary.org/wiki/doma
 
 ## Nearest sense
 
-The word with the nearest sense is [*scope*](/language/scope). In the dictionary, a scope is the [extent](https://www.merriam-webster.com/dictionary/scope) of something, so it says how far something reaches. A domain also has somebody who decides there.
+The word with the nearest sense is [*scope*](/scope). In the dictionary, a scope is the [extent](https://www.merriam-webster.com/dictionary/scope) of something, so it says how far something reaches. A domain also has somebody who decides there.
 
 # Usage
 

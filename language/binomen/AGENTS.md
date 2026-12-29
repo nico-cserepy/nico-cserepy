@@ -76,7 +76,7 @@ An account exists on a host, and the terms of GitHub allow the host to [suspend 
 
 # Scope
 
-The [scope](/language/scope) of a name is the area in which it has one meaning. For the pair, this area is one host.
+The [scope](/scope) of a name is the area in which it has one meaning. For the pair, this area is one host.
 
 ## One host
 
