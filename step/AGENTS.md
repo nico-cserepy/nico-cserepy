@@ -1,7 +1,5 @@
-[Act](/act) that is one part of a longer row.  
-[atomic](/atomic): [Step](/step) that nobody can see half done.  
-[order](/order): [Act](/act) that waits for the one before it.  
-[order](/order): [Act](/act) that an agent delays if nobody can undo it and waiting costs nothing.  
-[Step](/step) that thousands of things can take together on a graphics [processor](/processor).  
-term: [Act](/act) of putting one foot before the other in Old English.  
-term: [Act](/act) towards a result since the 1540s.
+A step is an [act](/act) that is one part of a longer row.  
+Even when several steps run together, an [atomic](/atomic) step leaves no [state](/state) in which anyone sees it half done.  
+If one step needs the result of another, the [order](/order) of the [work](/work) puts the step that supplies the result first.  
+A graphics [processor](/processor) can apply the same step to thousands of independent inputs in [parallel](/parallel).  
+The term meant one footfall in Old English and a move towards a [goal](/goal) by the 1540s.

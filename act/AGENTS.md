@@ -1,7 +1,4 @@
-[Event](/event) that somebody brings about.  
-[event](/event): [Event](/event) with a role for whoever acts.  
-[Act](/act) that counts as the act of a [principal](/principal) if an agent does it with permission.  
-[signal](/signal): [Act](/act) that says more than words because it costs something.  
-term: [Thing](/thing) that somebody has done in Latin under the name actus.  
-term: [Part](/part) of a play in English since the 1510s.  
-term: [Text](/text) that a parliament has made into a law.
+An act is an [event](/event) that a human or a computer brings about.  
+A [principal](/principal) can count an agent's act as their own if they gave [permission](/permission) for it.  
+When a [human](/human) asks a computer to save a file, the computer takes the [role](/role) of doer.  
+The term comes from the Latin word actus for a deed and can also mean part of a play or a law.

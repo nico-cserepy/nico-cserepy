@@ -1,9 +1,7 @@
-[Group](/group) of rows in which each thing has a number and each property has a column.  
-[name](/name): [Name](/name) for what others call an entity component system.  
-[Number](/number) without a meaning as the [name](/name) of a thing.  
-[parallel](/parallel): [Rule](/rule) that says in advance what it reads and what it writes.  
-[predicate](/predicate): [Predicate](/predicate) that finds all things with certain properties.  
-[Order](/order) in memory that both kinds of [processor](/processor) read fast because equal values lie side by side.  
-[row](/row): [Row](/row) of properties for each thing in the world.  
-term: [Thing](/thing) like a flat board in French.  
-term: [Group](/group) of words or numbers in rows and columns in English since the late 14th century.
+A table is a [group](/group) of numbered rows with one column for each property and one row for each part described.  
+In a table of pages, for example, one [column](/column) can give the writer of each page.  
+The [number](/number) of a row can serve as a [name](/name) for the part it describes.  
+A [predicate](/predicate) can then select the rows that meet a [rule](/rule) such as having the same writer.  
+A [processor](/processor) can check many pages quickly when the writers' names lie side by side in [memory](/memory).  
+The [row](/row) at that number gives a [value](/value) for each property of that part.  
+The term came from a French word for a flat board and meant a grid of words or numbers by the late 1300s.

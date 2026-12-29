@@ -1,7 +1,6 @@
-[Group](/group) of all things that exist within one scope.  
-[Group](/group) of everything that a [component](/component) needs and offers.  
-[parallel](/parallel): [Group](/group) of which a graphics processor can calculate thousands at the same time.  
-[scope](/scope): [Group](/group) outside of which no name has a meaning.  
-[Thing](/thing) that a [state](/state) describes at one moment.  
-term: [Act](/act) of living as a human in Old English under the name woruld.  
-term: [Group](/group) of everything that exists in English since about 1200.
+A world is a [group](/group) that includes everything within one scope.  
+For a [component](/component) that world can include everything it needs and everything it offers through its [interface](/interface).  
+A graphics [processor](/processor) can calculate the states of thousands of independent worlds in [parallel](/parallel).  
+The [scope](/scope) sets the boundary within which a [name](/name) has its meaning.  
+Here the [state](/state) of a world at a given time includes every [event](/event) in that world so far.  
+The term comes from the Old English word woruld for human life and meant everything that exists by about 1200.
