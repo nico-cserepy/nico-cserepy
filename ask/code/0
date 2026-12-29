@@ -1,0 +1,1 @@
+fn ask(world: &World, method: &str, path: &str, body: Value) -> Option<Value> { known(world, path, &body).or_else(|| keep(world, path, &body, &from_str(&(world.door)(method, path, &body.to_string())?).ok()?)) }
