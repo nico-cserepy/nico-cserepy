@@ -1,0 +1,23 @@
+[NumPy](https://numpy.org) is a library for the programming language Python with which programs calculate with large tables of numbers. A matrix whose entries are numbers is such a table, so NumPy is a tool for working with a matrix and not an example of one. The word matrix is wider, because an entry can also be a yes or no, or a text.
+
+[Common Crawl](https://commoncrawl.org) is an organization that collects pages from the whole web and gives the collection to everybody. Its data contain an example of a very large matrix: one row and one column for each website, and an entry where one links to the other. It publishes these links for more than a hundred million websites, together with how central each one is.
+
+[Etymology](/etymology) is the history of one word, from its origin to the meaning that it has now. Matrix comes from Latin, where it meant the womb and goes back to mater, "mother"; it reached English in the late 14th century. By the 1550s it was a place in which something develops. Mathematics uses it for a rectangular arrangement of quantities, seen as a set of places for them. Today it is also a mould, the rock around a stone and the title of a film. Here, a matrix is a table with rows and columns in which one row and one column together lead to exactly one entry: a number, a yes or no, or a text. Womb, mould, rock and film are not meant.
+
+[Computer](/computer) is a machine that runs programs, which are instructions written for it. When all rows of a matrix lie one behind the other in its memory, `row * size + column` is the place of an entry. In this code, row and column are the numbers of the entry's row and column, counted from 0, and size is the number of columns. If most entries are empty, only the others are stored; this is called a sparse matrix.
+
+[Human](/human) is a living person. A human reads one row or one column of a matrix and never the whole table. The human also decides which entry stands at a place. In a matrix that shows which words explain which others, this means deciding whether one word helps to explain another, and in which words.
+
+[Name](/name) is a word that stands for one thing within its scope, the area in which the word has this one meaning. The rows and columns of a matrix can have names, sorted so that each name always has the same place. If the entries may be texts too, the table is called an associative array: alice and bob, for example, lead to the entry "cited". A table in which two entries stand at one place is not a matrix.
+
+[Link](/link) is a word or a group of words in a text that leads to a page when somebody clicks on it. A matrix can show which pages link to which: the row is the page with the link, the column is the page it leads to, and the entry is 1 for yes or 0 for no. An empty place counts as 0, so no question is left open. This is called a closed world.
+
+[Graphics card](/graphics-card) is the part of a computer that is built to calculate the pictures for the screen, and it can do the same step on many numbers at once. This suits a matrix in which no entry needs another one: many entries can then be calculated at the same time.
+
+[Graph](/graph) is a set of points together with the ties that join one point to another. A matrix can hold a graph: the entry is 1 where a tie leads from the point of the row to the point of the column, and 0 elsewhere. Mathematics calls this an adjacency matrix. A tie may lead in one direction only. Exchanging rows and columns, which is called transposition, turns every tie round.
+
+[Tensor](/tensor) is a table of numbers with any number of sides, in which one name from each side leads to one number. A matrix of numbers is a tensor with exactly two sides, the rows and the columns. A list has only one side, so it is not a matrix, and neither is a tensor with three or more sides.
+
+[Concordance](/concordance) is a list that gives, for each meaning of a word in this dictionary, all the places among the folders where the word is used with this meaning. In a matrix whose entries are texts that explain one word with another, a row holds all that explains one word, and a column holds how one word is used to explain others. Only the rows have to be written, because a computer collects each column from them as a concordance.
+
+[Embedding](/embedding) is a list of numbers that stands for a thing, made so that similar things have lists that lie near each other. The embeddings of many words form a matrix with one row for each word and a few hundred columns, which have no names and are hard for a human to read. Comparing each embedding with every other gives a second matrix, whose entries say how near two words are.
