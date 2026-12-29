@@ -1,0 +1,1 @@
+When wgpu sends a shader to a browser's WebGPU interface, the [text](https://docs.rs/wgpu/latest/wgpu/enum.ShaderSource.html#:~:text=only%20WGSL%20source%20code%20strings%20are%20accepted) of that shader must be in WGSL

@@ -1,0 +1,1 @@
+Outside a browser, wgpu can reach the graphics processor through an [interface](https://wgpu.rs#:~:text=run%20natively%20on%20Vulkan) such as Vulkan, Metal or Direct3D
