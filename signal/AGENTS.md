@@ -1,8 +1,7 @@
-[Act](/act) that shows others something about somebody that they cannot see directly.  
-[automation](/automation): [Automation](/automation) because whoever lets a rule act for them pays for its mistakes.  
-[proof](/proof): [Act](/act) that shows that somebody believes a statement and not that the statement is true.  
-[publication](/publication): [Publication](/publication) under a good name because a bad text harms this name.  
-[stake](/stake): [Act](/act) that others believe because it costs more for somebody who only pretends.  
-term: [Sign](/sign) in Latin under the name signum.  
-term: [Sign](/sign) for others to begin something in English since the 1590s.  
-term: [Act](/act) with a cost that shows a hidden quality in economics.
+A signal is an [act](/act) that lets others infer a property they cannot observe directly.
+
+1. Someone who recommends a [rule](/rule) can use [automation](/automation) to follow it too.
+2. [latin](/latin): [Signum](/signum) meant a mark, and signalis meant used as a sign.
+3. This can show that someone trusts a rule without giving [proof](/proof) of the [statement](/statement) that the rule is right.
+4. For example, [publication](/publication) can put someone's [reputation](/reputation) at stake.
+5. A [reader](/reader) can trust a signal more if the [stake](/stake) makes it worth giving only for someone with that property.

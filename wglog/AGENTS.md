@@ -1,4 +1,5 @@
-[WGLog](https://arxiv.org/abs/2607.17571): [Program](/program) that finds everything that follows from given statements in a browser through WebGPU.  
-[batch](/batch): [Row](https://arxiv.org/html/2607.17571#S3.SS2) of rounds that the device continues itself until nothing new appears.  
-[binding](/binding): [Limit](https://arxiv.org/html/2607.17571#S3.SS3) that no step may read and write one buffer through two bindings.  
-[lookup](/lookup): [Row](https://arxiv.org/html/2607.17571#S3.SS1) in sorted order that avoids the long waits of a crowded hash table.
+[WGLog](https://arxiv.org/abs/2607.17571): [Program](/program) that finds everything that follows from given statements in a browser through WebGPU.
+
+1. [batch](/batch): [Row](https://arxiv.org/html/2607.17571#S3.SS2) of rounds that the device continues itself until nothing new appears.
+2. [binding](/binding): [Limit](https://arxiv.org/html/2607.17571#S3.SS3) that no step may read and write one buffer through two bindings.
+3. [lookup](/lookup): [Row](https://arxiv.org/html/2607.17571#S3.SS1) in sorted order that avoids the long waits of a crowded hash table.

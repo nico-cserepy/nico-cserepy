@@ -1,8 +1,8 @@
-[Step](/step) that sorts messages by what they need from their reader.  
-[Work](/work) for an [agent](/agent) only where no predicate decides.  
-[message](/message): [Step](/step) that keeps messages that need a reply apart from those that only change the state.  
-[predicate](/predicate): [Row](/row) of predicates that a host can answer without an agent.  
-[Step](/step) that ends with one [recommendation](/recommendation) for each message that needs a reply.  
-term: [Act](/act) of picking out in French under the name triage.  
-term: Order in which doctors help the wounded since the First [world](/world) War.  
-[Order](/order) that puts the reply with the most [value](/value) first.
+Triage is a [step](/step) that puts messages into groups according to what the reader must do, such as answer a question.
+
+1. An [agent](/agent) can decide how to sort messages that no [rule](/rule) covers.
+2. A [message](/message) may change the [state](/state) without asking the reader to reply.
+3. A [host](/host) can apply a [predicate](/predicate) to sort a message without asking an agent.
+4. The [recommendation](/recommendation) then gives the principal one proposed answer to consider first in the agent's [reply](/reply).
+5. The term comes from a French word for picking out and came to mean sorting the wounded for care during the 1914-1918 war.
+6. To set the [order](/order), the agent compares the [value](/value) lost by waiting with how long the reader needs to decide.

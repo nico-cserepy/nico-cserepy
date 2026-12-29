@@ -1,7 +1,7 @@
-[Part](/part) of the state that helps a reader to understand an expression.  
-[Part](/part) that shows which [definition](/definition) fits a word.  
-[expression](/expression): [Group](/group) of all earlier expressions of the same principal.  
-[Part](/part) that a [hash](/hash) leaves out because equal words can mean different things.  
-[Expression](/expression) of somebody else that an agent may read only with a [permission](/permission).  
-term: [Act](/act) of weaving together in Latin under the name contextus.  
-term: [Part](/part) of a text around one passage in English since the 1560s.
+Context is the [part](/part) of the state that helps a reader understand the meaning of an expression, such as an answer to a question.
+
+1. An [expression](/expression) as short as yes can take its meaning from what the [principal](/principal) said earlier.
+2. The [text](/text) of the answer keeps the same [hash](/hash) even when yes answers a different question.
+3. [latin](/latin): [Texere](/texere) meant to weave, and contexere meant to weave together.
+4. An [agent](/agent) with [permission](/permission) to read only the answer may be unable to tell what the principal agreed to.
+5. If the question proposed a [rule](/rule), it can tell the reader which [group](/group) the rule covers.

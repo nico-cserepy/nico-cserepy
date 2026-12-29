@@ -1,9 +1,7 @@
-[Expression](/expression) about a result that causes a diff in the next result.  
-[Expression](/expression) that says less because the [agent](/agent) only acts for its principal.  
-[automation](/automation): [Event](/event) in which a rule makes a mistake in front of its owner.  
-[diff](/diff): [Expression](/expression) that has no value a second time if it stays the same.  
-[Label](/label) of an [invariant](/invariant) that got the answer no.  
-[Expression](/expression) that says most when it comes from the [principal](/principal) who uses the result.  
-[publication](/publication): [Reply](/reply) of others to an early and short text that shows whether a longer one is worth the work.  
-[pull](/pull): [Pull](/pull) because the principal then takes a statement over as their own.  
-term: [Part](/part) of the output of a machine that goes back to its input in English since 1920.
+Feedback is an [expression](/expression) about a result that reaches someone who can use it to shape the next result.
+
+1. An [agent](/agent) can tell the principal how readers reacted, or the principal can read each [message](/message) directly.
+2. A [diff](/diff) can show which statements a [principal](/principal) wants to change.
+3. A [reply](/reply) after [publication](/publication) can help a principal choose whether to write more.
+4. Through a [pull](/pull) the principal shows which [statement](/statement) they accept.
+5. Since 1920 the term has named the [part](/part) of a machine's output that goes back to its input.

@@ -1,8 +1,9 @@
-[Part](/part) that a reader can open only with a permission of its principal.  
-[agent](/agent): [Agent](/agent) who may read the part for its principal and never repeats it to others.  
-[Part](/part) that can become [public](/public) in one step and can never become private again.  
-[repository](/repository): [Repository](/repository) beside the public one and never a folder inside it because one wrong command could publish a folder.  
-[state](/state): [State](/state) in which every part begins so that a mistake keeps something closed instead of opening it.  
-[telos](/telos): [Telos](/telos) as a whole because its reasons say more about a principal than its words.  
-term: [Part](/part) that is set apart from what belongs to the people in Latin under the name privatus.  
-term: [Part](/part) that is not open to everybody in English since the late 14th century.
+Private describes a [part](/part) that only readers with the principal's permission may open.
+
+1. An [agent](/agent) may read for its [principal](/principal) without gaining leave to tell anyone else.
+2. [indoeuropean](/indoeuropean): [Per](/per) meant forward, and what stands in front stands apart.
+3. [latin](/latin): Privatus was the opposite of [publicus](/publicus) and meant set apart from the people.
+4. A single [step](/step) can make a text [public](/public), and closing it again cannot make readers forget it.
+5. A separate [repository](/repository) can keep that text out of the [tree](/tree) the principal publishes.
+6. In the starting [state](/state) each [resource](/resource) stays closed until the principal gives permission.
+7. A private [text](/text) can reveal more about a principal's [telos](/telos) than the principal wants to share.

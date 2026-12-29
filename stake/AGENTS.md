@@ -1,6 +1,6 @@
-[Incentive](/incentive) to be right because somebody loses a thing of value if they are wrong.  
-[automation](/automation): [Telos](/telos) of whoever lets a wrong rule act for them.  
-[number](/number): [Number](/number) that says how sure somebody is if they choose how much to risk.  
-[reputation](/reputation): [Reputation](/reputation) that somebody can lose under their own name.  
-term: [Thing](/thing) of value that somebody puts down in a bet in English since the 1530s.  
-term: [Part](/part) of a company that somebody owns.
+A stake is an [incentive](/incentive) to choose well because whoever decides can lose something of value.
+
+1. With [automation](/automation), a rule based on that prediction can lose [money](/money) repeatedly.
+2. Someone who trusts a [prediction](/prediction) can put a [number](/number) on how much they are willing to lose.
+3. Someone who makes a prediction under their own [name](/name) can lose their [reputation](/reputation) if it fails.
+4. By the 1530s the term meant the [value](/value) at risk in a bet, and it can also mean a company share.

@@ -1,7 +1,7 @@
-[Group](/group) of readers who come back to one author and whom this author can reach again.  
-[agent](/agent): [Group](/group) that also holds agents if they read for their principals.  
-[engagement](/engagement): [Group](/group) that stays while a single act only says what somebody did once.  
-[message](/message): [Group](/group) that a letter reaches even if a feed changes its rules.  
-[platform](/platform): [Group](/group) that belongs to the service and not to the author if only its feed can reach it.  
-term: [Act](/act) of hearing in Latin under the name audientia.  
-term: [Group](/group) of people who listen to somebody in English since the early 15th century.
+An audience is a [group](/group) of readers who keep reading one writer's work and whom that writer can reach again.
+
+1. An [agent](/agent) can join the audience as a [reader](/reader) for a principal.
+2. A single [act](/act) of [engagement](/engagement) leaves open whether the reader will return.
+3. A writer who can send a direct [message](/message) can reach readers even if their [feed](/feed) omits the work.
+4. A writer depends on a [platform](/platform) when its [service](/service) alone can reach the audience.
+5. The term comes from a Latin word for hearing and has meant listeners in English since the early fifteenth century.

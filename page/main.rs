@@ -1,7 +1,10 @@
 use std::{collections::{BTreeMap, BTreeSet}, env, io::Write, process::{Command, Stdio, exit}};
 
-/// Two spaces before the end of a line tell a browser to begin a new line there.
+/// A draft has one sentence on each line, and two spaces before its end tell a browser to begin a new line there.
 const END: &str = "  \n";
+/// A reader sees a numbered list below the first sentence, so the eye finds where each statement begins and how many there are.
+/// The numbers say nothing else: the statements are a set, and no file refers to a number.
+fn count(lines: &[String]) -> String { lines.iter().enumerate().map(|(i, l)| format!("{}. {l}", i + 1)).collect::<Vec<_>>().join("\n") }
 const GAP: &str = "\n\n";
 /// The form of a page. Each rule is one line, and a change of one of them changes every page and no statement.
 /// A page is a set of statements, and each one is a sentence that joins exactly two words: the role with a small letter, and what plays it with a capital one.
@@ -47,7 +50,10 @@ pub fn heard(line: &str) -> String {
         let (Some(open), Some(end)) = (rest[..at].rfind('['), rest[at..].find(')')) else { break };
         out += &rest[..open]; out += &rest[open + 1..at]; rest = &rest[at + end + 1..];
     }
-    (out + rest).trim().trim_end_matches('.').to_string()
+    let line = out + rest;
+    let line = line.trim();
+    let line = line.split_once(". ").filter(|l| l.0.bytes().all(|c| c.is_ascii_digit())).map_or(line, |l| l.1);
+    line.trim_end_matches('.').to_string()
 }
 /// The commits tell the story of a page. The message that says the largest part of its sentences decides the order, and the newest one of several.
 pub fn tell<'a>(commit: &str, words: impl Iterator<Item = &'a mut Word>, all: &Library) {
@@ -81,9 +87,12 @@ fn term<'a>(line: &str, all: &'a Library) -> Option<&'a String> {
 /// Where a statement leads to one passage from outside: the text before it, the word, the address and the rest.
 fn passage(line: &str) -> Option<(&str, &str, &str, &str)> { let (left, rest) = line.split_once("](https://")?; let (before, name) = left.rsplit_once('[')?; let (address, rest) = rest.split_once(')')?; Some((before, name, address, rest)) }
 /// The words with a capital letter that the dictionary defines itself, and where each of them begins and ends.
+/// The name of a language always has this letter, so there the letter says nothing about who plays the role.
 fn players(line: &str, all: &Library) -> Vec<(usize, usize, String)> {
     let starts = std::iter::once(0).chain(line.match_indices(' ').map(|(at, _)| at + 1));
-    starts.filter(|at| line[*at..].starts_with(char::is_uppercase)).filter_map(|at| term(&line[at..], all).map(|w| (at, at + title(w, None).0.len(), w.clone()))).collect()
+    let mut found: Vec<_> = starts.filter(|at| line[*at..].starts_with(char::is_uppercase)).filter_map(|at| term(&line[at..], all).map(|w| (at, at + title(w, None).0.len(), w.clone()))).collect();
+    if found.iter().any(|p| !all.tongues.contains(&p.2)) { found.retain(|p| !all.tongues.contains(&p.2)) }
+    found
 }
 /// The word that plays the role. Every sentence begins with a capital letter, so its first word counts only if no other one has such a letter.
 pub fn entity(line: &str, all: &Library) -> Option<(usize, usize, String)> {
@@ -151,12 +160,14 @@ pub const OLD: &str = "deprecation";
 /// The role of what used to be the definition, and the role of the address of something from outside.
 pub const TYPE: &str = "type";
 pub const SOURCE: &str = "reference";
+/// The path that makes a word the name of a language.
+pub const TONGUE: &str = "type/language";
 /// The page that a reader sees before any other.
 pub const FIRST: &str = "tautonym";
 #[derive(Default)]
 pub struct Word { pub thing: Option<String>, pub meaning: Vec<String>, pub blocks: BTreeMap<String, Vec<String>>, pub code: String, pub order: Vec<String> }
 #[derive(Default)]
-pub struct Library { pub words: BTreeSet<String>, pub uses: BTreeMap<String, usize>, pub outside: BTreeMap<String, String>, pub keywords: BTreeSet<String>, pub parts: BTreeMap<String, BTreeSet<String>>, pub coming: BTreeSet<String>, pub old: BTreeMap<String, String> }
+pub struct Library { pub words: BTreeSet<String>, pub uses: BTreeMap<String, usize>, pub outside: BTreeMap<String, String>, pub keywords: BTreeSet<String>, pub parts: BTreeMap<String, BTreeSet<String>>, pub coming: BTreeSet<String>, pub old: BTreeMap<String, String>, pub tongues: BTreeSet<String> }
 impl Library {
     /// The words that the names of the files use although no page explains them yet.
     pub fn expect(&mut self, paths: &[&str]) {
@@ -167,16 +178,17 @@ impl Library {
 
 /// A page as a reader sees it. The page of deprecations also lists every deprecated word with its reason, which stands on the page of that word.
 pub fn write(name: &str, word: &Word, all: &Library) -> String {
-    let list: String = all.old.iter().filter(|_| name == OLD).map(|(old, why)| format!("{END}[{old}](/{old}): {why}.")).collect();
+    let list: Vec<String> = all.old.iter().filter(|_| name == OLD).map(|(old, why)| format!("[{old}](/{old}): {why}.")).collect();
     let text = page(word, all, false);
-    if list.is_empty() { text } else { text.trim_end().to_string() + &list + "\n" }
+    if list.is_empty() { text } else { text + "\n" + &count(&list) + "\n" }
 }
 /// The form in which somebody writes a page and `read` takes it: what plays the role has a capital letter there.
 pub fn sketch(word: &Word, all: &Library) -> String { page(word, all, true) }
 fn page(word: &Word, all: &Library, draft: bool) -> String {
     let mut lines: Vec<String> = pairs(word).iter().map(|(role, text)| linked(role, text, all, draft)).collect();
     if let (Some((name, address)), Some(first)) = (word.thing.as_ref().and_then(|t| t.rsplit_once(' ')), lines.first_mut()) { *first = format!("[{name}]({address}){}", first.strip_prefix(name).map_or(format!(": {first}"), String::from)) }
-    [lines.join(END)].into_iter().chain(Some(fence(&word.code)).filter(|_| !word.code.is_empty())).collect::<Vec<_>>().join(GAP) + "\n"
+    let text = if draft || lines.len() < 2 { lines.join(END) } else { lines[0].clone() + GAP + &count(&lines[1..]) };
+    [text].into_iter().chain(Some(fence(&word.code)).filter(|_| !word.code.is_empty())).collect::<Vec<_>>().join(GAP) + "\n"
 }
 /// The role and the plain sentence of one line. The link with a small letter names the role, and a line without such a link says the type.
 fn sentence(line: &str) -> Option<(String, String)> {
@@ -288,6 +300,7 @@ pub fn main() {
     let mut all = Library::default();
     for (folder, word) in &words { all.words.insert(folder.clone()); if let Some(thing) = &word.thing { all.outside.insert(folder.clone(), thing.clone()); } if keyword(&word.code) { all.keywords.insert(folder.clone()); } for block in word.blocks.keys() { all.add(folder, block) } }
     for (folder, path) in &parts { if path.split_once('/').is_some_and(|p| p.0 == OLD) { let why = words[*folder].blocks[OLD].join(". "); let (_, why) = stored(&why, &all); all.old.insert(folder.to_string(), why); } }
+    all.tongues = parts.iter().filter(|p| p.1 == TONGUE).map(|p| p.0.to_string()).collect();
     all.expect(&blobs.keys().copied().collect::<Vec<_>>());
     tell(&args[1], words.values_mut(), &all);
     for (folder, word) in &words {

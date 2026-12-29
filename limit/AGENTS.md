@@ -1,9 +1,8 @@
-[Number](/number) that a principal or a thing never lets another number exceed.  
-[Number](/number) that every [adapter](/adapter) has to reach.  
-[Number](/number) of 268435456 bytes for one [buffer](/buffer) if a program asks for nothing more.  
-[Number](/number) on which a program and a [device](/device) agree once.  
-[group](/group): [Number](/number) of 65535 workgroups in one direction of a start.  
-[Number](/number) that the [predicate](/predicate) gets first while the number that somebody asks for comes second.  
-[principal](/principal): [Number](/number) of coins that an agent may spend.  
-term: [Place](/place) where one field ends and another begins in Latin under the name limes.  
-term: [Place](/place) where a land ends in English since about 1400.
+A limit is a [number](/number) that a principal never lets another number exceed.
+
+1. A [spec](/spec) can say which limits an [adapter](/adapter) must support.
+2. The [interface](/interface) can limit the number of bytes a [buffer](/buffer) may hold.
+3. A [program](/program) agrees on limits with a [device](/device) just once, when it requests that device.
+4. A [predicate](/predicate) that compares the [price](/price) with that limit still says yes when both numbers are equal.
+5. A [principal](/principal) can set a limit on how much [money](/money) an agent may spend.
+6. The term comes from the Latin word limes for a boundary between fields and has meant a border in English since about 1400.

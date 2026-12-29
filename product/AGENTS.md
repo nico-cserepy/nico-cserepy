@@ -1,6 +1,5 @@
-[Thing](/thing) that somebody makes so that others can have and use it.  
-[limit](/limit): [Thing](/thing) that can do only what its maker has put into it.  
-[principal](/principal): [Thing](/thing) that others use without asking its maker each time.  
-[service](/service): [Thing](/thing) that stays with whoever has it even if its maker stops.  
-term: [Thing](/thing) that somebody has brought forth in Latin under the name productum.  
-term: [Number](/number) that a multiplication gives in English since the early 15th century.
+A product is an artifact made so others can have it and use it.
+
+1. [latin](/latin): [Ducere](/ducere) meant to lead, and producere meant to bring forth.
+2. A computer can have a [limit](/limit) on how much [memory](/memory) anyone can add.
+3. The [computer](/computer) can still run after the [service](/service) that supports it ends.

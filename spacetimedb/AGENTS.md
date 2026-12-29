@@ -1,3 +1,4 @@
-[SpacetimeDB](https://spacetimedb.com): [Program](/program) that keeps the state of an application and also runs its rules.  
-[atomic](/atomic): [Rule](https://spacetimedb.com#:~:text=with%20ACID%20transactions) that changes the state completely or not at all.  
-[Message](https://spacetimedb.com#:~:text=Keep%20subscribed%20clients%20up%20to%20date) to each reader about what changed in their part of the [state](/state).
+[SpacetimeDB](https://spacetimedb.com): [Program](/program) that keeps the state of an application and also runs its rules.
+
+1. [atomic](/atomic): [Rule](https://spacetimedb.com#:~:text=with%20ACID%20transactions) that changes the state completely or not at all.
+2. [Message](https://spacetimedb.com#:~:text=Keep%20subscribed%20clients%20up%20to%20date) to each reader about what changed in their part of the [state](/state).

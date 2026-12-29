@@ -1,4 +1,5 @@
-An act is an [event](/event) that a human or a computer brings about.  
-A [principal](/principal) can count an agent's act as their own if they gave [permission](/permission) for it.  
-When a [human](/human) asks a computer to save a file, the computer takes the [role](/role) of doer.  
-The term comes from the Latin word actus for a deed and can also mean part of a play or a law.
+An act is an [event](/event) that a human or a computer brings about.
+
+1. [latin](/latin): [Agere](/agere) meant to do, and an actus was a deed or a part in a play.
+2. A [principal](/principal) can count an agent's act as their own if they gave [permission](/permission) for it.
+3. When a [human](/human) asks a computer to save a file, the computer takes the [role](/role) of doer.

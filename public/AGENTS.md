@@ -1,7 +1,7 @@
-[Part](/part) that every reader can open without a permission.  
-[Part](/part) that a stranger understands without any [context](/context) from the private part.  
-[principal](/principal): [Principal](/principal) who puts their own name on a part and so answers for every word of it.  
-[Part](/part) that may say that a [private](/private) part exists but never what it holds.  
-[publication](/publication): [Step](/step) that makes a part public forever because every reader may keep a copy.  
-term: [Part](/part) that belongs to the people in Latin under the name publicus.  
-term: [Part](/part) that everybody in a community may share in English since the 1540s.
+Public describes a [part](/part) that any reader may open without asking for permission.
+
+1. Any reader should be able to find the [context](/context) needed to understand a public text without opening a closed [resource](/resource).
+2. [latin](/latin): [Publicus](/publicus) meant belonging to the people.
+3. A [principal](/principal) can put their [name](/name) on a public text so readers know who stands behind it.
+4. A writer can mention a [private](/private) resource without revealing the [text](/text) it contains.
+5. Any reader can keep a copy, so [publication](/publication) is a [step](/step) nobody can fully undo.

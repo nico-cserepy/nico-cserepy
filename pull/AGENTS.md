@@ -1,9 +1,9 @@
-[Step](/step) in which a human principal takes a proposal into the accepted text with their own hand.  
-[Text](/text) from which every [agent](/agent) answers from then on.  
-[Expression](/expression) that says yes to the [diff](/diff) and not to the page around it.  
-[human](/human): [Step](/step) that no agent and no program takes.  
-[Step](/step) that ends a [proposal](/proposal) in which the principal finds nothing left to correct.  
-[publication](/publication): [Step](/step) that lets everybody read the accepted text under the name of its principal.  
-[signal](/signal): [Signal](/signal) that a proposal was useful.  
-term: [Act](/act) of plucking wool in Old English under the name pullian.  
-term: [Act](/act) of moving a thing towards oneself since about 1300.
+A pull is a [step](/step) in which a human principal personally accepts a proposal into the agreed text.
+
+1. The [agent](/agent) uses the accepted [text](/text) and leaves the pull to the principal even if asked to do it.
+2. The [hash](/hash) of the [commit](/commit) lets later readers find exactly the text the principal accepted.
+3. After reading the whole page the principal accepts the [part](/part) shown in the [diff](/diff).
+4. Only the [human](/human) decides even if every [program](/program) that checks the proposal says yes.
+5. The [act](/act) of closing a [proposal](/proposal) alone accepts nothing.
+6. The [code](/code) `git pull` can update a [repository](/repository) without anyone accepting a proposal.
+7. The term comes from the Old English word pullian for plucking wool and meant drawing something towards oneself by about 1300.

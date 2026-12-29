@@ -1,6 +1,6 @@
-[Part](/part) of the time of a mind that goes to one thing and so to no other.  
-[limit](/limit): [Limit](/limit) on the number of proposals that a principal can decide in a day.  
-[principal](/principal): [Part](/part) that is scarce because agents write more than anybody can read.  
-[Value](/value) that a [recommendation](/recommendation) has to exceed.  
-term: [Act](/act) of stretching towards something in Latin under the name attendere.  
-term: [Step](/step) in machine learning that decides how much one part of a text counts for another.
+Attention is the [part](/part) of a mind's time spent on one part of the world instead of another.
+
+1. [latin](/latin): [Tendere](/tendere) meant to stretch, and attendere meant to stretch toward something.
+2. The time a principal spends on one [task](/task) sets a [limit](/limit) on the time left for others.
+3. A [principal](/principal) must choose what to read when an [agent](/agent) writes faster than the principal can read.
+4. A [recommendation](/recommendation) is worth reading only if its [value](/value) is greater than the value of the time it takes.

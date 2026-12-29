@@ -1,6 +1,7 @@
-[Proposal](/proposal) that an agent shows first because nothing else matters more to its principal now.  
-[agent](/agent): [Proposal](/proposal) that comes with the message and its age and a reason.  
-[Reply](/reply) that leaves through the same way through which the [message](/message) came.  
-[permission](/permission): [Proposal](/proposal) that a principal answers with yes or no or with words of their own.  
-term: [Act](/act) of praising somebody as worthy in English since the 1570s.  
-[value](/value): [Proposal](/proposal) that won against things from all parts of a life because one measure compares them.
+A recommendation is the [proposal](/proposal) that loses the greatest value through delay for each unit of time the principal needs to decide.
+
+1. An [agent](/agent) can show how long a [message](/message) has waited and why answering it comes first.
+2. [latin](/latin): [Mandare](/mandare) meant to entrust, and commendare meant to give something into the care of someone.
+3. The [principal](/principal) can accept the answer in the agent's [reply](/reply), reject it or write another.
+4. With [permission](/permission) the agent can send the message through the [service](/service) that brought the original.
+5. For the same delay, divide the [value](/value) each proposal loses by the [number](/number) of time units the principal needs to decide.

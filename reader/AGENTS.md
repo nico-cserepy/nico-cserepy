@@ -1,8 +1,8 @@
-[Role](/role) of whoever finds out what a text means.  
-[Role](/role) that a [computer](/computer) fills with a language model.  
-[Role](/role) that a [human](/human) fills when a text tells them something.  
-[Human](/human) whose time is a [limit](/limit) for everything that others write.  
-[Role](/role) of the [program](/program) `main.rs` that knows a word by its folder and never guesses.  
-term: [Human](/human) who gives advice or explains dreams in Old English.  
-term: [Human](/human) who reads since the late Old English time.  
-term: [Program](/program) that takes in data.
+A reader takes the [role](/role) of finding the meaning of a text or passage.
+
+1. An [agent](/agent) can also tell its [principal](/principal) what the passage leaves unclear.
+2. A [computer](/computer) can use the rules of a [language](/language) to find which words belong together.
+3. A [program](/program) can recognize each [word](/word) in a text without knowing what the text means.
+4. Repeating every [symbol](/symbol) gives no [proof](/proof) that the reader understood the passage.
+5. A reader can explain the meaning in a [reply](/reply) and give a [link](/link) to the passage that supports it.
+6. The term was an Old English [name](/name) for an adviser or interpreter of dreams and can now mean a program that takes in data.

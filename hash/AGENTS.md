@@ -1,11 +1,12 @@
-[Number](/number) that a fixed rule calculates from a content so that the same content always has the same number.  
-[code](/code): [Step](/step) that repeats seven small functions 64 times for every 64 bytes.  
-[name](/name): [Name](/name) that nobody has to choose.  
-[Work](/work) that a graphics [processor](/processor) does fast because many contents do not wait for each other.  
-[same](/same): [Number](/number) that two different contents could share although nobody has found such a pair.  
-term: [Act](/act) of chopping in French under the name hacher.  
-term: [Row](/row) of chopped pieces of meat in English since the 17th century.  
-term: [Number](/number) for a content in computing at the latest since 1979.
+[Number](/number) that a fixed rule calculates from a content so that the same content always has the same number.
+
+1. [code](/code): [Step](/step) that repeats seven small functions 64 times for every 64 bytes.
+2. [name](/name): [Name](/name) that nobody has to choose.
+3. [Work](/work) that a graphics [processor](/processor) does fast because many contents do not wait for each other.
+4. [same](/same): [Number](/number) that two different contents could share although nobody has found such a pair.
+5. term: [Act](/act) of chopping in French under the name hacher.
+6. term: [Row](/row) of chopped pieces of meat in English since the 17th century.
+7. term: [Number](/number) for a content in computing at the latest since 1979.
 
 [code](/code)  
 ```rust

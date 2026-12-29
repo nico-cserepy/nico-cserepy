@@ -1,9 +1,8 @@
-[Step](/step) that turns one problem into another whose answer also answers the first.  
-[definition](/definition): [Step](/step) that loses what has no place in the second problem.  
-[hash](/hash): [Step](/step) that turns the question whether two things are the same into a comparison of two numbers.  
-[invariant](/invariant): [Step](/step) that turns a question about something new into a question about something known.  
-[matrix](/matrix): [Step](/step) that turns the question what comes next into the multiplication of two matrices.  
-[predicate](/predicate): [Step](/step) that turns a question about a state into one about a single thing.  
-[Step](/step) after which a graphics [processor](/processor) can do the same small work for many things.  
-term: [Act](/act) of leading back in Latin under the name reductio.  
-term: [Act](/act) of making smaller in English since the 1670s.
+A reduction is a [step](/step) that turns one question into another whose answer also settles the first.
+
+1. A comparison can skip files from different groups because identical files must belong to the same [group](/group).
+2. The [definition](/definition) of the new question can omit any [part](/part) of the first that cannot affect the answer.
+3. To find identical files, use the [hash](/hash) to put each file with others that have the same hash.
+4. [latin](/latin): [Ducere](/ducere) meant to lead, and a reductio was a leading back.
+5. A [predicate](/predicate) compares one byte after another and says yes only if both files end together without differing.
+6. A graphics [processor](/processor) can do that [work](/work) for many files at once because the answers are independent.

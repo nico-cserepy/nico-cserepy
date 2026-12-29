@@ -1,8 +1,9 @@
-[Predicate](/predicate) that says yes if the time a spell saves in combat and eating outweighs the extra time spent drinking.  
-[fight](/fight): [State](/state) in which the fighter can drink while eating so only the extra time counts.  
-[predicate](/predicate): [Predicate](/predicate) that compares the seconds saved by damage with the seconds spent restoring power.  
-[predicate](/predicate): [Predicate](/predicate) that counts damage from a burn only while the opponent lives.  
-term: Word for settling an account from Old French paier.
+[Predicate](/predicate) that says yes if the time a spell saves in combat and eating outweighs the extra time spent drinking.
+
+1. [fight](/fight): [State](/state) in which the fighter can drink while eating so only the extra time counts.
+2. [predicate](/predicate): [Predicate](/predicate) that compares the seconds saved by damage with the seconds spent restoring power.
+3. [predicate](/predicate): [Predicate](/predicate) that counts damage from a burn only while the opponent lives.
+4. term: Word for settling an account from Old French paier.
 
 [code](/code)  
 ```rust

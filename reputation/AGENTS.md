@@ -1,7 +1,7 @@
-[Value](/value) that others expect from somebody because of earlier acts under the same name.  
-[commit](/commit): [Value](/value) that others can check if commits show who said what and when.  
-[group](/group): [Value](/value) that is highest if nobody else joins the same skills and interests.  
-[Value](/value) that belongs to a [name](/name) because nobody can expect anything without one.  
-[publication](/publication): [Value](/value) that grows out of all publications under one name.  
-term: [Act](/act) of thinking over in Latin under the name reputatio.  
-term: [Thing](/thing) that people think of somebody in later English.
+A reputation is a model of what others expect from someone because of earlier acts under the same name.
+
+1. A [group](/group) of readers can expect the next [text](/text) under that name to be as good as the last.
+2. [latin](/latin): [Putare](/putare) meant to reckon, and reputare meant to count over.
+3. The same [name](/name) can connect one [act](/act) to another.
+4. Each [publication](/publication) lets a [reader](/reader) see another work under that name.
+5. Repeated false statements can lower the [value](/value) readers expect even before they read the next [statement](/statement).

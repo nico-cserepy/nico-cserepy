@@ -1,11 +1,11 @@
-[Step](/step) that sends a question out of the program and waits for an answer that becomes part of the state.  
-[permission](/permission): [Step](/step) that a rule of the principal stops if it would delete something or merge a proposal.  
-[Step](/step) that is not a [predicate](/predicate) because the world can change the answer.  
-[Step](/step) that takes the known answer if somebody asked the [same](/same) before.  
-[sandbox](/sandbox): [Step](/step) that is the only way out of a closed program.  
-[state](/state): [Step](/step) after which every statement can use the answer.  
-term: [Act](/act) of calling for an answer in Old English under the name ascian.  
-term: [Act](/act) of naming a price in later English.
+An ask is a [step](/step) that reuses a saved answer or sends a question outside a program and waits to record the reply.
+
+1. A principal can set a [rule](/rule) that gives the program [permission](/permission) to ask but never to act on the answer.
+2. A [predicate](/predicate) sees only the recorded [state](/state), even when the answer came from outside.
+3. The [program](/program) reuses an earlier answer when both requests have the [same](/same) path and the same body.
+4. If the program must ask outside, the [sandbox](/sandbox) allows only the [interface](/interface) the host provides.
+5. A [statement](/statement) can refer to the answer once it becomes an [event](/event).
+6. The term comes from the Old English word ascian for seeking an answer and later came to mean naming a price.
 
 [code](/code)  
 ```rust

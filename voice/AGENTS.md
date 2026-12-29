@@ -1,5 +1,6 @@
-[Group](/group) of choices in language by which readers recognize one author.  
-[Group](/group) that a text loses if an [agent](/agent) writes it without knowing the author.  
-[Group](/group) that a [definition](/definition) leaves out because it has to fit every author.  
-[expression](/expression): [Group](/group) that shows only across many expressions.  
-term: [Thing](/thing) that people hear when a human speaks in Latin under the name vox.
+A writer's voice is the [group](/group) of patterns in language by which readers recognize that writer.
+
+1. An [agent](/agent) can repeat what a [text](/text) says and still miss the writer's voice.
+2. A [reader](/reader) can repeat a [definition](/definition) in other words, so it says the same in another voice.
+3. A pattern in one [expression](/expression) becomes clearer when it recurs throughout the writer's [work](/work).
+4. The term comes from the Latin word vox for the sound people make when they speak.
