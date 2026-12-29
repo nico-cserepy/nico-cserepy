@@ -1,0 +1,2 @@
+[number another] $sign:tt (number $than:tt another) => [number another piece other] $sign (number * other $than another * piece)
+[number another] $sign:tt (another $than:tt number) => [number another piece other] $sign (another * piece $than number * other)
