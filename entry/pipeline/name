@@ -1,0 +1,1 @@
+A pipeline can select an entry by name even when the module contains several shaders

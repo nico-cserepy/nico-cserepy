@@ -1,0 +1,1 @@
+In a WebGPU module a shader starts at an entry point marked `@vertex` or `@fragment` or `@compute`

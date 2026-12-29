@@ -1,0 +1,1 @@
+A traversal of the graph of functions from that entry finds every function it can call, directly or indirectly
