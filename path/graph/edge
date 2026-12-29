@@ -1,0 +1,1 @@
+In the graph of a dictionary an edge leads from `event` to `change` and another leads from `change` to `part`
