@@ -1,0 +1,1 @@
+After a device loads the application, the application can update its state for the next event without loading again
