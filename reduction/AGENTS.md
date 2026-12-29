@@ -5,11 +5,11 @@
     [Act](/act) of leading back in Latin under the name reductio  
     [Act](/act) of making smaller in English since the 1670s
 
-[invariant](/invariant)  
-    [Step](/step) that turns a question about something new into a question about something known
-
 [definition](/definition)  
     [Step](/step) that loses what has no place in the second problem
+
+[invariant](/invariant)  
+    [Step](/step) that turns a question about something new into a question about something known
 
 [predicate](/predicate)  
     [Step](/step) that turns a question about a state into one about a single thing

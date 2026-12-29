@@ -19,11 +19,14 @@
 [page](/page)  
     [Step](/step) that makes each page from its statements
 
+[keyword](/keyword)  
+    [Step](/step) that turns each definition with keywords into a function for both processors
+
 [shader](/shader)  
     [Step](/step) that writes one function for the main processor and for the graphics processor
 
 [label](/label)  
-    [Step](/step) that gives each rule the first line of its commit as its label
+    [Step](/step) that gives each rule its own sentence as its label
 
 [bracket](/bracket)  
     [Step](/step) that puts brackets around each statement so that it stays whole

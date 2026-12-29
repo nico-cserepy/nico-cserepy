@@ -16,11 +16,11 @@
 [principal](/principal)  
     [Page](/page) about a principal from outside that is an index of the strongest things they said
 
-[invariant](/invariant)  
-    [Rule](/rule) for the form of a page that the program `main.rs` checks
-
 [definition](/definition)  
     [Definition](/definition) below the title that holds for the whole page
+
+[invariant](/invariant)  
+    [Rule](/rule) for the form of a page that the program `main.rs` checks
 
 [statement](/statement)  
     [Statement](/statement) that begins with one link and stays true without its neighbors

@@ -9,7 +9,7 @@
     [Number](/number) of coins that an agent may spend
 
 [predicate](/predicate)  
-    [Number](/number) on the right side of the predicate `asked <= most`
+    [Number](/number) that the predicate gets first while the number that somebody asks for comes second
 
 [buffer](/buffer)  
     [Number](/number) of 268435456 bytes for one buffer if a program asks for nothing more
@@ -22,8 +22,3 @@
 
 [adapter](/adapter)  
     [Number](/number) that every adapter has to reach
-
-[code](/code)  
-```rust
-asked <= most
-```

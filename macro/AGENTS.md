@@ -14,11 +14,11 @@
 [invariant](/invariant)  
     [Name](/name) that may never lead back to itself
 
-[link](/link)  
-    [Name](/name) that a link calls as an exclamation mark does in Rust
-
 [keyword](/keyword)  
     [Name](/name) that becomes a keyword if its text changes the code of a definition
+
+[link](/link)  
+    [Name](/name) that a link calls as an exclamation mark does in Rust
 
 [program](/program)  
     [Name](/name) that works on the signs of a program before it runs while a function works on its values

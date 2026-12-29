@@ -1,5 +1,5 @@
 [same](/same)  
-    [Predicate](/predicate) that says yes about two things with equal hashes
+    [Predicate](/predicate) that says yes about two things with [equal](/equal) hashes
 
 [term](/term)  
     [Word](/word) from Old Norse under the name samr

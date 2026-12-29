@@ -1,5 +1,5 @@
 [priority](/priority)  
-    [Order](/order) that puts first what loses most by waiting for each minute of attention
+    [Order](/order) that puts first what loses [most](/most) by waiting [per](/per) minute of attention
 
 [term](/term)  
     [Place](/place) before others in English since the late 14th century  
@@ -25,8 +25,3 @@
 
 [recommender](/recommender)  
     [Rule](/rule) with two measures that everybody can read instead of many hidden weights
-
-[code](/code)  
-```rust
-(loss * other_minutes) > (other_loss * minutes)
-```

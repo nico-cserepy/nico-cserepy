@@ -18,8 +18,8 @@
 [processor](/processor)  
     [Group](/group) of whole numbers if every processor has to give the same answer
 
-[shader](/shader)  
-    [Group](/group) such as whole numbers because a language for shaders has no type for text
-
 [number](/number)  
     [Number](/number) of 32 bits in the type `u32` that never lies below zero
+
+[shader](/shader)  
+    [Group](/group) such as whole numbers because a language for shaders has no type for text

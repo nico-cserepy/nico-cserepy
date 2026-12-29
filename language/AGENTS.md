@@ -9,11 +9,11 @@
 [reader](/reader)  
     [Program](/program) in the role of a reader if it turns the text into steps for a processor
 
-[predicate](/predicate)  
-    [Predicate](/predicate) that asks whether a text follows the rules
-
 [statement](/statement)  
     [Group](/group) of rules that need only the signs for not and and to say every yes or no
+
+[predicate](/predicate)  
+    [Predicate](/predicate) that asks whether a text follows the rules
 
 [shader](/shader)  
     [Language](/language) such as WGSL that a shader needs because a graphics processor cannot run every program

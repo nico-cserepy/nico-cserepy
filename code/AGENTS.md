@@ -12,11 +12,11 @@
 [name](/name)  
     [Text](/text) that uses other pages by their names
 
-[predicate](/predicate)  
-    [Predicate](/predicate) wherever a yes or no is enough
-
 [statement](/statement)  
     [Statement](/statement) with the fewest signs that are enough
+
+[predicate](/predicate)  
+    [Predicate](/predicate) wherever a yes or no is enough
 
 [build](/build)  
     [Part](/part) that a build joins with all others into one program
