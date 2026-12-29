@@ -1,0 +1,1 @@
+Two parts of a queue can each keep the invariant and break it together, so the build takes them one after another
