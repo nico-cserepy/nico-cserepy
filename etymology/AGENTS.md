@@ -1,7 +1,6 @@
-[Row](/row) of meanings that one word has had from its origin until now.  
-[Text](/text) that says why a word fits its [definition](/definition).  
-[Part](/part) that a [dictionary](/dictionary) may leave out.  
-[Row](/row) in the [order](/order) of time.  
-[page](/page): [Part](/part) below the definition of every word that the dictionary defines itself.  
-term: [Work](/work) of finding the true origin of a word in Greek under the name etymologia.  
-term: [Text](/text) about where a word comes from in English since the late 14th century.
+An etymology is a [row](/row) that traces how a word and its meanings changed from the earliest known usage onward.  
+An etymology can explain why someone chose a [name](/name) even if its [definition](/definition) has since changed.  
+A [dictionary](/dictionary) can include this [part](/part) even if nobody knows how the word began.  
+A single [statement](/statement) on a [page](/page) can show how the meaning changed.  
+A [reference](/reference) to a dated [text](/text) shows which meaning the word had in that usage.  
+The term comes from the Greek word etymologia for finding the true origin and entered English in the late fourteenth century.

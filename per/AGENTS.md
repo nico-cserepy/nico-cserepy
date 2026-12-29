@@ -1,9 +1,8 @@
-[Sign](/sign) that divides a number by another before a predicate compares it.  
-[keyword](/keyword): [Keyword](/keyword) that gives each of two compared numbers a divisor of its own.  
-[limit](/limit): [Sign](/sign) whose divisors must both be greater than zero.  
-[number](/number): [Sign](/sign) that multiplies each side with the divisor of the other so that no step divides.  
-term: Word for through or by means of in Latin.  
-term: Word for by means of in English since the 1580s.
+Per is a [word](/word) that tells a reader to divide one number by another before a comparison.  
+In a [definition](/definition) the [keyword](/keyword) per lets the reader divide the two numbers by different numbers.  
+The [macro](/macro) multiplies each [number](/number) by the number that would divide the other and compares without dividing.  
+The [rule](/rule) requires both numbers used for dividing to be positive so that multiplying by both preserves the [order](/order).  
+The term comes from Latin, where it had the [meaning](/meaning) through, and has meant by means of in English since the 1580s.
 
 [code](/code)  
 ```rust

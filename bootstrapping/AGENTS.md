@@ -1,9 +1,7 @@
-[Step](/step) in which a thing begins with almost nothing and then uses each result to make the next one.  
-[definition](/definition): [Step](/step) from words that every reader knows to words that only the dictionary has.  
-[dictionary](/dictionary): [Dictionary](/dictionary) that anybody can read so that the next one does not begin with nothing.  
-[expression](/expression): [Row](/row) in which old expressions give the first words and new ones show which word is missing.  
-[Work](/work) that a new [language](/language) needs because nobody else speaks it yet.  
-[principal](/principal): [Row](/row) of steps that one human can take without a company behind them.  
-term: [Part](/part) of a boot by which somebody pulls it on in English since 1870.  
-term: [Row](/row) of steps with which a computer starts itself since 1953.  
-[value](/value): [Step](/step) that has to be useful alone because nobody waits for the last one.
+Bootstrapping is [work](/work) that starts with very little and uses each result to produce the next.  
+The first [definition](/definition) can explain a new [word](/word) in a language the human already knows.  
+A public [dictionary](/dictionary) lets another [reader](/reader) begin with the words already defined.  
+A later [expression](/expression) can show where a [name](/name) that once seemed clear has become ambiguous.  
+A single [human](/human) can begin a [language](/language) that nobody else speaks yet.  
+The term comes from the [part](/part) of a boot used to pull it on and has described how computers start since 1953.  
+Each result has [value](/value) on its own if it brings the human closer to a [goal](/goal).

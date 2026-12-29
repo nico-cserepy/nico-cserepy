@@ -1,13 +1,8 @@
-[Text](/text) exactly as a principal or an agent said it at one moment.  
-[Reply](/reply) if an [agent](/agent) sends it.  
-[Message](/message) of one [commit](/commit) that names who spoke and when.  
-[event](/event): [Event](/event) that starts one step of the host and adds its statements to the state.  
-[Text](/text) with the same [hash](/hash) whenever the words are the same.  
-[order](/order): [Text](/text) that never changes because a correction is a later expression.  
-[permission](/permission): [Text](/text) that begins as private because it can hold a secret.  
-[Text](/text) that a [principal](/principal) can send at any time.  
-[role](/role): [Group](/group) of events whose roles an agent binds to known words.  
-[statement](/statement): [Text](/text) that a program splits into statements while the exact words stay in the store.  
-term: [Act](/act) of pressing out in Latin under the name expressio.  
-term: Word or group of words that belong together in English.  
-term: [Part](/part) of a program that has a value.
+An expression is a [text](/text) that preserves exactly what a principal or an agent said or wrote at one time.  
+An [agent](/agent) makes a new expression when it explains what the principal meant in a [reply](/reply).  
+The second [event](/event) of speaking adds a new expression to the [state](/state).  
+If the principal repeats the text in a second [act](/act), the [hash](/hash) of the text stays the same.  
+A [row](/row) can keep both expressions in the [order](/order) in which the principal spoke.  
+When a [host](/host) delivers the same expression of a [principal](/principal) twice, the principal has still spoken only once.  
+A [program](/program) can take a [statement](/statement) from either expression without changing the text.  
+The term comes from the Latin word expressio for pressing out and can also mean part of a program that has a value.

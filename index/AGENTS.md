@@ -1,11 +1,8 @@
-[Group](/group) of links that says for each role where a reader finds the strongest expressions.  
-[diff](/diff): [Expression](/expression) that shows a new side of a role because one that repeats an earlier one stays out.  
-[expression](/expression): [Link](/link) to the exact passage or second in which somebody makes a case best.  
-[order](/order): [Order](/order) of time in which the first expression comes before a later one.  
-[Page](/page) about one [principal](/principal) from outside in words that this principal may never have used.  
-[reader](/reader): [Work](/work) done once by one agent so that many others find the author.  
-[role](/role): [Role](/role) as the head of each part because a reader comes with a question and not with a date.  
-[scope](/scope): [Role](/role) with a name of its own if a later expression makes a stronger case than the word allows.  
-term: [Part](/part) of the hand that points in Latin under the name index.  
-term: [Row](/row) at the end of a book that says on which page a thing stands in later English.  
-[value](/value): [Group](/group) that is worth more if ten good links stand in it than a thousand.
+An index is a [group](/group) of links from each role to the passages that best tell a reader what a writer said about it.  
+A [link](/link) leads to the passage where the writer used the exact [expression](/expression).  
+Passages about each role appear in the [order](/order) of [publication](/publication).  
+A writer's [page](/page) can give a role a [name](/name) even if the writer did not use that name.  
+Another passage earns a [place](/place) in the [text](/text) only if it tells the reader something new.  
+A [reader](/reader) can start with a [role](/role) and follow its links.  
+The term comes from the Latin word for the pointing finger and later named a list of subjects with page numbers.  
+An [agent](/agent) can choose passages of lasting [value](/value) so that each reader need not read everything the writer wrote.

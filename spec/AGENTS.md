@@ -1,6 +1,5 @@
-[Text](/text) that says exactly what something has to do so that others can build it.  
-[definition](/definition): [Group](/group) of definitions together with the rules that use them.  
-[interface](/interface): [Text](/text) through which two sides fit together although they never met.  
-[predicate](/predicate): [Text](/text) that lets a reader ask whether a thing follows it.  
-term: Word that is short for specification and in use since 1956.  
-term: [Text](/text) that describes something exactly and at first an invention in English since 1833.
+A spec is a [text](/text) that states exactly how a product must behave so others can build it.  
+Each [definition](/definition) says how to read a [word](/word) throughout the spec.  
+Two parts built separately can work together if each follows the same [rule](/rule) for what to send across their [interface](/interface).  
+A [reader](/reader) can use a [predicate](/predicate) to ask whether a product follows that rule.  
+Since 1956 the term has been a short [name](/name) for specification, which meant a detailed account of an invention by 1833.

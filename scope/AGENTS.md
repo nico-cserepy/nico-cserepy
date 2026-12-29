@@ -1,12 +1,11 @@
-[Place](/place) in which a word has one particular sense for a reader.  
-[Dictionary](/dictionary) as a whole in the case of a [definition](/definition).  
-[Place](/place) in which a [name](/name) stands for exactly one thing.  
-[Part](/part) of a [page](/page) below one role.  
-[Place](/place) that the [predicate](/predicate) `!path.contains('/')` keeps at the top of the dictionary.  
-[Place](/place) that tells a [reader](/reader) which sense of a word to take.  
-term: [Thing](/thing) at which somebody aims in Greek under the name skopos.  
-term: [Place](/place) to act freely in English since the 1530s.  
-term: [Part](/part) of a program in which a name holds.
+A scope is a [place](/place) in which a word has one particular meaning for a reader.  
+In a [program](/program) a [binding](/binding) can give a name another meaning until the inner scope ends.  
+A [definition](/definition) holds throughout the [dictionary](/dictionary).  
+A [name](/name) leads directly to the [text](/text) for one word if no other folder encloses the folder for that word.  
+A [page](/page) can narrow that meaning in the [part](/part) that describes one role.  
+The [predicate](/predicate) `!path.contains('/')` checks whether a folder lies at the top of the dictionary.  
+A [reader](/reader) uses the [context](/context) to check whether the nearest meaning fits.  
+The term comes from the Greek word skopos for a target and meant freedom to act in English in the 1530s.
 
 [code](/code)  
 ```rust

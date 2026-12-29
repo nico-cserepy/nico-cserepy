@@ -1,7 +1,6 @@
-[Thing](/thing) that a host keeps and gives out under one name.  
-[Reply](/reply) that the [host](/host) gives to everybody who asks for the right address.  
-[license](/license): [Work](/work) that still belongs to its author when others point to it.  
-[Thing](/thing) whose [name](/name) stays while its content changes.  
-term: [Place](/place) where water rises again in French under the name resourse.  
-term: [Thing](/thing) that helps somebody in need in English since the 1610s.  
-term: [Thing](/thing) with an address in the standards of the web.
+A resource is a named [part](/part) of what a host makes available to readers.  
+The [host](/host) can refuse to send it to a [reader](/reader) who lacks permission.  
+Knowing where to find a [work](/work) leaves its [license](/license) unchanged.  
+The [name](/name) can stay the same while the [text](/text) behind it changes.  
+A [reference](/reference) tells a reader the [place](/place) to ask for the resource.  
+The term comes from the French word resourse for a spring and by the 1610s meant something to draw on in need in English.

@@ -1,7 +1,5 @@
-[Name](/name) that points to the place of a resource.  
-[hash](/hash): [Hash](/hash) of the content if only one exact version may answer.  
-[name](/name): [Name](/name) whose scope is the whole web because each address leads to one thing.  
-[Name](/name) that stays the same when the [resource](/resource) behind it changes.  
-term: [Act](/act) of carrying something back in Latin under the name referre.  
-term: [Sign](/sign) that leads to a passage in a book in English since the early 17th century.  
-term: [Value](/value) that leads to another value in a program.
+A reference is a [name](/name) that points to the place of a resource.  
+If the [hash](/hash) differs from the one a [program](/program) kept, the program knows the text changed.  
+A reference can name both a [host](/host) and a [place](/place) on that host.  
+A [resource](/resource) can keep the same name even when its [text](/text) changes.  
+The term comes from the Latin referre for the [act](/act) of carrying back and meant a pointer to a passage by the early 1600s.

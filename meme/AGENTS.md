@@ -1,7 +1,6 @@
-[Group](/group) of exactly two expressions that have the same meaning.  
-[Statement](/statement) together with the line of [code](/code) that a computer can check.  
-[expression](/expression): [Row](/row) of signs that has its own hash although the other half means the same.  
-[name](/name): [Name](/name) together with the definition that can stand in its place.  
-[role](/role): [Role](/role) as a word together with the rule that decides who plays it.  
-term: Word that Richard Dawkins made in 1976 for what people copy from each other.  
-term: [Text](/text) with a picture that people pass on through the web.
+A meme is a [group](/group) of two expressions with the same meaning.  
+The [hash](/hash) of one [expression](/expression) can differ from that of the other even when both mean the same.  
+A [name](/name) and its [definition](/definition) form a meme when either can replace the other without changing what a statement says.  
+A [statement](/statement) forms a meme with [code](/code) that says yes exactly when the statement is true.  
+A new [symbol](/symbol) in either [text](/text) can change its meaning and break the meme.  
+The term is a word coined in 1976 for what people copy from one another and later used for pictures shared online.

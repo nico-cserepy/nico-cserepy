@@ -1,9 +1,7 @@
-[Reference](/reference) from one page to a resource.  
-[expression](/expression): [Link](/link) to one passage or one second of a video if the word stands for one thing that somebody said.  
-[group](/group): [Link](/link) to the page of a role if the word stands for all things that play it.  
-[keyword](/keyword): [Sign](/sign) in a definition that this word has a macro.  
-[Sign](/sign) that a statement depends on what another [page](/page) says.  
-[Part](/part) of a text that a reader clicks to follow a [reference](/reference).  
-[resource](/resource): [Sign](/sign) that leads to a thing which stays with its own host.  
-term: [Part](/part) of a chain in English since the early 15th century.  
-term: [Thing](/thing) that joins two others since the 1540s.
+A link is a [reference](/reference) that a reader can follow from one page to a resource.  
+A link that names a [commit](/commit) in a [repository](/repository) still leads to the same version after later commits.  
+A link can take the reader straight to the quoted [expression](/expression) in a longer [text](/text).  
+A link can show which other [page](/page) a [statement](/statement) depends on.  
+A [reader](/reader) can follow a link by choosing a [word](/word) on a page.  
+The [resource](/resource) stays with its [host](/host).  
+The term has named a [part](/part) of a chain since the early fifteenth century and a connection of any kind since the 1540s.

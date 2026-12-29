@@ -1,12 +1,4 @@
-[Name](/name) whose two parts are the same word.  
-[agent](/agent): [Agent](/agent) who reads this page first and then opens the folder that has the name of a word.  
-[dictionary](/dictionary): [Dictionary](/dictionary) that says what one principal means by each word.  
-[license](/license): [Permission](/permission) for everybody to copy each page and to begin a dictionary of their own with it.  
-[principal](/principal): [Principal](/principal) whose name stands on both sides because they answer for everything that is public here.  
-[private](/private): [Repository](/repository) with the name `telos` in which the same principal keeps the whole and which stays closed.  
-[public](/public): [Part](/part) of a telos that stands here so that others can use it and help with it without knowing the rest.  
-[reader](/reader): [Reader](/reader) who begins the same by giving a public repository their own name and a private one the name `telos`.  
-[reputation](/reputation): [Value](/value) that one name gathers because readers find every public text of its principal under it.  
-[step](/step): [Step](/step) in which a principal reads a word again as a stranger before they copy it from the private repository to the public one.  
-term: [Name](/name) in zoology that often marks the typical animal of a group and in botany is against the rules.  
-term: [Name](/name) with the same word twice in English since 1899.
+A tautonym is a [name](/name) whose two parts are the same word.  
+A [reader](/reader) can tell the two parts apart by their [order](/order), first the account and then the repository.  
+For example, a [repository](/repository) called `rose` under an account called `rose` has the full name `rose/rose`.  
+The term has meant a repeated word in English since 1899.

@@ -1,8 +1,8 @@
-[Predicate](/predicate) that says yes if the first number is greater than the second.  
-[Predicate](/predicate) that asks the question of the word [exceed](/exceed) from the other side.  
-[keyword](/keyword): [Keyword](/keyword) that adds two numbers to a definition and compares them.  
-[Predicate](/predicate) that decides which of two things comes first in an [order](/order).  
-term: Word for greatest in number or size in Old English.
+Most is a [predicate](/predicate) that says yes when the first number is greater than the second.  
+To use [exceed](/exceed) instead, put each number in the [place](/place) of the other.  
+Putting never before the [keyword](/keyword) most makes the [definition](/definition) accept equal numbers as well as a smaller first number.  
+Comparing each [number](/number) with the next can show whether the numbers are in strictly descending [order](/order).  
+The term is an Old English word for greatest in number or size.
 
 [code](/code)  
 ```rust

@@ -1,7 +1,7 @@
-[Sign](/sign) that the statement after it is false at every moment.  
-[Keyword](/keyword) that makes a limit out of the [keyword](/keyword) exceed.  
-[Sign](/sign) that does the work of [not](/not) before the statement is there.  
-term: Word for not ever in Old English.
+Never is a [word](/word) that reverses the answer to the next comparison of two valid numbers.  
+Before exceed this [keyword](/keyword) sets a [limit](/limit) that the second number may reach but cannot pass.  
+The [macro](/macro) passes the word [not](/not) to the next comparison.  
+The term goes back to Old English, where it had the [meaning](/meaning) not ever.
 
 [code](/code)  
 ```rust
