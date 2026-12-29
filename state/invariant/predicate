@@ -1,0 +1,1 @@
+If an event would break an invariant, a predicate says no and the state stays as it is

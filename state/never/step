@@ -1,0 +1,1 @@
+A step can add another event but never takes an earlier one out of the state
