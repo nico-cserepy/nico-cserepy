@@ -7,7 +7,7 @@
     [Thing](/thing) with an address in the standards of the web
 
 [host](/host)  
-    Reply that the host gives to everybody who asks for the right address
+    [Reply](/reply) that the host gives to everybody who asks for the right address
 
 [name](/name)  
     [Thing](/thing) whose name stays while its content changes

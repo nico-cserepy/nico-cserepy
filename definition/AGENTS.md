@@ -9,6 +9,9 @@
 [reader](/reader)  
     [Text](/text) with which a reader decides whether a word fits a thing
 
+[invariant](/invariant)  
+    [Statement](/statement) that is true of every thing with this name and of no other thing
+
 [page](/page)  
     [Statement](/statement) below the title that begins with another word than the title
 
@@ -17,9 +20,6 @@
 
 [dictionary](/dictionary)  
     [Part](/part) that every word in a dictionary needs
-
-[invariant](/invariant)  
-    [Statement](/statement) that is true of every thing with this name and of no other thing
 
 [keyword](/keyword)  
     [Text](/text) that becomes a function as soon as a program reads its keywords in their order

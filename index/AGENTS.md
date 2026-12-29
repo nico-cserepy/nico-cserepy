@@ -18,13 +18,13 @@
     [Page](/page) about one principal from outside in words that this principal may never have used
 
 [order](/order)  
-    Order of time in which the first expression comes before a later one
-
-[scope](/scope)  
-    [Role](/role) with a name of its own if a later expression makes a stronger case than the word allows
+    [Order](/order) of time in which the first expression comes before a later one
 
 [diff](/diff)  
-    Expression that shows a new side of a role because one that repeats an earlier one stays out
+    [Expression](/expression) that shows a new side of a role because one that repeats an earlier one stays out
 
 [value](/value)  
     Group that is worth more if ten good links stand in it than a thousand
+
+[scope](/scope)  
+    [Role](/role) with a name of its own if a later expression makes a stronger case than the word allows

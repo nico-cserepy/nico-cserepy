@@ -15,17 +15,17 @@
 [language](/language)  
     [Text](/text) in a language that a reader can answer with yes or no
 
+[commit](/commit)  
+    [Text](/text) whose reason stands in the message of its commit
+
+[diff](/diff)  
+    [Part](/part) that somebody can accept or refuse alone
+
 [limit](/limit)  
-    Limit of 25 words for each statement and of one link for each that is no definition
+    [Limit](/limit) of 25 words for each statement and of one link for each that is no definition
 
 [meme](/meme)  
     [Part](/part) of a meme if a line of code says the same
 
 [blob](/blob)  
-    Blob that a store keeps only once
-
-[diff](/diff)  
-    [Part](/part) that somebody can accept or refuse alone
-
-[commit](/commit)  
-    [Text](/text) whose reason stands in the message of its commit
+    [Blob](/blob) that a store keeps only once

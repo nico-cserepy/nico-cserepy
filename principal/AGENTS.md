@@ -1,19 +1,25 @@
-[Principal–agent problem](https://en.wikipedia.org/wiki/Principal%E2%80%93agent_problem) is the difficulty that somebody who acts for another can have an interest of their own and know more about the work. It concerns every principal who uses their means through an agent. An agent that works for a fee may care about the fee, while the principal cares about the result. So the principal checks the work, which becomes harder when the agent gives a part of it to another agent.
+[principal](/principal)  
+    [Role](/role) of whoever decides alone or through an agent about the use of their own means
 
-[Agency](https://www.law.cornell.edu/wex/agency) is the relationship in law in which one side acts for another and both have agreed to it. The side for which the other acts is called the principal, and the side that acts is the agent. This is nearly the sense of principal in this dictionary. But here, somebody who has means and decides alone about their use is a principal too, even without an agency.
+[term](/term)  
+    [Human](/human) who comes first in Latin under the name principalis  
+    [Human](/human) for whom an agent acts  
+    [Thing](/thing) that a computer recognizes before it gives access
 
-[Etymology](/etymology) is the history of one word, from its origin to the meaning that it has now. Principal came into English from Old French and directly from Latin, where *principalis* means first and comes from *princeps*, a leader or ruler. Around 1300, it meant a person of high position, and in law also the person whom a case concerned most. From there it is a short step to somebody for whom others act. In computing today, it says who somebody is or whose access is allowed. Here, a principal is somebody who has means of their own, such as money, and decides about their use, either alone or through an agent. The computing senses, the head of a school and the money lent in a loan are not meant.
+[role](/role)  
+    [Role](/role) that every principal plays in the same way so that all expressions meet the same known words
 
-[Computer](/computer) is a machine that runs programs, which are instructions written for it. As code, a principal is `means && decision`: `means` says that somebody has something for their own use, such as money, `decision` says that they decide about it, and `&&` stands for *and*, so both must be true. A computer can be the principal of another computer or even of a human, but it can never pass on more than it was allowed itself.
+[agent](/agent)  
+    [Role](/role) with means of its own and not only with means that belong to another principal
 
-[Human](/human) is a living person. A principal is usually a human, sometimes a company, whose management then decides. As principal, a human decides who else may use their means, such as money, and can give this consent, refuse it or withdraw it later. If they withdraw it while an agent, who acts for them, is working, the agent stops. Somebody who uses their own means without an agent is a principal all the same.
+[name](/name)  
+    [Name](/name) of one place on the web that says who a principal from outside is because only its owner can change what stands there
 
-[Agent](/agents) is somebody or something that acts for a principal, the one who gives the task, and answers to them. The agent acts, and the principal, who owns the means, decides. Both must consent: the principal that the agent acts for them, and the agent that it will do so. Whoever acts without this consent or for their own purpose is not the principal's agent. An agreement that the agent makes in the principal's place binds the principal.
+[expression](/expression)  
+    Group of expressions that a program fetches again from that place whenever the principal of the agent sends an expression
 
-[Proposal](/proposal) is a complete page about one word that an agent offers to its principal for a yes or no. The agent writes it in the principal's place, but only the principal decides whether it is accepted. They have good reason to read it first, because they are bound by what the agent does for them, and the agent knows more about its own work than they do.
+[dictionary](/dictionary)  
+    [Human](/human) or group with whom somebody shares words although each of them keeps a dictionary of their own
 
-[Approval](/approval) is a yes that a principal gives in their own words, before the step is taken, to one exact content. With it, the principal decides how an agent may use their means. For example, an agent orders a review of its work from somebody outside, who is paid for it. The order is authorised if the principal has approved the amount and the agent keeps to it.
-
-[Effect](/effect) is a step for which an agent needs the yes of its principal. An agent can have two principals: the owner of the means and another agent that gives it work. This other agent is a principal because it decides about the assignment and has a means of its own, its promise to the owner to review the work. Its yes is not enough for an effect: the owner must agree and comes first in a conflict.
-
-[Repository](/repository) is a folder whose versions Git records. Its owner is an example of a principal: they can exclude everybody else from it and decide who may use it. An administrator who looks after it for the owner is not its principal, even if they decide which other users may enter. Their access is only lent, and having access does not make somebody the principal.
+[index](/index)  
+    [Index](/index) of the strongest expressions as a gift to a principal from outside because agents then find them

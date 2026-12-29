@@ -8,8 +8,8 @@
 [statement](/statement)  
     [Text](/text) that a program can take apart into statements
 
-[blob](/blob)  
-    Blob if a store keeps it without a name
-
 [hash](/hash)  
     [Text](/text) that is another text as soon as one sign differs
+
+[blob](/blob)  
+    [Blob](/blob) if a store keeps it without a name

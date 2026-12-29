@@ -12,20 +12,20 @@
 [statement](/statement)  
     [Name](/name) that heads a section while the lines below it say who plays it and how
 
-[limit](/limit)  
-    Limit of one thing for each role in one event
-
-[meme](/meme)  
-    Meme if the name of the role and its rule in code mean the same
-
 [agent](/agent)  
     [Step](/step) in which an agent splits an expression into events and looks for a known role before it offers a new one
+
+[predicate](/predicate)  
+    [Predicate](/predicate) that says of a thing in an event whether it plays the role
+
+[limit](/limit)  
+    [Limit](/limit) of one thing for each role in one event
+
+[tree](/tree)  
+    [Tree](/tree) in which a wide role divides into narrower ones so that a reader can take the best fit
 
 [group](/group)  
     Group of all things that have played it and will play it
 
-[predicate](/predicate)  
-    Predicate that says of a thing in an event whether it plays the role
-
-[tree](/tree)  
-    Tree in which a wide role divides into narrower ones so that a reader can take the best fit
+[meme](/meme)  
+    [Meme](/meme) if the name of the role and its rule in code mean the same

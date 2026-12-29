@@ -9,7 +9,7 @@
     [Name](/name) without a meaning if it only says the place of a thing
 
 [limit](/limit)  
-    Limit if nothing may be greater
+    [Limit](/limit) if nothing may be greater
 
 [processor](/processor)  
     [Number](/number) of 32 bits because every graphics processor calculates with it in one step

@@ -5,20 +5,20 @@
     [Part](/part) of a boot by which somebody pulls it on in English since 1870  
     [Row](/row) of steps with which a computer starts itself since 1953
 
-[definition](/definition)  
-    [Step](/step) from words that every reader knows to words that only the dictionary has
-
 [principal](/principal)  
     [Row](/row) of steps that one human can take without a company behind them
 
-[dictionary](/dictionary)  
-    [Dictionary](/dictionary) that anybody can read so that the next one does not begin with nothing
+[definition](/definition)  
+    [Step](/step) from words that every reader knows to words that only the dictionary has
 
 [expression](/expression)  
     [Row](/row) in which old expressions give the first words and new ones show which word is missing
 
 [language](/language)  
     [Work](/work) that a new language needs because nobody else speaks it yet
+
+[dictionary](/dictionary)  
+    [Dictionary](/dictionary) that anybody can read so that the next one does not begin with nothing
 
 [value](/value)  
     [Step](/step) that has to be useful alone because nobody waits for the last one

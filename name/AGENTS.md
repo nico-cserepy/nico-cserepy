@@ -3,7 +3,7 @@
 
 [term](/term)  
     [Word](/word) for a person or a thing in Old English under the name nama  
-    Reputation of somebody since about 1300  
+    [Reputation](/reputation) of somebody since about 1300  
     [Word](/word) that leads to a part of a program
 
 [scope](/scope)  

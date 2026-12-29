@@ -1,17 +1,19 @@
-[Etymology](/etymology) is the history of one word, from its origin to the meaning that it has now. *Reader* goes back to Old English *rædere*, made from the word for *read* and an ending; it could name somebody who gave advice, read to others or interpreted. *Read* itself goes back to a word that could mean *to interpret*, and in English this meaning moved to writing. Today, *reader* can also name a device, a book for learners or something in a programming language. Here, a reader is somebody or something that understands a text: a human, or a computer with a language model, a program that has learned from many texts how words are used. The device, the book and the programming term are not meant.
+[reader](/reader)  
+    [Role](/role) of whoever finds out what a text means
 
-[Computer](/computer) is a machine that runs programs, which are instructions written for it. With a language model, a program that has learned from many texts how words are used, a computer can understand a text and so be a reader. A program that only copies a file understands nothing and is not a reader. In programming, *reader* can also name something that supplies data or takes a text apart; this needs no understanding and is not meant.
+[term](/term)  
+    [Human](/human) who gives advice or explains dreams in Old English  
+    [Human](/human) who reads since the late Old English time  
+    Program that takes in data
 
-[Human](/human) is a living person. A human is a reader of a text when they know what it says. Repeating it word for word does not show this, but an answer in their own words can. For people who teach reading, this understanding is the goal. A human reader who does not know the subject yet needs each unknown word explained at its first use.
+[limit](/limit)  
+    [Human](/human) whose time is a limit for everything that others write
 
-[Agent](/agents) is somebody or something that acts for a principal, the one who gives the task, and answers to them. An agent that understands a text is its reader, but it may already know the subject. An answer that comes only from this knowledge is a guess about the text, even if it is right. So the agent first looks for the place in the text that gives the answer, and if there is none, it says so.
+[human](/human)  
+    [Role](/role) that a human fills when a text tells them something
 
-[Principal](/principal) is somebody who has means of their own, such as money, and decides about their use, either alone or through an agent. To see whether an agent, which acts for them, is a reader of a text, a principal can ask it a question. It answers in its own words and points to the place in the text, and the principal checks whether this says the same. A single answer does not always show whether it was guessed.
+[computer](/computer)  
+    [Role](/role) that a computer fills with a language model
 
-[Name](/name) is a word that stands for one thing within its scope, the area in which the word has this one meaning. A reader who is new to a game may not know that *school* is its name for a group of spells. So the text explains the name at its first use; otherwise this reader cannot tell what is meant.
-
-[Link](/link) is a word or a group of words in a text that leads to a page when somebody clicks on it. Often a reader gets only a piece of a text from an earlier reader and does not see the rest. So the piece comes with a link to the place it was taken from. A later reader who only remembers the piece can follow the link and read what it really says.
-
-[Proof](/proof) is a row of steps with which a reader who doubts a claim can check that it is true. Several readers can answer the same question about a text separately, without seeing each other's answers. If they agree, this is evidence that the text says what they have understood, but not a proof. If they disagree, the difference leads to a place in the text that could be misunderstood.
-
-[Lockout](/lockout) is the time in which an enemy or a hero in a game cannot use spells of one school, a group of spells of the same kind, after a cast of that school was interrupted. Suppose a text explains this, and an enemy's fire spell has been stopped. Asked what the enemy can still cast, a reader answers in its own words: a frost spell, because frost is another school. Merely repeating the text shows no understanding.
+[program](/program)  
+    [Role](/role) of the program `main.rs` that knows a word by its folder and never guesses

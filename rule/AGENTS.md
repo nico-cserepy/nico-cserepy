@@ -9,13 +9,13 @@
     [Rule](/rule) that binds only the principal who accepted it and the agents of this principal
 
 [invariant](/invariant)  
-    Invariant if no state may break the rule
+    [Invariant](/invariant) if no state may break the rule
 
 [predicate](/predicate)  
-    Predicate if the rule can be asked about one thing
+    [Predicate](/predicate) if the rule can be asked about one thing
 
 [entry](/entry)  
     [Rule](/rule) with an entry of its own so that it gets only the columns which it names
 
 [code](/code)  
-    Code that a computer can check
+    [Code](/code) that a computer can check

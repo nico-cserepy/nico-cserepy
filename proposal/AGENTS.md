@@ -1,23 +1,24 @@
-[Pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) is the form in which somebody proposes a change to a project on the website GitHub. A proposal can be made in this form: whoever decides finds the title, the whole page and a view of every change in one place. But a pull request can offer any change to a project, while a proposal offers one complete page about one word.
+[proposal](/proposal)  
+    [Expression](/expression) of an agent that changes nothing until its principal says yes
 
-[Etymology](/etymology) is the history of one word, from its origin to the meaning that it has now. "Proposal" was made in English in the 1650s from the verb "propose", which came from Old French "proposer", made of "pro", forth, and "poser", put. The verb first meant to have a plan in mind, and by the late 14th century also to bring an idea before others. Today a proposal is an offer or a plan, for example a seller's bid to a government or an idea for a new feature of a programming language. Here, a proposal is a complete page about one word that an agent offers to its principal for a yes or no. A plan, a bid and a new feature are not meant.
+[term](/term)  
+    [Act](/act) of putting something forth in English since the 17th century  
+    [Expression](/expression) that asks somebody to marry
 
-[Computer](/computer) is a machine that runs programs, which are instructions written for it. This line in the programming language Rust says what has to be true of a proposal: `description == text(files)`. In it, `description` is the text shown to whoever decides, `files` are the files of the proposal, `text(files)` is the text in them, and `==` means "is the same as". If the line is false, that person reads something other than what is offered.
+[page](/page)  
+    [Page](/page) about one word if the dictionary changes
 
-[Human](/human) is a living person. A human who receives a proposal sees the whole page that is offered and a view of the changes: red paragraphs would go, and green ones would be added. The colors do not say whether the new text is good. So the human has to read it and ask whether it says what they mean by the word. They need not say yes, and they need not answer at once.
+[permission](/permission)  
+    [Step](/step) that needs a permission of its own because nobody can take it back
 
-[Agent](/agents) is somebody or something that acts for a principal, the one who gives the task, and answers to them. The agent makes the proposal and leaves the decision to the principal. It gives a reason for the page: what agents will do differently, which mistake this can prevent, and whether an earlier rule is replaced. If a correction leaves the question the same, it belongs to the same proposal; a separate choice needs a new one.
+[value](/value)  
+    [Part](/part) of one row with all other proposals so that their values can be compared
 
-[Principal](/principal) is somebody who has means of their own, such as money, and decides about their use, either alone or through an agent. A proposal puts one question to the principal: should this page be in the dictionary? A yes counts only for the page exactly as it was offered. If a single word changes, for example from "stops" to "delays", the principal has to decide again.
+[message](/message)  
+    Message that is finished before somebody outside reads it
 
-[Page](/page) is everything that can be seen at one web address, and in this dictionary the text of one word. A proposal offers a complete page about one word, not only an outline. Another word needs its own proposal, but several that belong together can form a stack, a group that the principal, the one who decides, can accept at once. The page contains no private detail and does not mention any private motive of the principal.
+[pull](/pull)  
+    [Page](/page) that enters the dictionary when its principal pulls it
 
-[Dictionary](/dictionary) is a collection of words in which each word is explained. A proposal asks whether one page should be in the dictionary, and until it is accepted, the page is only an offer. This makes a proposal different from similar things: a suggestion can be a mere idea, a report asks for no decision, and an order leaves no choice.
-
-[Effect](/effect) is a step for which an agent needs the yes of its principal. The page in a proposal can speak of such a step, for example the installation of a program. Accepting the proposal means accepting what the page says, but the step itself needs a separate yes. Opening the page to everybody is an effect too, and it happens only if the proposal is accepted into a public branch, a line of work with a name.
-
-[Pull](/pull) is the step in which a human principal takes a proposal into the accepted text with their own hand. The page becomes valid only with the pull; until then, the proposal is an offer, even after a yes in words. The principal, the one who decides, can also close the proposal without a pull, which is no acceptance. A closed proposal has to be offered again before it can be accepted.
-
-[Check](/check) is an inspection of a proposal with nine questions, and each of them is answered with yes or no. A computer answers them, and it can find, for example, that the page never mentions its own word. It does not judge the meaning, so passing the check is not yet a yes to the proposal. A reader still has to ask whether the page says what is meant by the word.
-
-[Description](/description) is the text under the title of a proposal that shows the whole new text of a folder and marks what has changed in it. The title is just the word that the page is about, for example "interrupt". The description lets the principal, the one who decides about the proposal, read the whole offer in one place, with no change left out. If several proposals belong together, a front page shows what they change as a whole.
+[reply](/reply)  
+    [Reply](/reply) that needs no further word from the principal than yes

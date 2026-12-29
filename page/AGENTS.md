@@ -9,27 +9,27 @@
 [resource](/resource)  
     [Resource](/resource) with the name `AGENTS.md` for agents and the name `README.md` for humans
 
-[definition](/definition)  
-    [Definition](/definition) below the title that holds for the whole page
+[principal](/principal)  
+    [Page](/page) about a principal from outside that is an index of the strongest things they said
 
 [name](/name)  
     [Name](/name) with a small letter above a section because it is a rule  
     [Name](/name) with a capital letter at the start of a line because it stands for all things that follow this rule
 
-[principal](/principal)  
-    [Page](/page) about a principal from outside that is an index of the strongest things they said
+[statement](/statement)  
+    [Statement](/statement) that begins with one link and stays true without its neighbors
 
-[role](/role)  
-    [Role](/role) that the title plays in another subject and that heads one section
+[definition](/definition)  
+    [Definition](/definition) below the title that holds for the whole page
 
 [invariant](/invariant)  
     [Rule](/rule) for the form of a page that the program `main.rs` checks
 
-[statement](/statement)  
-    [Statement](/statement) that begins with one link and stays true without its neighbors
-
-[link](/link)  
-    [Link](/link) at the start of a line and nowhere else in it
+[role](/role)  
+    [Role](/role) that the title plays in another subject and that heads one section
 
 [build](/build)  
     [Page](/page) that a build makes from its statements and that nobody writes by hand
+
+[link](/link)  
+    [Link](/link) at the start of a line and nowhere else in it

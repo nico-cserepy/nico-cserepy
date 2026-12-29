@@ -12,11 +12,11 @@
 [principal](/principal)  
     [Place](/place) where each principal from outside has one page that says which roles their expressions play
 
-[role](/role)  
-    Tree of roles through which an agent looks for the best fit before it adds a new one
-
 [agent](/agent)  
-    Language that an agent shares with its principal
+    [Language](/language) that an agent shares with its principal
+
+[role](/role)  
+    [Tree](/tree) of roles through which an agent looks for the best fit before it adds a new one
 
 [link](/link)  
     Group of links in which each word leads to the words that it needs

@@ -1,23 +1,21 @@
-[WebGPU](https://www.w3.org/TR/webgpu) is a standard that lets a page on the web calculate and draw with the graphics card. It is an example of a standard that describes an interface. The two sides are the page and the graphics card, the part of a computer that calculates pictures: the standard says what the page may ask for, such as a calculation or a drawing.
+[interface](/interface)  
+    [Place](/place) where two sides meet together with all that each side may ask of the other
 
-[Trait](https://doc.rust-lang.org/book/ch10-02-traits.html) is a named group of functions in the programming language Rust that different types can share. It is an example of an interface inside a program. One side is the code that uses the functions, and the other is a type, a kind of value, that offers them. The code knows what it can ask for and need not know how each type does it.
+[term](/term)  
+    [Place](/place) where two bodies such as oil and water touch in English since 1874  
+    [Place](/place) where two systems act on each other since the 1960s
 
-[WIT](https://component-model.bytecodealliance.org/design/wit.html) is a language in which the components of a program write down what they offer each other and need from each other, and nothing about how it is done. It is a way to write an interface down, not an interface itself. A text in WIT tells each component, a separate part of a program, what it may ask of the others.
+[principal](/principal)  
+    [Interface](/interface) such as CUDA that binds a program to the graphics processors of one principal
 
-[Etymology](/etymology) is the history of one word, from its origin to the meaning that it has now. Interface, from inter-, "between", and face, has been known since 1874 for the common surface of two bodies, such as oil and water. Around 1960 it was perhaps made up a second time, in 1962 for a place where two systems act on each other and in 1964 for a device that connects two devices; dictionaries today give the place where independent systems meet and communicate, and the means for it. Here, an interface is the boundary at which two sides meet, together with what each side may ask of the other there. Not meant are the surface between two bodies and the screen of a program alone.
+[processor](/processor)  
+    [Interface](/interface) such as WebGPU through which a program reaches the graphics processor of any maker
 
-[Computer](/computer) is a machine that runs programs, which are instructions written for it. At an interface, it can test whether two sides fit: `(asked & offered) == asked` is true if everything asked for is also offered. In the numbers `asked`, what one side needs, and `offered`, what the other has, each bit, a digit 0 or 1, stands for one ability. `&` keeps the abilities in both, and `==` compares the result with `asked`.
+[message](/message)  
+    [Place](/place) with rules for more than the order of messages
 
-[Human](/human) is a living person. A human meets a computer at an interface: the human sees what is shown and presses what is offered, and need not know how the computer does the work. A screen with buttons is an interface only in what it lets a human ask for; the screen alone is not one.
+[component](/component)  
+    [Place](/place) that shows everything a component can do outside itself
 
-[Page](/page) is everything that can be seen at one web address, and in this dictionary the text of one word. A page of this dictionary is an interface, because two sides meet there: the reader and the dictionary. It offers a sentence to a human and a line of code to a computer, so each finds something that it can use.
-
-[Proposal](/proposal) is a complete page about one word that an agent offers to its principal for a yes or no. The proposal, with its yes or no, is the interface between the two: the agent, who acts for the principal, asks for a decision, and the principal, who gave the task, answers. The proposal shows what is offered; how the agent arrived at it stays behind the boundary.
-
-[Spell](/spell) is an action that a hero or an enemy in a game can use again and again and that has a number of its own in the game's list. A key and its spell are an example of an interface: the player asks for the spell by pressing the key and need not know how the game calculates it. If the game calculated it in another way, the key would still ask for the same spell.
-
-[Function](/function) is a rule that gives exactly one answer to each input it accepts, and the same input always gets the same answer. An interface can offer a function: it names the function, its input and the kind of answer, but not how the answer is found. The inside of the function can therefore be changed without telling those who use it, as long as it keeps to what the interface says.
-
-[Protocol](/protocol) is a set of rules for an exchange of messages: it says whose turn it is, which messages are allowed and what they mean. An interface says what one side can ask of the other; a protocol says in which order the messages come. That a program can be asked for a text belongs to its interface. That the request comes first and the text second belongs to the protocol.
-
-[Standard](/standard) is a shared rule by which things from independent makers fit together. Many standards describe an interface. Two makers who know nothing else of each other can then each build one side, and the two sides work together. Each maker can change what lies behind the boundary without telling the other, as long as both keep to what the interface says.
+[spec](/spec)  
+    [Place](/place) and not the spec that describes it

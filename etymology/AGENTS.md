@@ -8,11 +8,11 @@
 [definition](/definition)  
     [Text](/text) that says why a word fits its definition
 
+[order](/order)  
+    [Row](/row) in the order of time
+
 [page](/page)  
     [Part](/part) below the definition of every word that the dictionary defines itself
 
 [dictionary](/dictionary)  
     [Part](/part) that a dictionary may leave out
-
-[order](/order)  
-    [Row](/row) in the order of time

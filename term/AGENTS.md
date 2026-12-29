@@ -3,7 +3,7 @@
 
 [term](/term)  
     [Place](/place) where something ends in Latin under the name terminus  
-    Limit in time in English since about 1200  
+    [Limit](/limit) in time in English since about 1200  
     [Word](/word) with one exact sense since the late 14th century  
     [Rule](/rule) in a contract
 
@@ -22,14 +22,14 @@
 [role](/role)  
     [Role](/role) that a thing plays if the definition is true of it
 
+[group](/group)  
+    Group of all things that ever played this role if the name has a capital letter
+
 [blob](/blob)  
-    Blob that holds nothing but this one word
+    [Blob](/blob) that holds nothing but this one word
 
 [etymology](/etymology)  
     [Word](/word) whose past shows why it fits
-
-[group](/group)  
-    Group of all things that ever played this role if the name has a capital letter
 
 [scope](/scope)  
     [Name](/name) that takes a narrower role in each section of its page
