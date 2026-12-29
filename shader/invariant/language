@@ -1,0 +1,1 @@
+An invariant of the language WGSL forbids a function to call itself even through another function
