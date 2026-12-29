@@ -1,0 +1,1 @@
+A program can specify the bindings or let WebGPU infer them from what each shader entry can reach
