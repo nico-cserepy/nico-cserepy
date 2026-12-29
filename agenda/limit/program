@@ -1,0 +1,1 @@
+A program can send an agenda to the queue only once, and that limit holds however many commands it contains
