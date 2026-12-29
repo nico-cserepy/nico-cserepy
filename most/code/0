@@ -1,0 +1,2 @@
+[] () () => [number another] () (number > another)
+[] (!) () => [number another] () (number <= another)
