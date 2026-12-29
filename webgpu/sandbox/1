@@ -1,0 +1,1 @@
+[Rule](https://www.w3.org/TR/webgpu/#security-uninitialized) that a program may never see memory that it did not fill

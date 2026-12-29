@@ -1,0 +1,1 @@
+[Step](https://www.w3.org/TR/webgpu/#dom-gpuqueue-writebuffer) that copies values through the queue without another buffer

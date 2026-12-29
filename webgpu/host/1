@@ -1,0 +1,1 @@
+[Place](https://www.w3.org/TR/webgpu/#programming-model-timelines) where the host prepares commands while the device has a time of its own

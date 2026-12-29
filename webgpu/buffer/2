@@ -1,0 +1,1 @@
+[Step](https://www.w3.org/TR/webgpu/#buffer-mapping) after which the host can read a buffer and the device cannot use it
