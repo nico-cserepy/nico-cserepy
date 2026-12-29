@@ -1,0 +1,1 @@
+A sensor is a component that writes outside events into the state and cannot read the state
