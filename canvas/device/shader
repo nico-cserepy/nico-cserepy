@@ -1,0 +1,1 @@
+In WebGPU the program must connect the canvas to a device before a shader can draw on it
