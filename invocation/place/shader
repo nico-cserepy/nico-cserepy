@@ -1,0 +1,1 @@
+In a compute shader each invocation can read its place in the grid as `global_invocation_id`

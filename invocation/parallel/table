@@ -1,0 +1,1 @@
+Many invocations can test the rows of a table in parallel if each reads only its own row

@@ -1,0 +1,1 @@
+Event that has a member to work on only if `place < members`
