@@ -22,12 +22,20 @@ jobs:
           MERGE: ${{ github.repository_owner_id }}+${{ github.repository_owner }} noreply
       - name: count
         run: test "$(git -C words rev-list --count --max-parents=0 public)" = 1
+      - name: make
+        working-directory: words
+        run: |
+          git show public:page/main.rs > ../page.rs
+          rustc -O --edition 2024 ../page.rs -o ../page
+          git fetch -q "https://github.com/$GITHUB_REPOSITORY_OWNER/$GITHUB_REPOSITORY_OWNER" main:copy
+          export GIT_COMMITTER_NAME="$(git log -1 --format=%an public)" GIT_COMMITTER_EMAIL="$(git log -1 --format=%ae public)"
+          ../page make public refs/heads/main "$(git log -1 --format=%s public)" copy
       - name: unlock
         run: umask 077; echo "$KEY" > key; echo "$HOST" > host
         env:
           KEY: ${{ secrets.KEY }}
           HOST: github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl
       - name: push
-        run: git -C words push "ssh://github.com/$GITHUB_REPOSITORY_OWNER/$GITHUB_REPOSITORY_OWNER" public:main
+        run: git -C words push "ssh://github.com/$GITHUB_REPOSITORY_OWNER/$GITHUB_REPOSITORY_OWNER" main:main
         env:
           GIT_SSH_COMMAND: ssh -l git -i ../key -o IdentitiesOnly=yes -o UserKnownHostsFile=../host
