@@ -1,0 +1,1 @@
+A rule can require each invocation in a group to finish writing before any of them may read

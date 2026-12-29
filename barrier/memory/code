@@ -1,0 +1,1 @@
+After the code `workgroupBarrier()` each worker can see earlier writes to the memory the workgroup shares
