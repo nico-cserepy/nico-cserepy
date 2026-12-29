@@ -1,0 +1,1 @@
+In a compute shader a workgroup brings together runs so each invocation can share memory with the others

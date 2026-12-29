@@ -1,0 +1,1 @@
+A shader sets the number of runs in each workgroup to 64 with `@workgroup_size(64)`
