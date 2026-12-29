@@ -1,0 +1,1 @@
+A predicate compares one byte after another and says yes only if both files end together without differing
