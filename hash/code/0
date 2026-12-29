@@ -1,0 +1,7 @@
+fn turn(x: u32, n: u32) -> u32 { return ((x >> n) | (x << (32 - n))); }
+fn choice(x: u32, y: u32, z: u32) -> u32 { return (z ^ (x & (y ^ z))); }
+fn majority(x: u32, y: u32, z: u32) -> u32 { return ((x & y) | (z & (x | y))); }
+fn early(x: u32) -> u32 { return (turn(x, 7) ^ turn(x, 18) ^ (x >> 3)); }
+fn late(x: u32) -> u32 { return (turn(x, 17) ^ turn(x, 19) ^ (x >> 10)); }
+fn upper(x: u32) -> u32 { return (turn(x, 2) ^ turn(x, 13) ^ turn(x, 22)); }
+fn lower(x: u32) -> u32 { return (turn(x, 6) ^ turn(x, 11) ^ turn(x, 25)); }
