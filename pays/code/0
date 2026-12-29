@@ -1,0 +1,8 @@
+let onslaught = blows + maul;
+let payload = impact + scald * min(duration, life / onslaught);
+let missed = select(1.5 * shooting, 1.25 * casting, casting > 0.0);
+let gain = ((payload - missed * blows) / onslaught) * (1.0 + 0.9 * danger / food);
+let deficit = select(0.0, (capacity - reserve) / water, water > 0.0);
+let refill = select(0.0, cost / water, water > 0.0);
+let delay = min(refill, max(0.0, deficit + refill - (full - health) / food));
+gain > delay
