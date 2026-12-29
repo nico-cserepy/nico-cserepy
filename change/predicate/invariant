@@ -1,0 +1,1 @@
+Before a program accepts a change, a predicate can ask whether each invariant would stay true in the next state
