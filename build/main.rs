@@ -328,6 +328,7 @@ fn library<'a>(paths: impl Iterator<Item=&'a str> + Clone, mut get: impl FnMut(&
         if page::keyword(&word.code) { all.keywords.insert(folder.to_string()); }
         for role in word.blocks.keys() { all.add(folder, role) }
     }
+    all.tongues = page::sentences(paths.clone()).into_iter().filter(|p| p.1 == page::TONGUE).map(|p| p.0.into()).collect();
     for (folder, path) in page::sentences(paths.clone()) { if path.split_once('/').is_some_and(|p| p.0 == page::OLD) { all.old.insert(folder.into(), get(&format!("{folder}/{path}")).trim_end().into()); } }
     all.expect(&paths.collect::<Vec<_>>());
     (all, words)
