@@ -94,7 +94,7 @@ A proposal can also be closed without a merge. Then the meaning is rejected, but
 
 ## Same name
 
-Two folders can have the same name with different meanings. The token looks the same in both cases, and the [scope](/language/scope) decides between them: the nearest folder counts. A name is thus one token for everybody who goes by this vocabulary.
+Two folders can have the same name with different meanings. The token looks the same in both cases, and the [scope](/scope) decides between them: the nearest folder counts. A name is thus one token for everybody who goes by this vocabulary.
 
 # Language model
 

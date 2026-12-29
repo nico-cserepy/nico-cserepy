@@ -1,4 +1,4 @@
-A name is a word that stands for one thing within its [scope](/language/scope), the area in which the word has this one meaning.
+A name is a word that stands for one thing within its [scope](/scope), the area in which the word has this one meaning.
 
 # Etymology
 
