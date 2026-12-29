@@ -11,8 +11,8 @@
 [state](/state)  
     [Thing](/thing) that a state describes at one moment
 
-[component](/component)  
-    [Group](/group) of everything that a component needs and offers
-
 [parallel](/parallel)  
     [Group](/group) of which a graphics processor can calculate thousands at the same time
+
+[component](/component)  
+    [Group](/group) of everything that a component needs and offers

@@ -13,11 +13,11 @@
 [hash](/hash)  
     [Step](/step) that calculates where a name stands in a table with free places
 
-[tree](/tree)  
-    [Step](/step) through a sorted row in the order of the halvings so that the first steps lie side by side
-
 [parallel](/parallel)  
     [Step](/step) that thousands of names take together because no name waits for another
+
+[tree](/tree)  
+    [Step](/step) through a sorted row in the order of the halvings so that the first steps lie side by side
 
 [column](/column)  
     [Step](/step) that first compares only the first part of each name and the rest only once

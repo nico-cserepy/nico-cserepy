@@ -16,11 +16,11 @@
 [processor](/processor)  
     [Work](/work) for the graphics processor if the graph is wide and flat
 
-[group](/group)  
-    [Step](/step) that takes only the group of new things because most links lead to old ones
-
 [parallel](/parallel)  
     [Step](/step) that looks at all links at once and marks the goals
+
+[group](/group)  
+    [Step](/step) that takes only the group of new things because most links lead to old ones
 
 [computer](/computer)  
     [Work](/work) for the main processor if the graph is long and thin

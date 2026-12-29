@@ -22,7 +22,8 @@
 
 [page](/page)  
     [Step](/step) that makes each page from its statements  
-    [Step](/step) that reads numbered statements first and reads an older page only when the definition is missing
+    [Step](/step) that reads numbered statements first and reads an older page only when the definition is missing  
+    [Step](/step) that keeps the order of statements by number so that the tenth follows the ninth
 
 [keyword](/keyword)  
     [Step](/step) that turns each definition with keywords into a function for both processors

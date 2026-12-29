@@ -12,11 +12,11 @@
 [limit](/limit)  
     [Number](/number) `((things + size) - 1) / size` of groups that reach all things
 
-[role](/role)  
-    [Group](/group) of all things that ever played one role
-
 [parallel](/parallel)  
     [Group](/group) of things that somebody can work on at the same time
+
+[role](/role)  
+    [Group](/group) of all things that ever played one role
 
 [number](/number)  
     [Number](/number) of runs that a shader fixes with `@workgroup_size(64)`
