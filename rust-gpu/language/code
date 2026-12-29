@@ -1,0 +1,1 @@
+The language of the resulting [code](https://github.com/Rust-GPU/rust-gpu#:~:text=Currently%20only%20SPIR-V%20support%20is%20planned) is SPIR-V, which a browser's WebGPU interface cannot take directly
