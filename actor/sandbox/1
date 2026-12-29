@@ -1,1 +1,0 @@
-Component that gets the same request twice in a copy of the world so the host can compare the states after each attempt
