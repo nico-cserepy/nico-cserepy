@@ -1,0 +1,1 @@
+When computers run in parallel, Lamport calls an [event](https://lamport.org/pubs/pubs.html#:~:text=There%20is%20only%20a%20partial%20order) concurrent with another if neither could have influenced the other

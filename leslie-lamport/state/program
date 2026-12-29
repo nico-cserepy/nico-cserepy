@@ -1,0 +1,1 @@
+Copies of the same [program](https://lamport.org/pubs/pubs.html#:~:text=depends%20on%20its%20current%20state) then agree after each request if they start in the same state and each request determines the next state
