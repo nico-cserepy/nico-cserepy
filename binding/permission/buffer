@@ -1,0 +1,1 @@
+If that resource is a buffer, the binding's permission says whether the shader may write as well as read
