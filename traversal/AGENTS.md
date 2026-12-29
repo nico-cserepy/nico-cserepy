@@ -1,12 +1,9 @@
-[Row](/row) of steps that finds everything to which the links of a graph lead.
+A traversal is a [row](/row) of steps that follows links from a starting point to visit other points.
 
-1. [batch](/batch): [Row](/row) of several steps without a question to the device in between.
-2. [computer](/computer): [Work](/work) for the main processor if the graph is long and thin.
-3. [graph](/graph): [Row](/row) in which each step begins only with what the last step found.
-4. [Step](/step) that takes only the [group](/group) of new things because most links lead to old ones.
-5. [limit](/limit): [Row](/row) that ends when a step finds nothing new.
-6. [parallel](/parallel): [Step](/step) that looks at all links at once and marks the goals.
-7. [Work](/work) for the graphics [processor](/processor) if the graph is wide and flat.
-8. [recommendation](/recommendation): [Row](/row) of leaps along the commits and of wide steps through their trees.
-9. [row](/row): [Step](/step) that doubles the length of each leap so that twenty steps cross a million commits.
-10. term: [Act](/act) of going across in Latin under the name transversare.
+1. The [host](/host) computer can give that processor a [batch](/batch) of steps to take before it reports back.
+2. To explore a [graph](/graph), mark the starting point as visited and put it alone in the first [group](/group).
+3. [latin](/latin): [Vertere](/vertere) meant to turn, and transversare meant to go across.
+4. In one [parallel](/parallel) [step](/step), follow that group's links and mark every unvisited point they reach.
+5. If the [goal](/goal) is to find one point where a [predicate](/predicate) says yes, the traversal can stop there.
+6. A graphics [processor](/processor) can follow links from many points of a [tree](/tree) at once.
+7. To visit every reachable [point](/point), repeat the [rule](/rule) with just the newly marked points until none remain.

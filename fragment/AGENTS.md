@@ -1,8 +1,7 @@
-[Shader](/shader) that says which value one point of a shape gets in the picture.
+A fragment here is a [shader](/shader) that decides what a small part of a picture contributes at one point.
 
-1. [invocation](/invocation): [Shader](/shader) that runs once for each point whose center lies inside the shape.
-2. [name](/name): [Name](/name) for what WebGPU calls a fragment shader.
-3. [Program](/program) that comes last in a [pipeline](/pipeline) that draws.
-4. term: [Part](/part) that somebody broke off in Latin under the name fragmentum.
-5. [texture](/texture): [Shader](/shader) that writes a color or any other value such as a direction.
-6. [Shader](/shader) that reads what the [vertex](/vertex) before it passes on.
+1. The [device](/device) can write that value into a [texture](/texture).
+2. Each [invocation](/invocation) can return that [value](/value) or discard its part.
+3. The [pipeline](/pipeline) can run this [program](/program) for several parts of a picture that cover the same point.
+4. The term comes from the Latin word fragmentum for a piece broken off.
+5. The program can use values from the [vertex](/vertex) shader to calculate a value at its own [place](/place).

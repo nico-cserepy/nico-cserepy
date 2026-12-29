@@ -1,13 +1,13 @@
-[Event](/event) in which a function such as a predicate runs once.
+An invocation is an [event](/event) in which a function such as a predicate runs once.
 
-1. [limit](/limit): [Event](/event) that has a thing to work on only if `place < things`.
-2. [number](/number): [Number](/number) under the name `global_invocation_id` that alone makes one run differ from the others.
-3. [order](/order): [Event](/event) that cannot know whether it comes first.
-4. [predicate](/predicate): [Event](/event) in which one thing gets one yes or no.
-5. [Event](/event) that gives the [same](/same) answer for the same input.
-6. term: [Act](/act) of calling upon somebody in Latin under the name invocare.
+1. [latin](/latin): [Vocare](/vocare) meant to call, and invocare meant to call upon someone.
+2. [limit](/limit): [Event](/event) that has a member to work on only if `place < members`.
+3. The [number](/number) of an invocation does not determine the [order](/order) in which invocations start.
+4. Many invocations can test the rows of a [table](/table) in [parallel](/parallel) if each reads only its own row.
+5. In a compute [shader](/shader) each invocation can read its [place](/place) in the grid as `global_invocation_id`.
+6. Each invocation of a [predicate](/predicate) gives a yes or a no for one input.
 
 [code](/code)  
 ```rust
-place < things
+place < members
 ```

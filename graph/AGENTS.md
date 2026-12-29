@@ -1,17 +1,9 @@
-[Group](/group) of things together with the links that lead from one to another.
+A graph is a [group](/group) of points and the links between them.
 
-1. [column](/column): [Column](/column) for each property so that one step reads only what it needs.
-2. [commit](/commit): [Group](/group) of commits and trees and blobs that all have a hash as their name.
-3. [Work](/work) of the [decoder](/decoder) that gives back the same hashes that came in.
-4. [Work](/work) of the [encoder](/encoder) that replaces each hash by a place once at the start.
-5. [invariant](/invariant): [Group](/group) that loses nothing because every hash can be calculated again from its columns.
-6. [link](/link): [Link](/link) that always leads to a smaller number because a thing arrives after everything it names.
-7. [lookup](/lookup): [Step](/step) that a new hash needs once when it enters.
-8. [Number](/number) of a place instead of a hash because one [number](/number) is eight times smaller.
-9. [order](/order): [Row](/row) in which each new thing takes the next place so that no place ever changes.
-10. [recommendation](/recommendation): [Program](/program) `main.wgsl` with columns that only grow and wide steps and one wait for the whole row.
-11. [Part](/part) of the graph that one [role](/role) sees so that an event goes only to the rules about this role.
-12. [staging](/staging): [Place](/place) of all rows after the last number that a principal has published.
-13. term: [Act](/act) of writing in Greek under the name graphein.
-14. term: [Row](/row) of points with lines between them in mathematics since 1878.
-15. [traversal](/traversal): [Step](/step) that follows all links at the same time and not one after another.
+1. A [program](/program) can follow the link by reading the row number from the [column](/column) for that link.
+2. A [commit](/commit) points to its [tree](/tree) and to earlier commits by their hashes.
+3. The [decoder](/decoder) must recover the original [hash](/hash) when it puts an unchanged commit back together.
+4. An [encoder](/encoder) can give each point a [row](/row) and store each link as the number of the row it leads to.
+5. [greek](/greek): [Graphein](/graphein) meant to write and to draw, and since 1878 a graph has also been a set of points joined by lines.
+6. A [link](/link) can allow a [step](/step) from one point to another without allowing a step back.
+7. A [lookup](/lookup) then gives the [number](/number) that stands for a particular hash.

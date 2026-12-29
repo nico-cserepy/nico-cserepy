@@ -1,9 +1,6 @@
-[Program](/program) that keeps a world and calculates its next state again and again.
+An engine is a [program](/program) that keeps a world and repeatedly calculates its next state.
 
-1. [component](/component): [Program](/program) that gets new abilities from components without a change to itself.
-2. [name](/name): [Name](/name) for what others call a game engine.
-3. [parallel](/parallel): [Program](/program) that runs two rules at once if neither writes what the other reads.
-4. [Program](/program) that makes the next [state](/state) from the last one and the new events.
-5. term: [Thing](/thing) with moving parts and mostly one for war in English since about 1300.
-6. [tree](/tree): [Tree](/tree) of things in which a branch can be stored and used again.
-7. [Program](/program) that keeps a whole [world](/world) as plain values.
+1. Two independent steps can run in [parallel](/parallel) if neither changes a [place](/place) that the other must read or change.
+2. The engine calculates each new [state](/state) from the previous one and each new [event](/event).
+3. The term named a machine often used in war around 1300 and now also names the [code](/code) that runs a game world.
+4. An engine can store its [world](/world) as a [table](/table) of plain values.

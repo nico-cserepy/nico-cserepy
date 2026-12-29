@@ -1,11 +1,8 @@
-[Row](/row) of steps in a fixed order where each step works on what the one before it gives.
+A pipeline is a [row](/row) of steps in a fixed order where each step feeds the next.
 
-1. [binding](/binding): [Rule](/rule) that says which bindings each start has to fill.
-2. [build](/build): [Build](/build) that checks a text before anything runs.
-3. [Row](/row) that can work out its own form from what the [entry](/entry) reaches.
-4. [Row](/row) that takes one form of [event](/event) and remembers the last number it has read.
-5. [Row](/row) whose [order](/order) stands before the first thing goes in.
-6. [processor](/processor): [Row](/row) that costs time once for its translation and then serves every start.
-7. [shader](/shader): [Row](/row) of shaders and fixed steps that a program chooses with one command.
-8. term: [Row](/row) of pipes under the ground in English since 1859.
-9. term: [Row](/row) of places through which news travels since 1921.
+1. Each [binding](/binding) gives a [rule](/rule) for which resource the program must supply when it starts the pipeline.
+2. The [build](/build) can check the [text](/text) of the shader before the pipeline runs.
+3. A program can infer the [interface](/interface) of the pipeline from the resources its [entry](/entry) can reach.
+4. A [processor](/processor) can run the same [program](/program) on new inputs without changing the pipeline.
+5. A program can select a [shader](/shader) and the steps around it in one [act](/act).
+6. The term meant a line of underground pipes in 1859 and a route for news from [place](/place) to place by 1921.

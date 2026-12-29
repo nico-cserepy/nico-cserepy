@@ -1,12 +1,7 @@
-[Component](/component) that turns real things into numbers which a device can load at once.
+An encoder is a [component](/component) that turns inputs into numbers a device can load together.
 
-1. [buffer](/buffer): [Text](/text) as one block so that a program copies it without reading it.
-2. [Component](/component) that never runs on the [device](/device) because reading files is a long row of different steps.
-3. [Component](/component) that gives each [event](/event) the next number and never moves an earlier one.
-4. [Component](/component) with a [pipeline](/pipeline) of its own because each kind of event has another form.
-5. [recommendation](/recommendation): [Program](/program) `main.rs` that reads one stream and writes one block and has no other way out.
-6. [Component](/component) that adds only new ends to its columns if the old things stay the [same](/same).
-7. [Component](/component) that can take its things from a [sensor](/sensor).
-8. term: [Act](/act) of putting a message into signs for few readers in English since 1917.
-9. term: [Act](/act) of giving something a form for computers since 1955.
-10. [Component](/component) that replaces each name in a [tree](/tree) by the number of its place.
+1. The encoder can fill a [buffer](/buffer) with one [row](/row) for each event.
+2. For each property the encoder adds a [value](/value) to its [column](/column) without changing earlier values.
+3. It gives each new [event](/event) the next [number](/number) so earlier numbers keep their meaning.
+4. A [sensor](/sensor) can send each new event through the encoder's [interface](/interface).
+5. [latin](/latin): [Caudex](/caudex) became code, and since 1955 to encode has also meant to prepare data for a computer.

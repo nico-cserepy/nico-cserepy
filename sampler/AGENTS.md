@@ -1,5 +1,6 @@
-[Rule](/rule) by which a shader reads a texture between its points.
+A sampler is a [rule](/rule) that tells a shader how to read a texture between the points where it holds values.
 
-1. [limit](/limit): [Rule](/rule) that also says what lies beyond the edge.
-2. term: [Part](/part) that shows what the whole is like in English since the early 15th century.
-3. [Rule](/rule) that makes a [texture](/texture) larger or smaller without a jump from point to point.
+1. [latin](/latin): [Emere](/emere) meant to take, and a sample is taken out to show what the whole is like.
+2. At the [limit](/limit) of a texture, the sampler tells a [shader](/shader) which value to read beyond the last point.
+3. When a [program](/program) enlarges a texture, it may need a value at a [place](/place) between two points.
+4. An enlarged [texture](/texture) can look smoother when the sampler blends nearby values instead of taking the nearest [value](/value).

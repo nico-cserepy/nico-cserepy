@@ -1,9 +1,7 @@
-[Part](/part) of a page that shows what a program draws.
+A canvas is the [part](/part) of a page where a program can draw a picture.
 
-1. [Part](/part) that an [agent](/agent) can look at and make better without a new program on the computer.
-2. [Part](/part) that a program has to connect with its [device](/device) first.
-3. [link](/link): [Part](/part) that answers the question in its own address such as `?after=8` for everything after the eighth thing.
-4. term: [Thing](/thing) of woven hemp in English since the middle of the 14th century.
-5. term: [Thing](/thing) on which people paint with oil since about 1700.
-6. [Part](/part) that gives a new [texture](/texture) for each new picture.
-7. [Part](/part) that a [vertex](/vertex) fills straight from the columns of a graph so that no value goes back to the host.
+1. In WebGPU the program must connect the canvas to a [device](/device) before a [shader](/shader) can draw on it.
+2. The [host](/host) can then show the picture without copying each [row](/row) of the picture from the device.
+3. The term first named cloth woven from hemp and came to mean a surface for a [work](/work) of art around 1700.
+4. For each new picture the [program](/program) gets a [texture](/texture) to draw into.
+5. A [vertex](/vertex) shader can place each point of a [graph](/graph) using numbers already on the device.

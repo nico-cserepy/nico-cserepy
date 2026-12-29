@@ -1,12 +1,10 @@
-[Component](/component) that reads the state and does something outside.
+An actor is a [component](/component) that reads the state and acts outside it.
 
-1. [decoder](/decoder): [Component](/component) that turns an answer of the state into an act.
-2. [interface](/interface): [Component](/component) whose question to the state stands before it runs so that it sees only the answer.
-3. [limit](/limit): [Component](/component) that can do only so many things in a certain time.
-4. [loop](/loop): [Component](/component) that presses at most one key in each step of a game.
-5. [Component](/component) that sends a [message](/message) if the principal has said yes to its words.
-6. [Component](/component) that needs a [permission](/permission) of its own for each kind of thing that it does.
-7. [Component](/component) whose host asks a [predicate](/predicate) before each step.
-8. [sandbox](/sandbox): [Component](/component) that gets the same request twice in a copy of the world so the host can compare the states after each attempt.
-9. term: [Human](/human) who drives animals or does something in Latin.
-10. term: [Human](/human) who plays on a stage in English since the 1580s.
+1. A [decoder](/decoder) can turn numbers from the [state](/state) into an act.
+2. The [host](/host) checks a [predicate](/predicate) before each act.
+3. The [interface](/interface) can show the actor just the [part](/part) of the state it needs to act.
+4. [latin](/latin): [Agere](/agere) meant to do and to drive, and an actor was a doer or a driver.
+5. The actor needs [permission](/permission) for each [act](/act) it performs for a principal.
+6. The two differ only in the [name](/name) that fills the [role](/role) of doer.
+7. In a [sandbox](/sandbox) the host can restore a [world](/world) to an earlier state to see whether the actor acts as before.
+8. The same [event](/event), such as a pressed key, can be one that a [sensor](/sensor) records or one that an actor brings about.

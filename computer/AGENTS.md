@@ -1,8 +1,5 @@
-[Thing](/thing) that carries out programs.
+A computer is a [device](/device) that carries out the steps of a program.
 
-1. [Thing](/thing) that can fill the role of an agent and never of a [human](/human).
-2. [Place](/place) of one main [processor](/processor) and mostly also of a graphics processor.
-3. [Thing](/thing) that does nothing but follow a [program](/program).
-4. term: [Human](/human) whose work was to calculate in English since the 1640s.
-5. term: [Thing](/thing) that calculates since 1897.
-6. term: [Thing](/thing) that takes new programs without a new part since 1945.
+1. A computer takes the [role](/role) of an [agent](/agent) when it acts for a principal.
+2. [latin](/latin): [Putare](/putare) meant to reckon, and a computer was first a human who calculates.
+3. One [processor](/processor) can carry out all the steps of a [program](/program), or several processors can divide them.

@@ -1,9 +1,9 @@
-[Shader](/shader) that calculates and does not draw.
+A kernel is a [shader](/shader) that computes a result from one or more inputs outside the pipeline that draws pictures.
 
-1. [buffer](/buffer): [Shader](/shader) whose whole result is what it writes into buffers and textures.
-2. [group](/group): [Shader](/shader) that has to name the size of its workgroup.
-3. [name](/name): [Name](/name) for what WebGPU calls a compute shader and CUDA calls a kernel.
-4. [Program](/program) that is alone in its [pipeline](/pipeline).
-5. [Place](/place) where one [predicate](/predicate) gets an answer for thousands of things at once.
-6. term: [Part](/part) inside a nut in Old English under the name cyrnel.
-7. term: [Part](/part) in the center of anything since the 1550s.
+1. A [buffer](/buffer) can hold the result until the next [step](/step) reads it.
+2. The kernel sets the [number](/number) of invocations in each [group](/group).
+3. The [host](/host) must wait for the [work](/work) to finish before reading the result.
+4. An [invocation](/invocation) can skip the work if its [place](/place) in the last group has no corresponding input.
+5. A [pipeline](/pipeline) can select a kernel as the [program](/program) to run.
+6. A kernel can test a [predicate](/predicate) on many inputs in [parallel](/parallel).
+7. The term comes from the Old English word cyrnel for a grain and has meant the core of anything since the 1550s.

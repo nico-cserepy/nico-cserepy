@@ -1,12 +1,8 @@
-[Definition](/definition) in a language that a computer can carry out.
+Code is a [definition](/definition) that tells a computer how to apply a rule.
 
-1. [Part](/part) that a [build](/build) joins with all others into one program.
-2. [definition](/definition): [Rule](/rule) that the other words do not already say together.
-3. [name](/name): [Text](/text) that uses other pages by their names.
-4. [predicate](/predicate): [Predicate](/predicate) wherever a yes or no is enough.
-5. [predicate](/predicate): [Predicate](/predicate) that needs no code of its own when other predicates already decide the answer together.
-6. [Definition](/definition) whose test gives the same answer on the main [processor](/processor) and the graphics processor.
-7. [statement](/statement): [Statement](/statement) with the fewest signs that are enough.
-8. term: [Part](/part) of a tree and later a book of wooden tablets in Latin under the name codex.
-9. term: [Group](/group) of laws in English since about 1300.
-10. term: [Text](/text) of a program.
+1. The [build](/build) joins the code of many words into one [program](/program).
+2. [latin](/latin): [Caudex](/caudex) meant a tree trunk and later a book, and a codex could also be a book of laws.
+3. Code can refer to a definition by the [name](/name) of its [page](/page).
+4. A [predicate](/predicate) can combine two others by saying yes when both say yes for the same input.
+5. For the same [state](/state), the rule must give the same result on the main [processor](/processor) and on a graphics processor.
+6. A [rule](/rule) needs new code only if no [statement](/statement) using the words already defined can express it.

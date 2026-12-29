@@ -1,7 +1,7 @@
-[Place](/place) that nobody passes before the answer to a predicate is yes.
+A barrier is a [place](/place) that nobody passes until a predicate says yes.
 
-1. [group](/group): [Place](/place) where the runs of one workgroup wait for each other.
-2. [limit](/limit): [Place](/place) that holds only inside one workgroup so that anything wider needs a new start.
-3. [memory](/memory): [Step](/step) `workgroupBarrier()` after which a workgroup can read what its runs wrote.
-4. [pull](/pull): [Step](/step) without which no proposal enters the dictionary.
-5. term: [Thing](/thing) that people build to close a way in English since the early 14th century.
+1. The [group](/group) can resume [work](/work) when every invocation has reached the barrier.
+2. A [rule](/rule) can require each [invocation](/invocation) in a group to finish writing before any of them may read.
+3. One group is the [limit](/limit) of this barrier, so work that depends on all groups can run in a later [step](/step).
+4. After the [code](/code) `workgroupBarrier()` each worker can see earlier writes to the [memory](/memory) the workgroup shares.
+5. Since the early fourteenth century the English term has been a word for a fence or wall that blocks a path.

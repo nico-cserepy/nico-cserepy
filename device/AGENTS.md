@@ -1,11 +1,8 @@
-[Thing](/thing) that does one kind of work for a principal and has a limit.
+A device is a [product](/product) that does one type of work for a principal within a limit.
 
-1. [Thing](/thing) that a program gets from an [adapter](/adapter).
-2. [Thing](/thing) that owns every [buffer](/buffer) and every pipeline that a program makes.
-3. [Thing](/thing) that does only what its [host](/host) gives it.
-4. [invariant](/invariant): [Place](/place) for nothing that must not be lost because a program can lose it at any moment.
-5. [Thing](/thing) whose [limit](/limit) its user has to know before the work begins.
-6. [principal](/principal): [Thing](/thing) without a telos of its own.
-7. [processor](/processor): [Processor](/processor) to which a program gets its own way.
-8. term: [Thing](/thing) that somebody has thought out in English since about 1400.
-9. term: [Computer](/computer) that people carry with them since about 1996.
+1. In WebGPU a [program](/program) requests a device from an [adapter](/adapter).
+2. A [buffer](/buffer) and a [pipeline](/pipeline) both belong to the device that made them.
+3. A program can guard against a device failing with an [invariant](/invariant) that everything it must keep also exists in another [place](/place).
+4. The program must know each [limit](/limit) before the first [step](/step) that depends on it.
+5. Several programs can share one graphics [processor](/processor) through a separate device [interface](/interface) for each program.
+6. The term has meant something thought out since about 1400 and a portable [computer](/computer) since about 1996.

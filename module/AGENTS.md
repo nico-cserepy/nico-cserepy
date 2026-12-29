@@ -1,6 +1,6 @@
-[Text](/text) that holds one or more shaders for a device.
+A module here is the [text](/text) that gives a device the code for functions that one or more shaders can use.
 
-1. [Text](/text) that a [device](/device) checks before a program can use it.
-2. [name](/name): [Name](/name) for what WebGPU calls a shader module.
-3. [Text](/text) from which a [pipeline](/pipeline) takes a shader by its name.
-4. term: [Part](/part) that somebody can exchange in English since 1955.
+1. In WebGPU the [device](/device) checks the text before a [program](/program) can run a shader from the module.
+2. A function can serve more than one [shader](/shader) without being an [entry](/entry) for any of them.
+3. [latin](/latin): [Modus](/modus) meant a measure, and a modulus was a small one.
+4. When the module offers several entries, a [pipeline](/pipeline) can select one by [name](/name).

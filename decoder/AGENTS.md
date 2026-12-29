@@ -1,10 +1,7 @@
-[Component](/component) that turns numbers from a device into something that happens outside.
+A decoder is a [component](/component) that turns numbers from a device back into what they represent, such as acts, pictures or commits.
 
-1. [actor](/actor): [Part](/part) that turns rows into a key for a character in a game or a step in another program.
-2. [canvas](/canvas): [Part](/part) that turns rows into points of a picture and needs no way back because the picture stays on the device.
-3. [commit](/commit): [Part](/part) that turns rows into real commits that others can fetch.
-4. [invariant](/invariant): [Component](/component) that gives back the same hash for a row that nobody changed.
-5. [label](/label): [Part](/part) that turns rows into a few numbers for a human who watches.
-6. [Component](/component) that needs a [permission](/permission) for each kind of thing that it does.
-7. [recommendation](/recommendation): [Program](/program) `main.rs` that writes the chosen rows as one pack for Git.
-8. term: [Act](/act) of finding the meaning of hidden signs in English since 1896.
+1. An [actor](/actor) can perform the act that the decoder reads from a [row](/row) of numbers.
+2. A [program](/program) can instead use the numbers to draw a picture on a [canvas](/canvas).
+3. If those rows stay unchanged, the decoded [commit](/commit) must have its original [hash](/hash).
+4. [latin](/latin): [Caudex](/caudex) became code, and since 1896 to decode has meant to find the meaning of hidden signs.
+5. In a [repository](/repository) an [encoder](/encoder) can turn a commit into rows that the decoder later puts back together.

@@ -1,9 +1,7 @@
-[Program](/program) for the graphics processor that runs once for each of many things.
+A shader is a [program](/program) with a function that a graphics processor runs many times in parallel, often once for each point in a picture.
 
-1. [invariant](/invariant): [Program](/program) that cannot call itself.
-2. [Program](/program) that sees only the resources that a [kit](/kit) gives it.
-3. [parallel](/parallel): [Program](/program) that is worth the effort for one question about very many things.
-4. [Program](/program) in the part of a [pipeline](/pipeline) that somebody can fill.
-5. [processor](/processor): [Program](/program) that cannot open a file or reach the web.
-6. term: [Place](/place) out of the sun in Old English under the name shade.
-7. term: [Program](/program) for the light and the color of a picture.
+1. An [invariant](/invariant) of the [language](/language) WGSL forbids a function to call itself even through another function.
+2. A [kit](/kit) can give the shader the same [resource](/resource) for all those points.
+3. The processor can work on a [group](/group) of points in [parallel](/parallel).
+4. A [pipeline](/pipeline) gives the shader a [place](/place) among its fixed steps.
+5. The term comes from an Old English word for shelter from the sun and can mean code for light and color.

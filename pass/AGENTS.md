@@ -1,6 +1,6 @@
-[Part](/part) of an agenda in which all commands draw or all commands calculate.
+A pass is a [part](/part) of an agenda that contains a row of commands for a program to draw or to compute.
 
-1. [order](/order): [Part](/part) in which each start sees what the start before it wrote.
-2. [Place](/place) where a program chooses the [pipeline](/pipeline) for the next commands.
-3. term: [Step](/step) in Latin under the name passus.
-4. [texture](/texture): [Part](/part) that names its textures before the first command draws into them.
+1. [latin](/latin): [Passus](/passus) meant a step.
+2. Inside the pass the [program](/program) selects a [pipeline](/pipeline) for the commands that follow.
+3. A command to draw can then use a [vertex](/vertex) shader to set the [place](/place) of each point.
+4. Before a [shader](/shader) draws in a pass, the program names the [texture](/texture) that will receive the picture.

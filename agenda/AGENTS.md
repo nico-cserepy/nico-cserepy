@@ -1,8 +1,6 @@
-[Row](/row) of commands that waits until a queue carries it out.
+An agenda is a [row](/row) of recorded commands that take effect only after a queue receives them.
 
-1. [batch](/batch): [Row](/row) that makes one wait enough for many steps.
-2. [limit](/limit): [Row](/row) that a program can hand in only once.
-3. [name](/name): [Name](/name) for what WebGPU calls a command buffer.
-4. [Row](/row) without any effect before the [queue](/queue) gets it.
-5. term: [Group](/group) of things that somebody has to do in Latin.
-6. term: [Row](/row) of subjects for a meeting since 1882.
+1. A host can put a [batch](/batch) of steps in one agenda and wait once for the whole [group](/group) to finish.
+2. [latin](/latin): [Agere](/agere) meant to do, and an agenda says what has to be done.
+3. A [program](/program) can send an agenda to the queue only once, and that [limit](/limit) holds however many commands it contains.
+4. The WebGPU [spec](/spec) gives this row the [name](/name) command buffer.

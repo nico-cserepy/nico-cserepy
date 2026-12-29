@@ -1,11 +1,8 @@
-[Place](/place) in a program at which one run of it begins.
+An entry is a [place](/place) in a program where a run begins by calling a particular function.
 
-1. [binding](/binding): [Place](/place) that needs only the bindings which it reaches itself or through the functions that it calls.
-2. [context](/context): [Word](/word) at which an agent starts to read so that it loads only the definitions which this word reaches.
-3. [Place](/place) in a [graph](/graph) of calls from which a traversal finds everything that one run needs.
-4. [name](/name): [Name](/name) for what WebGPU calls an entry point.
-5. [Place](/place) whose reach is known before the start so that a host can compare it with a [permission](/permission).
-6. [Place](/place) that a [pipeline](/pipeline) names so that many pipelines can share one text.
-7. [Place](/place) for each [rule](/rule) so that all rules share their helpers and each one still runs alone.
-8. [shader](/shader): [Part](/part) of a module with `@vertex` or `@fragment` or `@compute` in front of its name.
-9. term: [Act](/act) of going in or the door for it in English since about 1300 under the name entry.
+1. A [resource](/resource) needs a [binding](/binding) only if one of those functions or the entry itself uses it.
+2. A [traversal](/traversal) of the [graph](/graph) of functions from that entry finds every function it can call, directly or indirectly.
+3. Before the run the [host](/host) can check [permission](/permission) for every resource the entry can reach.
+4. A [pipeline](/pipeline) can select an entry by [name](/name) even when the module contains several shaders.
+5. In a WebGPU [module](/module) a [shader](/shader) starts at an entry point marked `@vertex` or `@fragment` or `@compute`.
+6. The term has meant a door or the [act](/act) of going in since about 1300.

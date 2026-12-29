@@ -1,9 +1,8 @@
-[Program](/program) that a principal uses for one purpose.
+An application is a [program](/program) a principal uses for a particular task.
 
-1. [component](/component): [Part](/part) in the middle that components connect with the world outside.
-2. [Program](/program) that stays on the [device](/device) while only new events travel there.
-3. [dictionary](/dictionary): [Dictionary](/dictionary) whose statements and code a device loads as one whole.
-4. [host](/host): [Program](/program) that behaves in the same way in a browser and on a server and on a computer at home.
-5. [state](/state): [State](/state) together with the rules that change it.
-6. term: [Act](/act) of bringing something to bear in English since the early 15th century.
-7. term: [Program](/program) with a task of its own since 1969.
+1. A [component](/component) connects the application to the outside [world](/world).
+2. After a [device](/device) loads the application, the application can update its state for the next [event](/event) without loading again.
+3. A [dictionary](/dictionary) can define the rules and supply the [code](/code) that applies them.
+4. A [host](/host) can reproduce the state on another [computer](/computer) by applying the same rules to the same events from the same initial state.
+5. [latin](/latin): [Plicare](/plicare) meant to fold, and applicare meant to join one part to another.
+6. The application follows a [rule](/rule) to decide how each event changes its [state](/state).

@@ -1,10 +1,7 @@
-[Part](/part) that lets two sides work together although neither was made for the other.
+An adapter is a [part](/part) that lets two other parts work together although neither was made for the other.
 
-1. [actor](/actor): [Actor](/actor) if it also does something outside.
-2. [component](/component): [Component](/component) with only the few ways out that its one application needs.
-3. [Processor](/processor) with the program that drives it and that can give a [device](/device).
-4. [expression](/expression): [Program](/program) that keeps the exact words and names the principal who said them.
-5. [Program](/program) that never sees a key because the [host](/host) adds it.
-6. [sensor](/sensor): [Sensor](/sensor) if it only writes into the state.
-7. term: [Human](/human) who changes a work for another use in English since 1801.
-8. term: [Part](/part) that makes two things fit since 1808.
+1. An adapter that reads the state and acts outside it takes the [role](/role) of an [actor](/actor).
+2. An adapter can translate between an [application](/application) and a [component](/component) with a different interface.
+3. When an adapter passes on an [expression](/expression), it must preserve the exact words and the [name](/name) of whoever spoke or wrote them.
+4. As a [sensor](/sensor), an adapter writes to the [state](/state) without reading it.
+5. The term has meant a [human](/human) who changes a work since 1801 and a fitting that joins unlike parts since 1808.
