@@ -1,6 +1,5 @@
-[Sign](/sign) of a language that people can say and write.  
-[definition](/definition): [Word](/word) that means nothing to a reader until known words explain it.  
-[Part](/part) of a [meme](/meme) whose other part is the definition.  
-[name](/name): [Name](/name) if the word stands for one thing within a scope.  
-term: [Act](/act) of speaking in Old English.  
-term: [Act](/act) of giving a promise in English since the 16th century.
+A word is a [sign](/sign) that a language uses as one unit and writes as a row of symbols.  
+A [definition](/definition) explains a new word in words the [reader](/reader) already knows.  
+The word and the [text](/text) that gives its meaning can form a pair called a [meme](/meme).  
+A word serves as a [name](/name) when it singles out exactly who or what is meant within a given [scope](/scope).  
+The term goes back to the same root for speaking as [verb](/verb) and could already mean a promise in Old English.

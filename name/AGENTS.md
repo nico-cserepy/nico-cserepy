@@ -1,7 +1,5 @@
-[Word](/word) that stands for exactly one thing within its scope.  
-[Word](/word) with which a [human](/human) can speak about a thing that is not there.  
-[Part](/part) of a [meme](/meme) whose other part is the thing or its definition.  
-[scope](/scope): [Scope](/scope) in which the name keeps this one meaning for a reader.  
-term: Word for a person or a thing in Old English under the name nama.  
-term: [Reputation](/reputation) of somebody since about 1300.  
-term: Word that leads to a part of a program.
+A name is a [word](/word) that tells a reader exactly who or what is meant within a given scope.  
+The name can stay while the text behind it changes, and then the [hash](/hash) tells one version from the other.  
+With a name a writer can point to one part of the world without describing it to the [reader](/reader) again.  
+Two texts can have the same name if each one lies in a folder of its own, because the folder is the [scope](/scope).  
+The term comes from Old English nama for what a person or place is called and can also mean [reputation](/reputation).

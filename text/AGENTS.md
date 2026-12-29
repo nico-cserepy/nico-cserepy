@@ -1,6 +1,5 @@
-[Row](/row) of signs that a reader can read.  
-[blob](/blob): [Blob](/blob) if a store keeps it without a name.  
-[hash](/hash): [Text](/text) that is another text as soon as one sign differs.  
-[statement](/statement): [Text](/text) that a program can take apart into statements.  
-term: [Thing](/thing) that somebody has woven in Latin under the name textus.  
-term: Word of a book as it stands there in English since the late 14th century.
+A text is a [row](/row) of symbols a reader can read in the order a writer chose.  
+A [blob](/blob) keeps the whole text without its [name](/name).  
+The [hash](/hash) depends on every [symbol](/symbol), so two texts that differ in one symbol have different hashes.  
+Each [statement](/statement) in a text is a [part](/part) that can be true or false on its own.  
+The term comes from the Latin textus for something woven, whose parts hold together like each thread in a cloth.

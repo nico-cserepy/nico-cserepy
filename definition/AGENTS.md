@@ -1,11 +1,7 @@
-[Text](/text) that tells a reader what a word means and can stand in its place.  
-[Part](/part) that every word in a [dictionary](/dictionary) needs.  
-[invariant](/invariant): [Statement](/statement) that is true of every thing with this name and of no other thing.  
-[keyword](/keyword): [Text](/text) that becomes a function as soon as a program reads its keywords in their order.  
-[page](/page): [Statement](/statement) below the title that begins with another word than the title.  
-[Text](/text) with which a [reader](/reader) decides whether a word fits a thing.  
-[Text](/text) that a [reader](/reader) checks after each change against the first example the page ever gave.  
-[Role](/role) that comes first and is followed by what sets the word apart from others with this [role](/role).  
-term: [Act](/act) of setting a limit in Latin under the name definire.  
-term: [Act](/act) of explaining a word in English since the late 14th century.  
-term: [Place](/place) in a program where somebody writes a function.
+A definition is a [text](/text) that can replace a word in a statement without changing what the statement says.  
+In this [dictionary](/dictionary) each [word](/word) has one definition.  
+The [invariant](/invariant) requires the whole [statement](/statement) to fit everything the word names and nothing else.  
+After a change to the [page](/page) the reader can check whether the same [name](/name) still fits the first example.  
+A [reader](/reader) can start with a familiar example and then try the definition on a new case.  
+The [role](/role) of the first name in a definition is to give the wider [group](/group) that the word belongs to.  
+The term comes from the Latin definire for setting a [limit](/limit), here to what a word can mean.

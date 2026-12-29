@@ -6,7 +6,7 @@ In a calculation inside the helper, a [bracket](/bracket) and its mate group ope
 The [interface](https://www.w3.org/TR/WGSL/#resource-interface-of-a-shader) of the [entry](/entry) function includes resources used directly or through other functions, such as the inputs to compare.  
 The shader's [text](https://www.w3.org/TR/WGSL/#compute-shader-workgroups) says how many invocations form one [group](/group) called a workgroup.  
 The [invariant](/invariant) here requires every invocation in the workgroup to take part in that [act](https://www.w3.org/TR/WGSL/#uniformity) of waiting.  
-To count matches, each compute [invocation](/invocation), or run, can take its grid position as a [sign](https://www.w3.org/TR/WGSL/#builtin-inputs-outputs) of which input to check.  
+To count matches, each compute [invocation](/invocation), or run, can take its grid position as the [name](https://www.w3.org/TR/WGSL/#builtin-inputs-outputs) of the input that it has to check.  
 The [device](https://www.w3.org/TR/WGSL/#limits) sets a [limit](/limit) on how many invocations a workgroup can contain.  
 Each invocation can use private [memory](/memory), share a [resource](https://www.w3.org/TR/WGSL/#address-space) with its workgroup and read storage that other workgroups can also reach.  
 A helper function can add to the count but its [code](https://www.w3.org/TR/WGSL/#function-restriction) may [never](/never) call the helper itself, even indirectly.  

@@ -5,4 +5,4 @@ A [number](/number) of type `u32` is a whole quantity stored in 32 bits with zer
 For a sum too large for that type, one [processor](/processor) can disagree with another if each follows a different [rule](/rule) for overflow.  
 The type of an [event](/event) says what the event itself is, while each [role](/role) joins it to somebody or something else.  
 So the first [statement](/statement) on a dictionary [page](/page) needs only one link, and the file name keeps the role as `type`.  
-The term comes from the Greek typos for a [sign](/sign) left by a blow and meant printing letters by 1713 and a class by 1843.
+The term comes from the Greek typos for the mark of a blow and first meant a [symbol](/symbol) in English.
