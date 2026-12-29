@@ -1,0 +1,1 @@
+Computer that takes a step only if `safe && reliable` is true
