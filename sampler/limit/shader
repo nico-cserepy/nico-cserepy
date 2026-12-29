@@ -1,0 +1,1 @@
+At the limit of a texture, the sampler tells a shader which value to read beyond the last point

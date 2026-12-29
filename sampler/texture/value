@@ -1,0 +1,1 @@
+An enlarged texture can look smoother when the sampler blends nearby values instead of taking the nearest value
