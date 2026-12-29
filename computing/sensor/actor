@@ -1,0 +1,1 @@
+A sensor writes outside events into the state, and an actor reads the state and acts outside it

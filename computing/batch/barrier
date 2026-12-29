@@ -1,0 +1,1 @@
+After a host sends many steps in one batch, a barrier can hold back later steps until earlier ones finish
