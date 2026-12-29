@@ -1,0 +1,1 @@
+A macro can use another one, so a build ends only if some step leaves no macro in the code
