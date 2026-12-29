@@ -1,0 +1,1 @@
+A program can compare the stored hash of each row without reading the bytes again
