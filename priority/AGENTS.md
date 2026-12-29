@@ -11,11 +11,11 @@
 [agent](/agent)  
     [Order](/order) that an agent guesses and that each decision of its principal corrects
 
-[permission](/permission)  
-    [Order](/order) that never replaces a permission
-
 [value](/value)  
     [Value](/value) that is lost if a decision comes one day later
+
+[permission](/permission)  
+    [Order](/order) that never replaces a permission
 
 [proof](/proof)  
     [Order](/order) with the lowest total loss as Wayne Smith proved in 1956 for work on one machine

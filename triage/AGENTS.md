@@ -8,11 +8,11 @@
 [message](/message)  
     [Step](/step) that keeps messages that need a reply apart from those that only change the state
 
-[agent](/agent)  
-    [Work](/work) for an agent only where no predicate decides
-
 [predicate](/predicate)  
     [Row](/row) of predicates that a host can answer without an agent
+
+[agent](/agent)  
+    [Work](/work) for an agent only where no predicate decides
 
 [value](/value)  
     [Order](/order) that puts the reply with the most value first

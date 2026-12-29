@@ -9,11 +9,11 @@
 [computer](/computer)  
     [Row](/row) of steps that a computer follows without understanding them
 
-[reader](/reader)  
-    [Text](/text) that few readers can read once it is ready for a computer
-
 [state](/state)  
     [Row](/row) of steps that changes a state only through events
+
+[reader](/reader)  
+    [Text](/text) that few readers can read once it is ready for a computer
 
 [component](/component)  
     [Thing](/thing) whose parts meet at their interfaces

@@ -11,11 +11,11 @@
 [limit](/limit)  
     [Statement](/statement) that says which number a thing never passes
 
-[agent](/agent)  
-    [Statement](/statement) that each agent can check alone if everything about one thing lies there
-
 [order](/order)  
     [Statement](/statement) that one thing never happens before another
+
+[agent](/agent)  
+    [Statement](/statement) that each agent can check alone if everything about one thing lies there
 
 [definition](/definition)  
     [Statement](/statement) that is true of the thing and of nothing else while every other line is only true of the thing
@@ -44,8 +44,8 @@
 [step](/step)  
     [Statement](/statement) that a step leaves something as it was
 
-[part](/part)  
-    [Statement](/statement) that says which part a thing always has
-
 [or](/or)  
     [Statement](/statement) that holds under a condition because it is also true if the condition fails
+
+[part](/part)  
+    [Statement](/statement) that says which part a thing always has

@@ -8,12 +8,12 @@
 [row](/row)  
     [Row](/row) of properties for each thing in the world
 
+[predicate](/predicate)  
+    [Predicate](/predicate) that finds all things with certain properties
+
 [name](/name)  
     [Name](/name) for what others call an entity component system  
     [Number](/number) without a meaning as the name of a thing
-
-[predicate](/predicate)  
-    [Predicate](/predicate) that finds all things with certain properties
 
 [processor](/processor)  
     [Order](/order) in memory that both kinds of processor read fast because equal values lie side by side

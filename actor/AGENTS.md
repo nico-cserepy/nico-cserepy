@@ -5,14 +5,14 @@
     [Human](/human) who drives animals or does something in Latin  
     [Human](/human) who plays on a stage in English since the 1580s
 
+[predicate](/predicate)  
+    [Component](/component) whose host asks a predicate before each step
+
 [limit](/limit)  
     [Component](/component) that can do only so many things in a certain time
 
 [permission](/permission)  
     [Component](/component) that needs a permission of its own for each kind of thing that it does
-
-[predicate](/predicate)  
-    [Component](/component) whose host asks a predicate before each step
 
 [interface](/interface)  
     [Component](/component) whose question to the state stands before it runs so that it sees only the answer

@@ -299,23 +299,121 @@ fn keywords(pages: &[Page]) -> (String, BTreeMap<String, Said>) {
     let found = String::from_utf8(answer).unwrap().lines().filter_map(|l| { let mut l = l.split('\t'); let (name, numbers, shader) = (l.next()?, l.next()?, l.next()?); (!shader.is_empty()).then(|| (name.into(), Said { numbers: numbers.split(' ').map(String::from).collect(), shader: shader.into() })) }).collect();
     (out, found)
 }
+#[allow(dead_code)]
+#[path = "../page/main.rs"]
+mod page;
+
+// Read only direct numbered statements. A folder such as fight/order is
+// a section, and numbered files buried in old examples are not statements.
+fn numbered<'a>(paths: impl Iterator<Item=&'a str>, mut get: impl FnMut(&str) -> String)
+    -> (page::Library, BTreeMap<&'a str, page::Word>) {
+    let mut rows = Vec::new();
+    let mut words = BTreeMap::new();
+    let mut all = page::Library::default();
+    for path in paths {
+        let Some((folder, tail)) = path.split_once('/') else { continue };
+        if tail == "AGENTS.md" { all.words.insert(folder.into()); }
+        let (block, index) = tail.split_once('/').unwrap_or(("", tail));
+        let Ok(number) = index.parse::<usize>() else { continue };
+        if tail == "1" { words.insert(folder, page::Word::default()); }
+        if number.to_string() == index { rows.push((number, folder, block, path)); }
+    }
+    rows.sort_unstable();
+    for (number, folder, block, path) in rows {
+        let Some(word) = words.get_mut(folder) else { continue };
+        if number == 0 && !block.is_empty() && block != "code" { continue }
+        let text = get(path).trim_end().to_owned();
+        match (block, number) {
+            ("", 0) => {
+                all.outside.insert(folder.into(), text.clone());
+                word.thing = Some(text);
+            }
+            ("code", 0) => {
+                if page::keyword(&text) { all.keywords.insert(folder.into()); }
+                word.code = text;
+            }
+            ("", _) => {
+                all.words.insert(folder.into());
+                word.meaning.push(text);
+            }
+            _ => {
+                all.add(folder, block);
+                word.blocks.entry(block.into()).or_default().push(text);
+            }
+        }
+    }
+    (all, words)
+}
+
+
+/// A predicate can require a yes from all or any of the predicates it names.
+/// Read the same sentence on a numbered page and on its published copy.
+fn requirements(text: &str) -> Option<Part> {
+    let mut rule = None;
+    for section in text.split("\n\n") {
+        let Some((heading, body)) = section.split_once('\n') else { continue };
+        let sign = match heading.trim() {
+            "[and](/and)" => "and",
+            "[or](/or)" => "or",
+            _ => continue,
+        };
+        for line in body.lines() {
+            let sentence = unlinked(line.trim());
+            let Some(list) = sentence.strip_prefix("Predicate that needs a yes from ") else { continue };
+            let words: Vec<_> = list.split(&format!(" {sign} ")).collect();
+            assert!(words.len() > 1 && words.iter().all(|w| !w.is_empty() && w.bytes().all(|c| c.is_ascii_lowercase())), "invalid predicate list: {list}");
+            let parts = words.into_iter().map(word).reduce(|a,b| join(sign,a,b)).unwrap();
+            assert!(rule.replace(parts).is_none(), "two lists of predicates on one page");
+        }
+    }
+    rule
+}
 fn main() {
     let args: Vec<String> = env::args().skip(1).collect();
     let mut rules = BTreeMap::new();
     let mut leaves = BTreeMap::new();
     let mut pages = vec![];
-    for path in git(&["ls-tree", "-r", "--name-only", &args[0]], "").lines() {
+    let paths = git(&["ls-tree", "-r", "--full-tree", "--name-only", &args[0]], "");
+    // Resolve all candidate blobs at the same revision in one Git request.
+    let entries: Vec<_> = paths.lines().filter(|path| {
+        path.ends_with("/AGENTS.md") || (path.matches('/').count() <= 2 &&
+            path.rsplit('/').next().unwrap().parse::<usize>().is_ok())
+    }).collect();
+    let objects: Vec<_> = entries.iter().map(|p| format!("{}:{p}", args[0])).collect();
+    let files: BTreeMap<_,_> = entries.iter().copied().zip(page::contents(&objects)).collect();
+    let (library, words) = numbered(entries.iter().copied(), |path| files[path].clone());
+    for (folder, word) in &words {
+        let errors = page::wrong(folder, word, &library);
+        assert!(errors.is_empty(), "{}", errors.join("\n"));
+        pages.push(Page {
+            folder: folder.to_string(),
+            name: folder.replace('-', "_"),
+            meaning: word.meaning.join(" "),
+            text: page::write(folder, word, &library),
+            code: (!word.code.is_empty()).then(|| word.code.clone()),
+        });
+    }
+    for path in paths.lines() {
         let Some(folder) = path.strip_suffix("/AGENTS.md") else { continue };
-        let text = git(&["show", &format!("{}:{path}", args[0])], "").replace('\u{a0}', "").replace("  \n", "\n");
+        if words.contains_key(folder) { continue }
+        let text = files[path].replace('\u{a0}', "").replace("  \n", "\n");
         let own = |name: &str| name.to_lowercase().replace(' ', "-") == folder.rsplit('/').next().unwrap();
         let short = text.lines().next().and_then(|l| l.strip_prefix('[')?.split_once("](")).and_then(|(name, rest)| Some((name, rest.split_once("): ")?.1))).filter(|l| own(l.0)).map(|l| unlinked(l.1));
         let Some(meaning) = short.or_else(|| text.split("\n\n").find_map(|b| b.split_once('\n').filter(|b| b.0.starts_with('[') && (b.0.ends_with(&format!("](/{folder})")) || b.0.strip_suffix("](/term)").is_some_and(|n| n[1..].replace(' ', "-") == folder.rsplit('/').next().unwrap()) || b.0.ends_with(')') && b.0[1..].split_once("](https://").is_some_and(|l| l.0.to_lowercase().replace(' ', "-") == folder.rsplit('/').next().unwrap()))).map(|b| unlinked(b.1.trim())))) else { continue };
         let name = folder.rsplit('/').next().unwrap().replace('-', "_");
         let block = code(&text);
-        if let Some(src) = block.as_deref() {
-            if plain(src) { rules.insert(name.clone(), read(src)); } else if numeric(src) { leaves.insert(name.clone(), src.to_string()); }
-        }
         pages.push(Page { folder: folder.into(), name, meaning, text, code: block });
+    }
+    let mut joined = BTreeSet::new();
+    for p in &pages {
+        if let Some(part) = requirements(&p.text.replace("  \n", "\n")) {
+            assert!(p.code.is_none(), "{} also has code", p.name);
+            joined.insert(p.name.clone());
+            rules.insert(p.name.clone(), part);
+        }
+        let Some(src) = p.code.as_deref() else { continue };
+        if plain(src) { rules.insert(p.name.clone(), read(src)); }
+        else if numeric(src) { leaves.insert(p.name.clone(), src.to_string()); }
     }
     let (macros, said) = keywords(&pages);
     // One rule is said once. The sentence counts, because a human and the program read the same words there.
@@ -332,6 +430,16 @@ fn main() {
         if next.is_empty() { next = open.iter().cloned().collect(); eprintln!("these words need each other: {}", next.join(", ")); }
         for w in next { open.remove(&w); order.push(w); }
     }
+    // A misspelling must not turn a dependency into a new input bit.
+    let mut available: BTreeSet<_> = leaves.keys().chain(said.keys()).cloned().collect();
+    for name in &order {
+        if joined.contains(name) {
+            for part in uses(&rules[name]) {
+                assert!(available.contains(&part), "{name} needs an earlier predicate named {part}");
+            }
+            available.insert(name.clone());
+        }
+    }
     let words = order.len().div_ceil(32).max(1);
     let all = rules.iter().map(|(w, p)| (git(&["hash-object", "--stdin"], w), if uses(p).is_empty() { read(&write(p)) } else { join("or", pair(word("not"), word(w)), read(&write(p))) })).collect();
     let all = whole(all, 0).expect("no statement");
@@ -346,8 +454,9 @@ fn main() {
     // The label of a rule is its own sentence, so a no can say what should have been true: the definition, or else the line that repeats the code.
     // Only if the page says nothing about the rule, the first line of the commit that last changed the code has to do.
     let label = |word: &String| {
-        if let Some(p) = pages.iter().find(|p| p.name == *word && said.contains_key(word)) { return p.meaning.clone() }
+        if let Some(p) = pages.iter().find(|p| p.name == *word && (said.contains_key(word) || joined.contains(word))) { return p.meaning.clone() }
         let Some((page, code)) = pages.iter().find(|p| p.name == *word).and_then(|p| Some((p, p.code.as_ref()?))) else { return String::new() };
+        if page.meaning.starts_with("Predicate ") && !page.text.contains(&format!("`{code}`")) { return page.meaning.clone() }
         page.text.lines().find(|l| l.contains(&format!("`{code}`"))).map(|l| unlinked(l.trim())).unwrap_or_else(|| git(&["log", "-1", "--full-history", "--diff-filter=AM", "--format=%s", &args[0], "--", &format!("{}/code", page.folder)], "").trim().to_string())
     };
     rust += &format!("#[allow(dead_code)] const LABELS: [&str; {}] = [{}];\n", order.len(), order.iter().map(|w| quoted(&label(w))).collect::<Vec<_>>().join(", "));
@@ -361,6 +470,8 @@ fn main() {
             wgsl += &format!("  {f}: f32,\n");
         }
         rust += "}\n";
+        rust += &format!("#[allow(dead_code)] impl World {{ fn words(&self) -> [u32; {}] {{ [{}] }} }}\n", fields.len(),
+            fields.iter().map(|f| format!("self.{f}.to_bits()")).collect::<Vec<_>>().join(", "));
         wgsl += "}\n";
     }
     for (name, src) in &leaves {

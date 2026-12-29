@@ -7,11 +7,11 @@
 [agent](/agent)  
     [Proposal](/proposal) that comes with the message and its age and a reason
 
-[permission](/permission)  
-    [Proposal](/proposal) that a principal answers with yes or no or with words of their own
-
 [value](/value)  
     [Proposal](/proposal) that won against things from all parts of a life because one measure compares them
+
+[permission](/permission)  
+    [Proposal](/proposal) that a principal answers with yes or no or with words of their own
 
 [message](/message)  
     [Reply](/reply) that leaves through the same way through which the message came

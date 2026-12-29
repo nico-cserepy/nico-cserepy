@@ -11,11 +11,11 @@
 [principal](/principal)  
     [Group](/group) without anything that a principal has already accepted
 
-[commit](/commit)  
-    [Event](/event) that brings the diff together with its reason
-
 [value](/value)  
     [Part](/part) of a version whose value people judge
+
+[commit](/commit)  
+    [Event](/event) that brings the diff together with its reason
 
 [same](/same)  
     [Group](/group) without a member if both versions have the same hash

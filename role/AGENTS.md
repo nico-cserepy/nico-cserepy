@@ -12,14 +12,14 @@
 [statement](/statement)  
     [Name](/name) that heads a section while the lines below it say who plays it and how
 
+[predicate](/predicate)  
+    [Predicate](/predicate) that says of a thing in an event whether it plays the role
+
 [limit](/limit)  
     [Limit](/limit) of one thing for each role in one event
 
 [agent](/agent)  
     [Step](/step) in which an agent splits an expression into events and looks for a known role before it offers a new one
-
-[predicate](/predicate)  
-    [Predicate](/predicate) that says of a thing in an event whether it plays the role
 
 [tree](/tree)  
     [Tree](/tree) in which a wide role divides into narrower ones so that a reader can take the best fit

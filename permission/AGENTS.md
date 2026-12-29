@@ -9,11 +9,11 @@
 [principal](/principal)  
     [Expression](/expression) of the principal who decides about the thing because silence is not a permission
 
-[order](/order)  
-    [Step](/step) that goes only outward because nobody can take back what somebody has read
-
 [predicate](/predicate)  
     [Predicate](/predicate) `public | shared | own` that asks about every reader and every part
+
+[order](/order)  
+    [Step](/step) that goes only outward because nobody can take back what somebody has read
 
 [reader](/reader)  
     [Expression](/expression) that names each reader who may read the thing

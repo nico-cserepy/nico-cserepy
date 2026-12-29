@@ -13,11 +13,11 @@
 [processor](/processor)  
     [Work](/work) for a graphics processor if it has very many equal parts
 
+[and](/and)  
+    [Work](/work) whose answers can also be joined in any order
+
 [atomic](/atomic)  
     [Work](/work) whose parts change one shared number only in steps that nobody sees half done
 
 [computer](/computer)  
     [Work](/work) for the main processor if its parts are few or if each one needs the one before it
-
-[and](/and)  
-    [Work](/work) whose answers can also be joined in any order

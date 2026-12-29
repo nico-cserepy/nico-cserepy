@@ -9,14 +9,14 @@
 [reader](/reader)  
     [Place](/place) that tells a reader which sense of a word to take
 
+[predicate](/predicate)  
+    [Place](/place) that the predicate `!path.contains('/')` keeps at the top of the dictionary
+
 [name](/name)  
     [Place](/place) in which a name stands for exactly one thing
 
 [definition](/definition)  
     [Dictionary](/dictionary) as a whole in the case of a definition
-
-[predicate](/predicate)  
-    [Place](/place) that the predicate `!path.contains('/')` keeps at the top of the dictionary
 
 [page](/page)  
     [Part](/part) of a page below one role

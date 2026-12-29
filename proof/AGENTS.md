@@ -8,14 +8,14 @@
 [reader](/reader)  
     [Row](/row) that takes long to find and only a short time to check
 
+[predicate](/predicate)  
+    [Row](/row) that shows that a predicate says yes about all things of a kind
+
 [definition](/definition)  
     [Row](/row) that shows only what the definitions of the words say
 
 [invariant](/invariant)  
     [Row](/row) that covers states which nobody ever saw
-
-[predicate](/predicate)  
-    [Row](/row) that shows that a predicate says yes about all things of a kind
 
 [build](/build)  
     [Row](/row) that a build checks before the program runs

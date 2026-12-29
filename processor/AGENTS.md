@@ -20,3 +20,7 @@
 
 [interface](/interface)  
     [Part](/part) that a program reaches only through an interface
+
+[graph](/graph)  
+    [Part](/part) that reads one bit for each word in the order given by the graph  
+    [Part](/part) that reads a third group of 32 bits as soon as a thing can have 65 names

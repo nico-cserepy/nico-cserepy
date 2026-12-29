@@ -8,6 +8,9 @@
 [computer](/computer)  
     [Processor](/processor) with its own memory if a graphics processor does the work beside it
 
+[predicate](/predicate)  
+    [Computer](/computer) that takes a step only if `safe && reliable` is true
+
 [name](/name)  
     [Computer](/computer) that answers only to its own name so that no page from outside can read it under a borrowed one
 
@@ -16,9 +19,6 @@
 
 [permission](/permission)  
     [Reader](/reader) who comes right after the principal and needs a permission to pass anything on
-
-[predicate](/predicate)  
-    [Computer](/computer) that takes a step only if `safe && reliable` is true
 
 [expression](/expression)  
     [Computer](/computer) that lets a principal say a thing only once

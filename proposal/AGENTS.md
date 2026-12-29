@@ -5,11 +5,11 @@
     [Act](/act) of putting something forth in English since the 17th century  
     [Expression](/expression) that asks somebody to marry
 
-[permission](/permission)  
-    [Step](/step) that needs a permission of its own because nobody can take it back
-
 [value](/value)  
     [Part](/part) of one row with all other proposals so that their values can be compared
+
+[permission](/permission)  
+    [Step](/step) that needs a permission of its own because nobody can take it back
 
 [page](/page)  
     [Page](/page) about one word if the dictionary changes

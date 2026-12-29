@@ -9,11 +9,15 @@
 [definition](/definition)  
     [Rule](/rule) that the other words do not already say together
 
+[predicate](/predicate)  
+    [Predicate](/predicate) wherever a yes or no is enough  
+    [Predicate](/predicate) that needs no code of its own when other predicates already decide the answer together
+
 [name](/name)  
     [Text](/text) that uses other pages by their names
 
-[predicate](/predicate)  
-    [Predicate](/predicate) wherever a yes or no is enough
+[processor](/processor)  
+    [Definition](/definition) whose test gives the same answer on the main processor and the graphics processor
 
 [statement](/statement)  
     [Statement](/statement) with the fewest signs that are enough
