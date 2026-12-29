@@ -1,0 +1,1 @@
+In WebGPU the device checks the text before a program can run a shader from the module
