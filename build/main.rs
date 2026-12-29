@@ -568,3 +568,63 @@ fn main() {
     }
     fs::write(format!("{place}/index.json"), format!("{{\"schemaVersion\":2,\"mediaType\":\"application/vnd.oci.image.index.v1+json\",\"manifests\":[{}]}}", all_manifests.join(","))).unwrap();
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn numbered_sections_are_not_words() {
+        let files = BTreeMap::from([
+            ("trial/1", "Step that tests a rule\n"),
+            ("step/1", "Act in a row"),
+            ("order/1", "Rule that puts one thing before another"),
+            ("trial/order/10", "Step at the end"),
+            ("trial/order/2", "Step after the first"),
+            ("trial/order/1", "Step at the start"),
+            ("trial/code/0", "x > y\n"),
+            ("trial/main.rs", "ignored"),
+            ("archive/cache/1", "ignored"),
+        ]);
+        let (all, words) = numbered(files.keys().copied(), |p| files[p].into());
+        assert_eq!(words.len(), 3);
+        let word = &words["trial"];
+        assert_eq!(word.code, "x > y");
+        assert_eq!(word.blocks["order"], ["Step at the start", "Step after the first", "Step at the end"]);
+        let rendered = page::write("trial", word, &all);
+        assert!(rendered.starts_with("[trial](/trial)  \n\u{a0}\u{a0}\u{a0}\u{a0}[Step](/step) that tests a rule"));
+        assert!(rendered.contains("[code](/code)"));
+        assert!(page::wrong("trial", word, &all).is_empty());
+    }
+
+    #[test]
+    fn outside_names_and_passages_keep_their_addresses() {
+        let files = BTreeMap::from([
+            ("product/1", "Thing that somebody makes"),
+            ("item/0", "Some Name https://example.org/"),
+            ("item/1", "Product that people use"),
+            ("item/product/1", "[Product](https://example.org/#use) for two people"),
+        ]);
+        let (all, words) = numbered(files.keys().copied(), |p| files[p].into());
+        let word = &words["item"];
+        assert!(page::wrong("item", word, &all).is_empty());
+        let rendered = page::write("item", word, &all);
+        assert!(rendered.starts_with("[Some Name](https://example.org/)"));
+        assert!(rendered.contains("[Product](https://example.org/#use) for two people"));
+    }
+
+    #[test]
+    fn requirements_survive_publication() {
+        for (sign, op) in [("and", "&"), ("or", "|")] {
+            let text = format!("[{sign}](/{sign})  \n    [Predicate](/predicate) that needs a yes from ready {sign} idle");
+            assert_eq!(write(&requirements(&text).unwrap()), format!("ready {op} idle"));
+        }
+        assert!(requirements("[or](/or)\n[Statement](/statement) about a choice").is_none());
+    }
+
+    #[test]
+    #[should_panic(expected = "invalid predicate list")]
+    fn wrong_join_fails() {
+        requirements("[and](/and)\n[Predicate](/predicate) that needs a yes from ready or idle");
+    }
+}
