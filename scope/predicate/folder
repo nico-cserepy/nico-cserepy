@@ -1,0 +1,1 @@
+The predicate `!path.contains('/')` checks whether a folder lies at the top of the dictionary
