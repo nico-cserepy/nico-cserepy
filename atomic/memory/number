@@ -1,0 +1,1 @@
+Two invocations can read the same number from shared memory and each add one before either writes
