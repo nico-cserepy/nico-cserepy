@@ -1,1 +1,1 @@
-In one example each message stays in the [group](https://quint.sh/posts/soup#:~:text=you%20keep%20every%20message%20ever%20sent%20in%20a%20single%20set) of sent messages, so later steps can find it even after the recipient reads it
+In Quint's example, a [group](https://quint.sh/posts/soup#:~:text=you%20keep%20every%20message%20ever%20sent%20in%20a%20single%20set) holds every sent message so the model can test whether enough senders agree
