@@ -1,1 +1,1 @@
-But if two parts read the same value from memory and each writes back one more, one of the two is lost
+If two parts read the same number from memory and each writes back one more, the number grows by only one

@@ -1,1 +1,1 @@
-An atomic step prevents this, because no part can see a change that is only half done
+Adding one in a single atomic step lets each part count its change without losing the other
