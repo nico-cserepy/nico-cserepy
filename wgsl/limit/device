@@ -1,1 +1,1 @@
-The [device](https://www.w3.org/TR/WGSL/#limits) sets a limit on how many invocations a workgroup can contain
+The [device](https://www.w3.org/TR/WGSL/#limits) sets a limit on the number of bytes a workgroup can share

@@ -1,1 +1,1 @@
-The [interface](https://www.w3.org/TR/WGSL/#resource-interface-of-a-shader) of the entry function includes resources used directly or through other functions, such as the inputs to compare
+The resource [interface](https://www.w3.org/TR/WGSL/#resource-interface-of-a-shader) of an entry point includes resources it uses directly or through functions it calls

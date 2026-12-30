@@ -1,1 +1,1 @@
-A helper function can add to the count but its [code](https://www.w3.org/TR/WGSL/#function-restriction) may never call the helper itself, even indirectly
+The [code](https://www.w3.org/TR/WGSL/#function-restriction) of a function may never call that function, even indirectly

@@ -1,1 +1,1 @@
-A barrier then marks the [place](https://www.w3.org/TR/WGSL/#sync-builtin-functions) where the workgroup waits before reading the final count
+A workgroup barrier marks the [place](https://www.w3.org/TR/WGSL/#sync-builtin-functions) where invocations wait for each other before reading a shared count

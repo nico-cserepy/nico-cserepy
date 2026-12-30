@@ -1,1 +1,1 @@
-The scope of the name for that count tells us which [part](https://www.w3.org/TR/WGSL/#declaration-and-scope) of the shader can use the name
+The scope of a name determines which [part](https://www.w3.org/TR/WGSL/#declaration-and-scope) of a shader can use it
