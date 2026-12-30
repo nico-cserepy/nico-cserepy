@@ -1,0 +1,1 @@
+Each descriptor gives the hash of some content and its size as a [number](https://github.com/opencontainers/image-spec/blob/main/descriptor.md#properties) of bytes

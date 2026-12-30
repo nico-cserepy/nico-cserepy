@@ -1,0 +1,1 @@
+An annotation adds a name and its [value](https://github.com/opencontainers/image-spec/blob/main/annotations.md#rules) to a manifest, an index or a descriptor

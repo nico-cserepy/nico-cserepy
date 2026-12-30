@@ -1,0 +1,1 @@
+The full names for title, date and source have a fixed meaning, so a [program](https://github.com/opencontainers/image-spec/blob/main/annotations.md#pre-defined-annotation-keys) that knows them can compare files

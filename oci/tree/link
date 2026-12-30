@@ -1,0 +1,1 @@
+An index in OCI names other objects by hash, as a tree in Git does, and each entry is a [link](https://github.com/opencontainers/image-spec/blob/main/image-index.md#image-index-property-descriptions) to one of them
