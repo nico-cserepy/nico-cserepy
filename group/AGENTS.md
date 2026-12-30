@@ -5,8 +5,8 @@ A group is a [part](/part) of the world made up of parts whose order does not ma
 3. The [definition](/definition) behind a [name](/name) can tell a reader which parts belong to the group.
 4. A [shader](/shader) sets the [number](/number) of runs in each workgroup to 64 with `@workgroup_size(64)`.
 5. In the last group a run has no [work](/work) if its [place](/place) falls beyond the last member.
-6. For example, a group can include everyone who played a given [role](/role) in any [event](/event).
-7. The term comes from a word for something round and meant figures together in paintings in the 1690s and related items by 1736.
+6. A group can include everyone who played a given [role](/role) in any [event](/event).
+7. The term goes back to the Italian word gruppo for a knot or a group.
 
 [code](/code)  
 ```rust
