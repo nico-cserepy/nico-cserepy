@@ -1,1 +1,1 @@
-Every computer builds the same queue by putting requests in a [row](https://lamport.org/pubs/pubs.html#:~:text=ability%20to%20totally%20order%20the%20input%20requests) by number and breaking ties by sender in a fixed order
+Computers can build the same queue by agreeing on one [row](https://lamport.org/pubs/pubs.html#:~:text=ability%20to%20totally%20order%20the%20input%20requests) of requests that puts each cause before its effects

@@ -1,1 +1,1 @@
-To prove that a condition always holds, Lamport favors a [proof](https://lamport.org/pubs/pubs.html#:~:text=one%20should%20always%20use%20state-based%20reasoning) that every step preserves the same invariant
+Lamport favors a [proof](https://lamport.org/pubs/pubs.html#:~:text=one%20should%20always%20use%20state-based%20reasoning) that each step of a concurrent program preserves an invariant

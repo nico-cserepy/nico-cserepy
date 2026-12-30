@@ -1,1 +1,1 @@
-His [rule](https://lamport.org/pubs/pubs.html#:~:text=use%20of%20timestamps%20to%20provide%20a%20total%20ordering) gives each event a number larger than those of all the events that could have influenced it
+Lamport's [rule](https://lamport.org/pubs/pubs.html#:~:text=use%20of%20timestamps%20to%20provide%20a%20total%20ordering) gives each event a number greater than the numbers of all events that could have influenced it
