@@ -1,1 +1,1 @@
-For example, a build can turn Rust code into WebAssembly that a browser can run
+A build can turn Rust code into WebAssembly that a browser can run
