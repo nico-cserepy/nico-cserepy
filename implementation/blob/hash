@@ -1,0 +1,1 @@
+Git and OCI each name a blob by a hash, but Git also counts its type and size, so their numbers differ
