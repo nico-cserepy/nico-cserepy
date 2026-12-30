@@ -1,1 +1,1 @@
-Each event carries a reference to the one before it, so the state keeps their whole order
+Each event after the first carries a reference to the one before it, so the state keeps their whole order
