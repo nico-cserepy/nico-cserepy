@@ -1,3 +1,9 @@
+↑ [group](/group)  
+↑ [part](/part)  
+↑ [sign](/sign)  
+↑ [word](/word)  
+**per**
+
 Per is a [word](/word) that tells a reader to divide one number by another before a comparison.
 
 1. In a [definition](/definition) the [keyword](/keyword) per lets the reader divide the two numbers by different numbers.
@@ -10,3 +16,7 @@ Per is a [word](/word) that tells a reader to divide one number by another befor
 [number another] $sign:tt (number $than:tt another) => [number another piece other] $sign (number * other $than another * piece)
 [number another] $sign:tt (another $than:tt number) => [number another piece other] $sign (another * piece $than number * other)
 ```
+
+Everything here that grew from it:
+
+1. English [priority](/priority)

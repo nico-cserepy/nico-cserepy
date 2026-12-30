@@ -1,3 +1,9 @@
+↑ [group](/group)  
+↑ [part](/part)  
+↑ [sign](/sign)  
+↑ [symbol](/symbol)  
+**bracket**
+
 A bracket is a [symbol](/symbol) that works with another to mark what a reader must take as one unit.
 
 1. A [language](/language) such as WGSL can require brackets in [code](/code) that mixes and with or.

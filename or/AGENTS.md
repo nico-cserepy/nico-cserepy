@@ -1,3 +1,9 @@
+↑ [group](/group)  
+↑ [part](/part)  
+↑ [sign](/sign)  
+↑ [word](/word)  
+**or**
+
 Or is a [word](/word) that joins two statements into one that is true exactly when at least one is true.
 
 1. A programming [language](/language) such as Rust or WGSL can use the [code](/code) `|` for or between two truth values.

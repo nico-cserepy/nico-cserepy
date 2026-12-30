@@ -1,3 +1,7 @@
+↑ [part](/part)  
+↑ [group](/group)  
+**matrix**
+
 A matrix is a [group](/group) in which one row and one column together select exactly one entry.
 
 1. Where a [column](/column) crosses a row, the entry can be a [number](/number) or a yes or no.

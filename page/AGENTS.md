@@ -1,10 +1,12 @@
-A page is a [resource](/resource) that a reader sees as one whole, with links to other pages.
+↑ [group](/group)  
+↑ [part](/part)  
+**page**  
+↓ Latin pangere
 
-1. An [agent](/agent) that is a computer reads `AGENTS.md`, and a [human](/human) reads the same page as `README.md`.
-2. The [build](/build) puts every part of the page in the [order](/order) that the source gives.
-3. All statements together are the [definition](/definition), and as a [group](/group) they have no order of their own.
-4. The folder `game` holds the file `game/type/act` because `game` is an [act](/act).
-5. The [name](/name) of a page can be the [word](/word) that it explains to the reader.
-6. There the second [part](/part) is the [role](/role), and the third one says who or what plays it.
-7. The first [statement](/statement) has one [link](/link), and every other one joins two pages and has two.
-8. The term once meant the [text](/text) on one side of a leaf in Latin and now also means what appears at one web address.
+A page is the [part](/part) of a text that a reader sees at once, on one sheet or at one web address.
+
+1. [latin](/latin): Pangere meant to fasten, and a pagina was a strip of papyrus fastened to others.
+2. Larger letters move the end of a page, while every [statement](/statement) of the [text](/text) stays the same.
+3. [deprecation](/deprecation): Where statements are kept for reference, [file](/file) is the better word, because it names them and their order and not what fits on a sheet.
+
+Kinds of **page**: [hub](/hub), [orphan](/orphan)

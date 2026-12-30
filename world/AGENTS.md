@@ -1,3 +1,7 @@
+↑ [part](/part)  
+↑ [group](/group)  
+**world**
+
 A world is a [group](/group) that includes everything within one scope.
 
 1. For a [component](/component) that world can include everything it needs and everything it offers through its [interface](/interface).

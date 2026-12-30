@@ -1,3 +1,7 @@
+↑ [part](/part)  
+↑ [group](/group)  
+**meme**
+
 A meme is a [group](/group) of two expressions with the same meaning.
 
 1. The [hash](/hash) of one [expression](/expression) can differ from that of the other even when both mean the same.

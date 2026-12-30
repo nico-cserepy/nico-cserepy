@@ -1,3 +1,12 @@
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [text](/text)  
+↑ [statement](/statement)  
+↑ [predicate](/predicate)  
+**exceed**  
+↓ Latin [cedere](/cedere) “going”
+
 Exceed is a [predicate](/predicate) that says yes when the second number is greater than the first.
 
 1. [latin](/latin): [Cedere](/cedere) meant to go, and excedere meant to go beyond.

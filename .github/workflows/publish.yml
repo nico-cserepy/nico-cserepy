@@ -26,6 +26,8 @@ jobs:
         working-directory: words
         run: |
           git show public:page/main.rs > ../page.rs
+          rustc --test --edition 2024 ../page.rs -o ../test
+          ../test
           rustc -O --edition 2024 ../page.rs -o ../page
           git fetch -q "https://github.com/$GITHUB_REPOSITORY_OWNER/$GITHUB_REPOSITORY_OWNER" main:copy
           export GIT_COMMITTER_NAME="$(git log -1 --format=%an public)" GIT_COMMITTER_EMAIL="$(git log -1 --format=%ae public)"

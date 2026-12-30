@@ -1,3 +1,12 @@
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [text](/text)  
+↑ [statement](/statement)  
+↑ [rule](/rule)  
+**automation**  
+↓ Indo-European [men](/men) “thinking”
+
 An automation is a [rule](/rule) that a host carries out under one permission without asking again.
 
 1. [indoeuropean](/indoeuropean): [Men](/men) meant to think, and the Greek automatos meant acting by its own will.

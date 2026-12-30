@@ -1,3 +1,8 @@
+↑ [group](/group)  
+↑ [part](/part)  
+↑ [place](/place)  
+**scope**
+
 A scope is a [place](/place) in which a word has one particular meaning for a reader.
 
 1. In a [program](/program) a [binding](/binding) can give a name another meaning until the inner scope ends.

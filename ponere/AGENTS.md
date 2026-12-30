@@ -1,1 +1,5 @@
 Ponere is a Latin [word](/word) for putting something in its place, still heard in component, position and repository.
+
+Everything here that grew from it:
+
+1. English [component](/component), by way of Latin com “together” and componens “assembling” and componentem “putting together” and componere “put together”

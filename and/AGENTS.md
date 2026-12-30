@@ -1,3 +1,9 @@
+↑ [group](/group)  
+↑ [part](/part)  
+↑ [sign](/sign)  
+↑ [word](/word)  
+**and**
+
 And is a [word](/word) that joins two statements into one that is true exactly when both are true.
 
 1. A [predicate](/predicate) that joins the statements says no as soon as one is false, whatever the [order](/order).

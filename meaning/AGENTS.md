@@ -1,3 +1,8 @@
+↑ [group](/group)  
+↑ [part](/part)  
+↑ [sign](/sign)  
+**meaning**
+
 A meaning is what a [sign](/sign) stands for to a reader in a particular context.
 
 1. One [expression](/expression) and another with the same meaning form a [meme](/meme).

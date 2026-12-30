@@ -1,3 +1,11 @@
+↑ [group](/group)  
+↑ [part](/part)  
+↑ [sign](/sign)  
+↑ [word](/word)  
+↑ [name](/name)  
+↑ [reference](/reference)  
+**link**
+
 A link is a [reference](/reference) that a reader can follow from one page to a resource.
 
 1. A link that names a [commit](/commit) in a [repository](/repository) still leads to the same version after later commits.

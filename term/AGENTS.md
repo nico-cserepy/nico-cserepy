@@ -1,3 +1,10 @@
+↑ [group](/group)  
+↑ [part](/part)  
+↑ [sign](/sign)  
+↑ [word](/word)  
+↑ [name](/name)  
+**term**
+
 A term is a [name](/name) with exactly one definition in the dictionary.
 
 1. A [definition](/definition) can replace that term in a [statement](/statement) without changing what it says.

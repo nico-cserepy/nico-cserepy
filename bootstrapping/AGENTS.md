@@ -1,3 +1,9 @@
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [work](/work)  
+**bootstrapping**
+
 Bootstrapping is [work](/work) that starts with very little and uses each result to produce the next.
 
 1. The first [definition](/definition) can explain a new [word](/word) in a language the human already knows.

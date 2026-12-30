@@ -1,3 +1,10 @@
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [text](/text)  
+↑ [program](/program)  
+**wgpu**
+
 [wgpu](https://wgpu.rs) is a Rust [program](/program) that lets other programs use WebGPU with or without a browser.
 
 1. Outside a browser, wgpu can reach the graphics [processor](/processor) through an [interface](https://wgpu.rs#:~:text=run%20natively%20on%20Vulkan) such as Vulkan, Metal or Direct3D.

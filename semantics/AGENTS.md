@@ -1,3 +1,9 @@
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [work](/work)  
+**semantics**
+
 Semantics is [work](/work) that asks what words mean and when a statement made of them is true.
 
 1. A [definition](/definition) turns a name into a term with one meaning, and a [dictionary](/dictionary) keeps one for each of its words.

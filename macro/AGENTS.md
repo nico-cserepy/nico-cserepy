@@ -1,3 +1,11 @@
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [text](/text)  
+↑ [statement](/statement)  
+↑ [rule](/rule)  
+**macro**
+
 A macro is a [rule](/rule) that a build uses to turn a short text into longer code.
 
 1. The [bracket](/bracket) around them keeps both together when the code becomes a [part](/part) of longer code.

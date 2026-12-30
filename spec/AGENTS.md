@@ -1,3 +1,9 @@
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [text](/text)  
+**spec**
+
 A spec is a [text](/text) that states exactly how a product must behave so others can build it.
 
 1. Each [definition](/definition) says how to read a [word](/word) throughout the spec.

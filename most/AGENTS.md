@@ -1,3 +1,11 @@
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [text](/text)  
+↑ [statement](/statement)  
+↑ [predicate](/predicate)  
+**most**
+
 Most is a [predicate](/predicate) that says yes when the first number is greater than the second.
 
 1. To use [exceed](/exceed) instead, put each number in the [place](/place) of the other.
