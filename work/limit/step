@@ -1,1 +1,1 @@
-But when each step needs the previous result, the slowest chain sets a lower limit on how long the work takes
+If each step needs the previous result, the sum of their times sets a lower limit on how long the work takes
