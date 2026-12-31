@@ -1,0 +1,1 @@
+UTF-8 turns a whole text into a [row](https://www.unicode.org/versions/latest/core-spec/chapter-2/#:~:text=without%20any%20loss%20of%20data) of bytes, which can be read as one number and turned back into the text
