@@ -12,4 +12,4 @@ A step is an [act](/act) that is one part of a longer row.
 3. A graphics [processor](/processor) can apply the same step to thousands of independent inputs in [parallel](/parallel).
 4. The term meant one footfall in Old English and a move towards a [goal](/goal) by the 1540s.
 
-Kinds of **step**: [ask](/ask), [atomic](/atomic), [build](/build), [compression](/compression), [lookup](/lookup), [publication](/publication), [pull](/pull), [reduction](/reduction), [result](/result), [triage](/triage)
+Kinds of **step**: [ask](/ask), [atomic](/atomic), [build](/build), [compression](/compression), [falsification](/falsification), [lookup](/lookup), [publication](/publication), [pull](/pull), [reduction](/reduction), [result](/result), [triage](/triage)
