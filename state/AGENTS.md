@@ -12,4 +12,4 @@ A state is a [group](/group) that contains all events up to a given time.
 5. A [statement](/statement) can be true in one state and false in the next, although its [text](/text) stays the same.
 6. If an event would break an [invariant](/invariant), a [predicate](/predicate) says no and the state stays as it is.
 
-Kinds of **state**: [counterfactual](/counterfactual), [goal](/goal), [unconscious](/unconscious)
+Kinds of **state**: [counterfactual](/counterfactual), [goal](/goal), [incredulity](/incredulity), [unconscious](/unconscious)

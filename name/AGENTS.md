@@ -11,4 +11,4 @@ A name is a [word](/word) that tells a reader exactly who or what is meant withi
 3. Two texts can have the same name if each one lies in a folder of its own, because the folder is the [scope](/scope).
 4. The name can stay while the text behind it changes, and then the [hash](/hash) tells one version from the other.
 
-Kinds of **name**: [address](/address), [reference](/reference), [tautonym](/tautonym), [term](/term)
+Kinds of **name**: [abstraction](/abstraction), [address](/address), [reference](/reference), [tautonym](/tautonym), [term](/term)
