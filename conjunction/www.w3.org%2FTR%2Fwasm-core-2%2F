@@ -1,0 +1,3 @@
+Return the bitwise conjunction of i1 and i2
+
+The authors of WebAssembly use our word. Bitwise says that each place is calculated for itself.

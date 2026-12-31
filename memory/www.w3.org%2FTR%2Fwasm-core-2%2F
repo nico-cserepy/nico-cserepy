@@ -1,0 +1,3 @@
+A linear memory is a contiguous, mutable array of raw bytes.
+
+In WebAssembly a memory is one long row of bytes, and a program finds each byte by its number. The bytes have no kind of their own. This is narrower than our page, where a name can lead to a value too. The row can also grow while the program runs.

@@ -1,0 +1,1 @@
+Values can come in with a call, but each [act](https://component-model.bytecodealliance.org/design/worlds.html#:~:text=The%20only%20ways%20a%20component%20can%20interact) outside needs a capability that the host has granted

@@ -1,0 +1,1 @@
+A processor for graphics calculates a whole row of them at once, because no content waits for another

@@ -1,0 +1,3 @@
+Return the result of shifting i1 left by k bits
+
+One line before, the spec defines k as the second number modulo 32. So a shift by 33 moves the bits by one place.

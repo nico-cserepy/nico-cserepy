@@ -1,0 +1,3 @@
+WGSL has types describing booleans and numbers (integers and floating point).
+
+Here a boolean has a type of its own. It is no number, so a shader has to turn it into one before it can write it into a buffer.

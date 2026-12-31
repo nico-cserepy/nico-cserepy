@@ -1,0 +1,1 @@
+A component is a [part](https://component-model.bytecodealliance.org/design/why-component-model.html#components) that interacts with other components only through imported and exported functions

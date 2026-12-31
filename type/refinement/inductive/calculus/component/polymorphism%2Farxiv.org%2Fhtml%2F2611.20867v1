@@ -1,0 +1,2 @@
+We isolate four features of practical refinement type systems (implicit subtyping, SMT-style unrefined equality, impredicative polymorphism, and non-standard inductive types) whose interaction is precisely what has caused soundness bugs in real systems, and we model their combination without simplifying any of them away.
+No existing formalization supports all four (Section 2.2).

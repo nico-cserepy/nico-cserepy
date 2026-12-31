@@ -1,0 +1,2 @@
+While most Lean functions can be reasoned about in Lean's type theory as well as compiled and run, definitions marked partial or unsafe cannot be meaningfully reasoned about.
+Partial functions are not required to demonstrate termination, and Lean does not attempt to do so.

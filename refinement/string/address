@@ -1,0 +1,1 @@
+An address is a string that passes such a predicate, so a program can refuse every other string at once

@@ -1,0 +1,1 @@
+As the name suggests, inductive types can be self-referential, but usually only in a way that permits structural recursion.

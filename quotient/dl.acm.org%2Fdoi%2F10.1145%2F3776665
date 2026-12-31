@@ -1,0 +1,3 @@
+Subtypes allow us to express predicates that must hold on construction, while quotient types allow us to express equations that must hold on elimination.
+
+Construction means that somebody makes a value, and elimination that somebody uses it. So a refinement is checked at the entrance and a quotient at the exit. A program that keeps both can neither take in a wrong string nor treat two equal ones differently.

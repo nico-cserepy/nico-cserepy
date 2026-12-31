@@ -37,6 +37,11 @@ jobs:
         env:
           KEY: ${{ secrets.KEY }}
           HOST: github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl
+      - name: look
+        working-directory: words
+        run: |
+          test "$(git rev-list --count main ^copy)" = 2
+          test "$(git rev-list --objects main ^copy | grep -cF .why)" = 0
       - name: push
         run: git -C words push "ssh://github.com/$GITHUB_REPOSITORY_OWNER/$GITHUB_REPOSITORY_OWNER" main:main
         env:

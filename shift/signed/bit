@@ -1,0 +1,1 @@
+A signed integer can fill the gap with its first bit, but the code here always fills it with zeros

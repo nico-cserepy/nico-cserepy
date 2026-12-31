@@ -1,0 +1,3 @@
+distinguished by their bit width N and by whether they are unsigned or signed
+
+This spec sorts integers by how many bits they have. So here a bit is a measure, and our sentence about a row of two bits is the smallest case of it.

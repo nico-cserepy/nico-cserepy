@@ -1,0 +1,1 @@
+Parametrically polymorphic definitions are uniform: they behave identically regardless of the type they are instantiated at.

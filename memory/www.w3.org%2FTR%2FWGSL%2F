@@ -1,0 +1,3 @@
+Each invocation has its own independent memory space in the form of variables in the private and function address spaces.
+
+In WGSL a memory consists of variables, and each variable has a type. Its size is fixed before the shader runs. What all invocations share stands in buffers instead. A buffer that holds one long row of u32 can play the memory of WebAssembly, with four bytes in each number.

@@ -1,0 +1,2 @@
+This restriction rules out unsound inductive type definitions, at the cost of also ruling out some unproblematic ones.
+The type Bad would make Lean inconsistent if it were not rejected:

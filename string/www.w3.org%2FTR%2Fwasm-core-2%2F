@@ -1,0 +1,3 @@
+immutable sequences of values occur to represent more complex data, such as text strings or other vectors
+
+The core of WebAssembly mentions strings only as rows of values. That is our definition with values in place of symbols.

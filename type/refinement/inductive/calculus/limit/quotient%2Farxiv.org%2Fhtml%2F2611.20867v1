@@ -1,0 +1,2 @@
+Partial correctness and quotient types would require a different model, in both cases because equality is unrefined.
+Quotient types (Hewer and Hutton, 2024) identify more elements than unrefined equality does, which contradicts Theorem 5.5.

@@ -1,0 +1,2 @@
+Our SMT encoding of functional extensionality is currently unsound and allows for a proof of False.
+The lemma_g_is_injective is clearly wrong: it says any two int -> int functions that are extensionally equal on nat arguments, are extensionally equal for int arguments.

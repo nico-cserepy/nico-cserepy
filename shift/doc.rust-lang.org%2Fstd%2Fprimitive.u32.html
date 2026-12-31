@@ -1,0 +1,3 @@
+Panic-free bitwise shift-left; yields self << mask(rhs)
+
+Panic is the word of Rust for a program that stops itself. The mask keeps the last five bits of the number of places, which is what a division by 32 leaves over.

@@ -1,0 +1,3 @@
+LLVM IR is meant to make compiler optimizations easy to implement
+
+IR is the language in the middle. The makers of WebAssembly explain here why they did not take it. It may change and may differ between processors, while a shared language has to stay the same.

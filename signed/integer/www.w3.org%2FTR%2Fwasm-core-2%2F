@@ -1,0 +1,3 @@
+There is no distinction between signed and unsigned integer types.
+
+WebAssembly keeps only the bits. A step that needs to know, such as a division, exists twice and says itself how it takes them. So the reader decides here, and the integer has no sign of its own.

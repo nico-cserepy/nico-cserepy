@@ -1,0 +1,2 @@
+We extend the model to positive and stratified inductive types, showing that both are consistent in the presence of impredicativity.
+More formally, given a natural number metric on the indices, the stratification predicate checks that all recursive occurrences of the inductive type in a type are indexed by terms that are strictly smaller than the indices of the type being defined.

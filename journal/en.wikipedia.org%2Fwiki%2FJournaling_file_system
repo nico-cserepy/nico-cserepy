@@ -1,0 +1,3 @@
+recording the goal of such changes in a data structure known as a "journal"
+
+A file system writes down what it is going to change before it changes it. After a crash it reads this and finishes the change or drops it. Ours does the same for an act outside of the computer, but it keeps every entry, while theirs writes over the old ones.

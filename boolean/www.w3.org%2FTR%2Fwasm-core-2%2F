@@ -1,0 +1,3 @@
+32-bit integers also serve as Booleans and as memory addresses.
+
+WebAssembly has no type for it. A comparison gives the integer 1 for yes and 0 for no, so a boolean has 32 bits there and only one of them says something.

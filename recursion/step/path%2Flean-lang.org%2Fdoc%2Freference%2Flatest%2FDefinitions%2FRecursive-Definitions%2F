@@ -1,0 +1,2 @@
+Because every type-correct use of a recursor is guaranteed to avoid infinite regress, this translation is evidence that the function terminates.
+Structurally recursive functions are those in which each recursive call is on a structurally smaller term than the argument.

@@ -1,0 +1,3 @@
+a bitwise rotation, also known as a circular shift, is a bitwise operation that shifts all bits of its operand
+
+The article adds that many languages have no sign for it, although nearly all processors have the instruction. WGSL is one of these languages.

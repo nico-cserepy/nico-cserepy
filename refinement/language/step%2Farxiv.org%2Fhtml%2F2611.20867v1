@@ -1,0 +1,1 @@
+A key aspect of refinement type systems is that refinements act as an annotation layer over an existing language: they enrich static checking while leaving the operational semantics unchanged.

@@ -1,0 +1,3 @@
+The type is the set of 32-bit signed integers.
+
+WGSL calls this type i32 and has another one, u32, without a sign. So the type decides, and a division reads its numbers as their type says. The bits and the way to write a minus are the same as in WebAssembly. A program can take the same bits as either type, so a translation loses no value.

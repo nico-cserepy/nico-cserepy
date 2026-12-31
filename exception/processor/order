@@ -1,0 +1,1 @@
+A processor can ask all rules about one event at once, so their order does not matter

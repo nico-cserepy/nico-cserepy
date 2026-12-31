@@ -1,0 +1,7 @@
+atom! {
+    facet: (a: u32, b: u32) -> u32,
+    rust: a | b,
+    wasm: i32.or,
+    wgsl: a | b,
+    case: 12, 10 => 14,
+}

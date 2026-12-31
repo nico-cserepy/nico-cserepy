@@ -1,0 +1,3 @@
+combining mappings across more than two concept schemes, skos:closeMatch is not declared to be a transitive property
+
+A scheme is a list of concepts that somebody made for their own use. The spec lets people connect the concepts of two lists. It has one kind of link for concepts that are the same and one for those that are only close. The close ones may not be joined into a chain, because small differences would add up. Our concept is a class in a mind, and theirs is the entry in a list that stands for it.

@@ -1,0 +1,3 @@
+A fork is a separate repository with its own settings and collaboration space
+
+GitHub uses the word as we do, and it keeps a link back to the first repository. In Git alone there is no such link, and only the shared commits show where a copy came from.

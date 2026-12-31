@@ -1,0 +1,3 @@
+refinements are either written in a separate specification language or treated as second-class annotations
+
+The authors put them into the types of Scala itself, so nobody has to keep two languages in mind. We go one step further in the same direction: the sentence of the dictionary is the predicate, and the program is made from it.

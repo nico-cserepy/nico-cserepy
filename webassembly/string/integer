@@ -1,0 +1,1 @@
+An interface can offer a string, and inside the component it becomes one [integer](https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md#flattening) for its address and one for its length

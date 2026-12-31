@@ -1,0 +1,1 @@
+The spec of WGSL refuses a program that already says a shift by 32, so the facet takes this number only during a run

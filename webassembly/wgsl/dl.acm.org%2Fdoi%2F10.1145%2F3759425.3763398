@@ -1,0 +1,3 @@
+framing the translation from WebAssembly Text (WAT) to WGSL as a fine-tuning task for small language models
+
+The author sees a wide gap between the two languages: a stack on one side and a structured program on the other. So the paper lets a language model learn the translation from examples. Such a model can be wrong. A translation by fixed rules can be checked instead, and the types leave room for it.

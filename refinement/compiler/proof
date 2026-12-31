@@ -1,0 +1,1 @@
+A compiler can look for a proof that a program never breaks the predicate, whatever input comes

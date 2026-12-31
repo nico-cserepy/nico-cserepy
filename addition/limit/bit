@@ -1,0 +1,1 @@
+Each of the 32 places holds one bit, so the limit is 4294967295, and after it the count starts again at zero

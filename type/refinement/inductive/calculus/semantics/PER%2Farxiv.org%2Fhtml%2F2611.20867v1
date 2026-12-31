@@ -1,0 +1,4 @@
+A central feature of our model is that every type is equipped with two semantics:
+The refined semantics, which interprets types as PERs over 𝒟 and respects refinements.
+The unrefined semantics, which interprets types as CUPERs over 𝒟, ignoring refinements.
+The two semantics will be related by inclusion: the refined interpretation of each type will be included in its unrefined interpretation.

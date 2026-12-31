@@ -1,0 +1,3 @@
+Addition. Component-wise when T is a vector
+
+T is the type of the two numbers, and a vector is a short row of them. For integers another line of the spec says that too large a sum is taken modulo the number of patterns, so it starts again at zero as well.

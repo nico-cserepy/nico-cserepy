@@ -1,0 +1,3 @@
+Each machine architecture would require just one compiler back end, and each programming language would require one compiler front end
+
+UNCOL was the first plan for such a language, from 1958. A front end reads one language and a back end writes for one processor, so their numbers add up and do not multiply.

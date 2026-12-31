@@ -1,0 +1,1 @@
+As in a [nerve](https://component-model.bytecodealliance.org/design/worlds.html#:~:text=The%20only%20ways%20a%20component%20can%20interact), a message comes in by one way and goes out by another, because exports and imports stay apart

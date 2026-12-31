@@ -1,0 +1,14 @@
+atom! {
+    facet: (a: u32, b: u32) -> u32,
+    rust: a.wrapping_shl(b),
+    wasm: i32.shl,
+    wgsl: a << b,
+    case: 1, 33 => 2,
+}
+atom! {
+    facet: (a: u32, b: u32) -> u32,
+    rust: a.wrapping_shr(b),
+    wasm: i32.shr_u,
+    wgsl: a >> b,
+    case: 2147483648, 33 => 1073741824,
+}

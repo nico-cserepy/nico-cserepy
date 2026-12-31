@@ -1,1 +1,1 @@
-So only a file whose type is named for it may leave, and any other type stops the whole step
+So a file leaves only if its type, its name and its text fit a fixed form, and any other one stops the whole step

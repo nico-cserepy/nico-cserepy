@@ -1,0 +1,7 @@
+atom! {
+    facet: (a: u32, b: u32) -> u32,
+    rust: a.rotate_left(b),
+    wasm: i32.rotl,
+    wgsl: (a << b) | (a >> (32 - b)),
+    case: 2147483649, 1 => 3,
+}

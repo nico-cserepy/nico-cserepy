@@ -1,0 +1,1 @@
+The inconsistency arises from the interaction between unrefined equality and subtyping: in a typed setting, equality is indexed by type and extensionality can be formulated so as to be harmless; with unrefined equality, the same axiom has greater force and Vazou and Greenberg (2022) showed that admitting it leads to a proof of false.

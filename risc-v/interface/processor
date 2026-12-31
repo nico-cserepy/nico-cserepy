@@ -1,0 +1,1 @@
+It fixes only the interface, so each maker can build the [processor](https://docs.riscv.org/reference/isa/unpriv/intro.html#:~:text=software-visible%20interface) behind it in another way

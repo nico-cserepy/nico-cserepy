@@ -1,0 +1,3 @@
+Shift e1 left, inserting zero bits at the least significant positions
+
+The number of places counts modulo 32 here too. But if it stands in the text as a constant of 32 or more, the shader is refused before it runs, so a constant lies outside of the facet.

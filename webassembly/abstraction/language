@@ -1,0 +1,1 @@
+It is an abstraction of a processor, so compilers can translate many a [language](https://webassembly.org/getting-started/developers-guide/) into it

@@ -1,0 +1,1 @@
+Each 64 bytes of a content change the number in 64 steps, and each step uses the seven small functions below

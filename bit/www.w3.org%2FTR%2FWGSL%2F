@@ -1,0 +1,3 @@
+An 8-bit byte is the most basic unit of host-shareable memory.
+
+Eight bits are the smallest piece that has an address here. But the language has no number of eight bits, so a program has to cut one out of a larger number.

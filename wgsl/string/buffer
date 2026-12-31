@@ -1,0 +1,1 @@
+It has no type for a string, so a program hands its symbols over as numbers in a [buffer](https://www.w3.org/TR/WGSL/#host-shareable-types)

@@ -1,0 +1,3 @@
+integers are interpreted by respective operations as either unsigned or signed in two’s complement representation
+
+An integer is only a row of bits here until a step reads it. The two kinds have 32 and 64 bits, and the larger one has no equal in WGSL.

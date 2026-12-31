@@ -1,0 +1,3 @@
+We use refinement type inference to synthesize logical and string constraints that represent regular parsing operations
+
+Many programs take a string apart without saying anywhere which strings they accept. The authors read the program and find the rule by themselves, as a refinement of the string. So such a rule need not be written by hand if a program already behaves by it.

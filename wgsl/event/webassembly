@@ -1,0 +1,1 @@
+The event of dividing an integer by zero gives a number here, while it stops a program of [WebAssembly](https://www.w3.org/TR/wasm-core-2/#trap)

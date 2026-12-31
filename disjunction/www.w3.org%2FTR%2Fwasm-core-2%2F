@@ -1,0 +1,3 @@
+Return the bitwise disjunction of i1 and i2
+
+The authors of WebAssembly use our word here too. In daily speech or can mean one of the two but not both. Here both is allowed.

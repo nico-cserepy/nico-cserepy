@@ -1,0 +1,3 @@
+A key difficulty to wider adoption of quotient types lies in the significant burden of proof-obligations that arises from their use.
+
+Each step on a quotient needs a proof that it treats all members of a class alike. The authors let a program find it. With a facet that a program can run, a trial on many strings finds most mistakes without a proof, but it does not replace one.

@@ -1,0 +1,3 @@
+WGSL does not have a concrete 64-bit integer type.
+
+An integer of WebAssembly can have 64 bits, and here it needs two numbers of 32. The word concrete matters, because the language counts with 64 bits before a shader runs.
