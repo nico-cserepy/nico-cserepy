@@ -8,3 +8,5 @@
 6. [statement](/statement): [Statement](/statement) that is true only if every part is true.
 7. term: [Thing](/thing) with a trunk and also its wood in Old English under the name treow.
 8. term: [Row](/row) of parents and children that somebody draws in English since about 1300.
+
+Kinds of **tree**: [composite](/composite)

@@ -11,3 +11,5 @@ A goal is a [state](/state) a principal wants to reach by a given time, with a t
 4. An [invariant](/invariant) must hold at every [step](/step) while a goal may first be met at the last one.
 5. When two goals compete for the same time, [priority](/priority) decides which gets the [work](/work) first.
 6. After a principal reaches one goal, their [telos](/telos) can still guide the next [act](/act).
+
+Kinds of **goal**: [why](/why)

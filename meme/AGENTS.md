@@ -15,4 +15,4 @@ A meme is a directed edge that a principal draws from one string to another, so 
 9. The [hash](/hash) of one [expression](/expression) can differ from that of the other even when both mean the same.
 10. A new [symbol](/symbol) in either [text](/text) can change its meaning and break the meme.
 
-Kinds of **meme**: [natural language snark](/natural-language-snark)
+Kinds of **meme**: [archetype](/archetype), [natural language snark](/natural-language-snark)

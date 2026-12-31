@@ -129,10 +129,13 @@ pub fn simple(line: &str) -> bool {
     let text: String = line.split('`').step_by(2).collect();
     line.split(' ').count() <= 25 && text.chars().all(|c| c.is_alphanumeric() || " '-,".contains(c))
 }
+/// The name of a word that the dictionary defines itself is one word. Each longer one that the principal has approved stands here.
+const APPROVED: [&str; 5] = ["archetype-system", "controlled-natural-language", "impedance-mismatch", "internal-representation", "natural-language-snark"];
+fn single(name: &str) -> bool { !name.contains('-') || APPROVED.contains(&name) }
 /// Everything that keeps a page from being a page.
 pub fn wrong(name: &str, word: &Word, all: &Library) -> Vec<String> {
     let mut found = vec![];
-    if word.thing.is_none() && name.contains('-') { found.push(format!("{name} is a term with more than one word")) }
+    if word.thing.is_none() && !single(name) { found.push(format!("{name} is a term with more than one word")) }
     let meaning = word.meaning.join(" ");
     if entity(&meaning, all).is_none_or(|e| e.2 == name) { found.push(format!("{name} is not defined by another term: {meaning}")) }
     for block in word.blocks.keys().filter(|b| !all.words.contains(*b) || all.outside.contains_key(*b)) { found.push(format!("{name} has a section that is no term: {block}")) }
@@ -527,6 +530,13 @@ mod tests {
         run(&["rev-parse", "refs/heads/draft"], "")
     }
     fn publish(commit: &str) -> Result<String, String> { make(&["make", commit, "refs/heads/main", "file (#2)", "copy"].map(String::from)) }
+
+    #[test]
+    fn only_an_approved_name_has_two_words() {
+        assert!(single("archetype"));
+        assert!(APPROVED.iter().all(|name| single(name)));
+        assert!(!single("archetype-row"));
+    }
 
     #[test]
     fn a_broken_message_still_tells_the_order() {

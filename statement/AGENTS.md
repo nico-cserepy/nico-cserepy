@@ -15,4 +15,4 @@ A statement is a [text](/text) whose words together are either true or false abo
 6. A [diff](/diff) can show a [principal](/principal) the change to that one line.
 7. The [message](/message) of the [commit](/commit) explains the change so the principal can judge the claim on its own.
 
-Kinds of **statement**: [attestation](/attestation), [compliment](/compliment), [invariant](/invariant), [predicate](/predicate), [rule](/rule)
+Kinds of **statement**: [attestation](/attestation), [compliment](/compliment), [Incompleteness theorem](/incompleteness-theorem), [invariant](/invariant), [predicate](/predicate), [rule](/rule), [Yoneda lemma](/yoneda-lemma)
