@@ -1,0 +1,1 @@
+The order needs only a set in a set, as in `{a, {a, b}}`, where the string that stands in both comes first
