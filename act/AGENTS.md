@@ -11,4 +11,4 @@ An act is an [event](/event) that a human or a computer brings about.
 2. When a [human](/human) asks a computer to save a file, the computer takes the [role](/role) of doer.
 3. A [principal](/principal) can count an agent's act as their own if they gave [permission](/permission) for it.
 
-Kinds of **act**: [capability](/capability), [search](/search), [signal](/signal), [step](/step)
+Kinds of **act**: [capability](/capability), [compliance](/compliance), [search](/search), [signal](/signal), [step](/step)

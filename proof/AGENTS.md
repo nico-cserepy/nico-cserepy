@@ -13,3 +13,5 @@ A proof is a [row](/row) of steps that lets even a doubting reader check that a 
 5. For the whole [group](/group), a [predicate](/predicate) must say yes for every name.
 6. A [reader](/reader) can check the [work](/work) without having to discover the proof again.
 7. A [build](/build) can even check a proof written in [code](/code) before the program runs.
+
+Kinds of **proof**: [SNARK](/snark)
