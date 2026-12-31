@@ -1,0 +1,1 @@
+When a, b and c differ, so do `{a,{b,c}}` and `{{a,b},c}`, and the tree of each result still shows every step
