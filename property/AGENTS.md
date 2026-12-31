@@ -8,4 +8,4 @@ A property is what the same question asks about each part of a group.
 2. In a [table](/table) one [column](/column) can give the value of that property for each row.
 3. A [predicate](/predicate) can test a property with a yes or no answer.
 
-Kinds of **property**: [awareness](/awareness)
+Kinds of **property**: [awareness](/awareness), [wisdom](/wisdom)

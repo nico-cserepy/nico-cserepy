@@ -15,4 +15,4 @@ A value is a [number](/number) that says how much closer something brings a prin
 5. Even a true [statement](/statement) adds nothing if it changes neither what a [reader](/reader) knows nor what they do.
 6. An [agent](/agent) can only estimate the gain until the principal gives [feedback](/feedback).
 
-Kinds of **value**: [incentive](/incentive)
+Kinds of **value**: [incentive](/incentive), [intelligence](/intelligence)
