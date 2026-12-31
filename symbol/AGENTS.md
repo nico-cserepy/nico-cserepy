@@ -9,4 +9,4 @@ A symbol is the smallest [sign](/sign) of a written language, and its readers ag
 2. A single symbol says little, but a [row](/row) of them can be the [name](/name) of any part of the world.
 3. A computer keeps each symbol of a text as a [number](/number), and a [spec](/spec) says which one stands for which symbol.
 
-Kinds of **symbol**: [bracket](/bracket), [capital](/capital)
+Kinds of **symbol**: [bit](/bit), [bracket](/bracket), [capital](/capital), [instruction](/instruction)

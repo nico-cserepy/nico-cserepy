@@ -1,9 +1,12 @@
-↑ process  
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [process](/process)  
 **deprivation**  
 ↓ de  
 and ↓ Latin [privus](/privus) “what is one's own”
 
-Deprivation is a process that takes one way to receive or send messages after another from a system.
+Deprivation is a [process](/process) that takes one way to receive or send messages after another from a system.
 
 1. prefix: De made the word stronger here and meant entirely.
 2. [latin](/latin): [Privus](/privus) meant one's own, and privare meant to take from somebody what was theirs.

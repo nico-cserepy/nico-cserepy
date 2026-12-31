@@ -14,4 +14,4 @@ A rule is a [statement](/statement) that says what must be true of everything it
 4. An [invariant](/invariant) requires the rule to hold in every reachable [state](/state).
 5. A [computer](/computer) can use [code](/code) to check the rule for one row of a table at a time.
 
-Kinds of **rule**: [automation](/automation), [binding](/binding), [deprecation](/deprecation), [macro](/macro), [order](/order), [sampler](/sampler)
+Kinds of **rule**: [automation](/automation), [binding](/binding), [deprecation](/deprecation), [extensionality](/extensionality), [macro](/macro), [order](/order), [sampler](/sampler)

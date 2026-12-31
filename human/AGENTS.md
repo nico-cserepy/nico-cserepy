@@ -7,4 +7,4 @@ A human is an organism classified as Homo sapiens.
 2. A [computer](/computer) can read for a human in the [role](/role) of an agent.
 3. The human [principal](/principal) can give [permission](/permission) directly to that agent.
 
-Kinds of **human**: [David Hume](/david-hume), [Leslie Lamport](/leslie-lamport)
+Kinds of **human**: [Noam Chomsky](/Noam_Chomsky), [David Hume](/david-hume), [Leslie Lamport](/leslie-lamport)

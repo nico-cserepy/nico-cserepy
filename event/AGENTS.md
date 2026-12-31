@@ -11,4 +11,4 @@ An event is a [change](/change) that occurs at one time and becomes a part of th
 4. Every [role](/role) is a [place](/place) in the event that somebody or something fills.
 5. The term comes from the Latin for coming out and first meant a [result](/result) in English.
 
-Kinds of **event**: [act](/act), [impression](/impression), [invocation](/invocation), [surprise](/surprise)
+Kinds of **event**: [act](/act), [exception](/exception), [impression](/impression), [invocation](/invocation), [surprise](/surprise)

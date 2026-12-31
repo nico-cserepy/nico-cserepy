@@ -1,12 +1,19 @@
-[Number](/number) that a fixed rule calculates from a content so that the same content always has the same number.
+↑ [group](/group)  
+↑ [part](/part)  
+↑ [sign](/sign)  
+↑ [word](/word)  
+↑ [number](/number)  
+**hash**  
+↓ French hacher
 
-1. [code](/code): [Step](/step) that repeats seven small functions 64 times for every 64 bytes.
-2. [name](/name): [Name](/name) that nobody has to choose.
-3. [Work](/work) that a graphics [processor](/processor) does fast because many contents do not wait for each other.
-4. [same](/same): [Number](/number) that two different contents could share although nobody has found such a pair.
-5. term: [Act](/act) of chopping in French under the name hacher.
-6. term: [Row](/row) of chopped pieces of meat in English since the 17th century.
-7. term: [Number](/number) for a content in computing at the latest since 1979.
+A hash is a [number](/number) that a fixed rule calculates from a content so that the same content always has the same number.
+
+1. french: Hacher meant to chop up, and a hash was a stew of small pieces of meat before it was a number.
+2. It is a [name](/name) that no [principal](/principal) has to choose, because the content alone decides it.
+3. Two hashes that are the [same](/same) are no [proof](/proof) that the contents are, but for SHA-256 nobody has found a counterexample.
+4. Each 64 bytes of a content change the [number](/number) in 64 steps, and each [step](/step) uses the seven small functions below.
+5. SHA-256 needs only six kinds of [instruction](/instruction), from the addition to the [rotation](/rotation), and nothing else that calculates.
+6. A [processor](/processor) for graphics calculates a whole [row](/row) of them at once, because no content waits for another.
 
 [code](/code)  
 ```rust
@@ -18,3 +25,5 @@ fn late(x: u32) -> u32 { return (turn(x, 17) ^ turn(x, 19) ^ (x >> 10)); }
 fn upper(x: u32) -> u32 { return (turn(x, 2) ^ turn(x, 13) ^ turn(x, 22)); }
 fn lower(x: u32) -> u32 { return (turn(x, 6) ^ turn(x, 11) ^ turn(x, 25)); }
 ```
+
+Where others use it together with another word: [definition/hash](/definition/hash)

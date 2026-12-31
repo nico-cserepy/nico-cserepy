@@ -1,10 +1,10 @@
 ↑ [part](/part)  
 ↑ [group](/group)  
 ↑ [language](/language)  
-**controlled natural language**  
+**controlled-natural-language**  
 ↓ Latin rota
 
-A controlled natural [language](/language) is a language that takes part of a natural one and sets rules for its words, meanings and sentences.
+A controlled-natural-language is a [language](/language) that takes part of a natural one and sets rules for its words, meanings and sentences.
 
 1. [latin](/latin): Rota meant a wheel, rotulus a small roll, and a contrarotulus was a second roll against which accounts were checked.
 2. A standard can set the rules for a whole [group](/group), but then every member has to accept and learn them.

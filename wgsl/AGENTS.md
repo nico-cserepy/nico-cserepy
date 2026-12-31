@@ -20,3 +20,10 @@
 13. Each invocation can add to a shared count in one [atomic](/atomic) [step](https://www.w3.org/TR/WGSL/#atomic-builtin-functions) without losing another invocation's update.
 14. A workgroup [barrier](/barrier) marks the [place](https://www.w3.org/TR/WGSL/#sync-builtin-functions) where invocations wait for each other before reading a shared count.
 15. Every invocation in a workgroup must join the [act](https://www.w3.org/TR/WGSL/#uniformity) of waiting at a barrier to preserve the [invariant](/invariant) of uniform control flow.
+16. The type of each [integer](/integer) says whether it is [signed](https://www.w3.org/TR/WGSL/#integer-types), and each has 32 bits.
+17. A [float](/float) has at most 32 bits, and not one [bit](https://www.w3.org/TR/WGSL/#floating-point-types) more.
+18. The [result](/result) of a comparison is a [boolean](https://www.w3.org/TR/WGSL/#comparison-expr) and no number.
+19. It has no type for a [string](/string), so a program hands its symbols over as numbers in a [buffer](https://www.w3.org/TR/WGSL/#host-shareable-types).
+20. The [event](/event) of dividing an integer by zero gives a number here, while it stops a program of [WebAssembly](https://www.w3.org/TR/wasm-core-2/#trap).
+
+Where others use it together with another word: [webassembly/wgsl](/webassembly/wgsl)

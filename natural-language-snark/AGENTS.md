@@ -1,9 +1,9 @@
 ↑ edge  
 ↑ [meme](/meme)  
-**natural language snark**  
+**natural-language-snark**  
 ↓ Latin arguere
 
-A natural language SNARK is a [meme](/meme) that joins a short string to a whole argument, so any reader can check it without asking back.
+A natural-language-SNARK is a [meme](/meme) that joins a short string to a whole argument, so any reader can check it without asking back.
 
 1. [latin](/latin): Arguere meant to make clear, and argumentum named the reasons that support a statement.
 2. The short string can be a [hash](/hash), because in practice it fits only one [file](/file), however long the argument is.

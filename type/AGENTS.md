@@ -12,3 +12,7 @@ A type is a [group](/group) whose parts all satisfy one predicate and allow the 
 5. So the first [statement](/statement) on a dictionary [page](/page) needs only one link, and the file name keeps the role as `type`.
 6. A [number](/number) of type `u32` is a whole quantity stored in 32 bits with zero as its lower [limit](/limit).
 7. For a sum too large for that type, one [processor](/processor) can disagree with another if each follows a different [rule](/rule) for overflow.
+
+Where others use it together with another word: [string/type](/string/type)
+
+Words that begin with **type** as their widest part: [inductive refinement type](/type/refinement/inductive), [CIRT](/type/refinement/inductive/calculus)

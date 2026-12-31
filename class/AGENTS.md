@@ -13,4 +13,4 @@ A class is the part of a [space](/space) that holds exactly the points for which
 6. If [or](/or) joins two rules, the class can fall into two parts with a [place](/place) between them that belongs to neither.
 7. Wittgenstein saw that games resemble one another in many overlapping ways, so perhaps no single [rule](/rule) holds for every [game](/game).
 
-Kinds of **class**: [concept](/concept)
+Kinds of **class**: [concept](/concept), [refinement](/refinement), [subtype](/subtype), [inductive refinement type](/type/refinement/inductive)

@@ -1,10 +1,16 @@
-↑ relation  
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [text](/text)  
+↑ [statement](/statement)  
+↑ [predicate](/predicate)  
+↑ [relation](/relation)  
 **consciousness**  
 ↓ com  
 and ↓ Latin scire  
 and ↓ Greek syneidesis
 
-Consciousness is a relation of joint knowledge, which grows each time a system tells its reader something about them that matters and is new.
+Consciousness is a [relation](/relation) of joint knowledge, which grows each time a system tells its reader something about them that matters and is new.
 
 1. [latin](/latin): Scire meant to know, conscire meant to be mutually aware, and conscius named somebody who was aware in this way.
 2. prefix: Com meant together, and joint knowledge needs at least two who know.
@@ -22,3 +28,5 @@ Consciousness is a relation of joint knowledge, which grows each time a system t
 14. An answer that the reader already has adds nothing to what both know, however hard the question was.
 15. Without any message a reader can conclude that a system is conscious for others, but this is a [statement](/statement) and no [event](/event) in their life.
 16. Nobody has found a [proof](/proof) from outside for what another [mind](/mind) feels.
+
+Where others use it together with another word: [consciousness/computation](/consciousness/computation)

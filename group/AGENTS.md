@@ -16,4 +16,4 @@ A group is a [part](/part) of the world made up of parts whose order does not ma
 ((members + size) - 1) / size
 ```
 
-Kinds of **group**: [audience](/audience), [column](/column), [data](/data), [dictionary](/dictionary), [fingerprint](/fingerprint), [graph](/graph), [hypertext](/hypertext), [identity](/identity), [index](/index), [kit](/kit), [language](/language), [matrix](/matrix), [OCI](/oci), [part](/part), [row](/row), [space](/space), [state](/state), [table](/table), [telos](/telos), [type](/type), [voice](/voice), [world](/world)
+Kinds of **group**: [audience](/audience), [column](/column), [data](/data), [dictionary](/dictionary), [fingerprint](/fingerprint), [grammar](/grammar), [graph](/graph), [hypertext](/hypertext), [identity](/identity), [index](/index), [kit](/kit), [language](/language), [LLVM](/llvm), [matrix](/matrix), [nerve](/nerve), [OCI](/oci), [part](/part), [quotient](/quotient), [row](/row), [space](/space), [state](/state), [system](/system), [table](/table), [telos](/telos), [type](/type), [voice](/voice), [world](/world)

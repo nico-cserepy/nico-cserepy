@@ -11,4 +11,4 @@ A language is a [group](/group) of words and symbols with shared rules for how t
 5. A [build](/build) can translate a whole [text](/text) into another language.
 6. A build can turn Rust [code](/code) into WebAssembly that a browser can run.
 
-Kinds of **language**: [controlled natural language](/controlled-natural-language), [dialect](/dialect), [english](/english), [greek](/greek), [indoeuropean](/indoeuropean), [latin](/latin), [pidgin](/pidgin), [Quint](/quint), [Rust](/rust), [WGSL](/wgsl)
+Kinds of **language**: [calculus](/calculus), [controlled-natural-language](/controlled-natural-language), [dialect](/dialect), [english](/english), [greek](/greek), [indoeuropean](/indoeuropean), [latin](/latin), [pidgin](/pidgin), [Quint](/quint), [Rust](/rust), [WGSL](/wgsl)

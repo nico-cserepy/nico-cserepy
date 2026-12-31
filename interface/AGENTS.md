@@ -11,3 +11,5 @@ An interface is a [place](/place) where two parts meet under rules for what each
 4. One [rule](/rule) can say which [message](/message) each part may send first.
 5. A [principal](/principal) can choose an interface that lets one [program](/program) work with several devices.
 6. WebGPU lets a program use a graphics [processor](/processor) through the interface of a [device](/device).
+
+Kinds of **interface**: [facet](/facet)

@@ -146,6 +146,18 @@ This step writes two files for the upload. `key` opens the public repository, an
 
 This is GitHub's public key, which everybody may know. Only the real GitHub has the private key that belongs to it, so the computer notices if another one pretends to be GitHub. Without the line, `host` would be empty. Then the computer would have to know GitHub's key from elsewhere, or the upload would stop.
 
+# Look
+
+```yaml
+      - name: look
+        working-directory: words
+        run: |
+          test "$(git rev-list --count main ^copy)" = 2
+          test "$(git rev-list --objects main ^copy | grep -cF .why)" = 0
+```
+
+The program has looked at everything already. These two lines ask Git once more without it. Exactly two new commits may leave, one with the sentences and one with the pages, and no name in them may hold `.why`. If one of the counts is another one, the job stops and sends nothing.
+
 # Push
 
 ```yaml

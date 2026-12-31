@@ -1,8 +1,14 @@
-↑ relation  
+↑ [part](/part)  
+↑ [group](/group)  
+↑ [row](/row)  
+↑ [text](/text)  
+↑ [statement](/statement)  
+↑ [predicate](/predicate)  
+↑ [relation](/relation)  
 **polysemy**  
 ↓ Greek sema
 
-Polysemy is a relation that joins one word to several meanings at the same time.
+Polysemy is a [relation](/relation) that joins one word to several meanings at the same time.
 
 1. [greek](/greek): Sema meant a sign, and polysemos, with polys for many, meant having many meanings.
 2. Homonyms are another case, because each of them is a [word](/word) of its own, and their [etymology](/etymology) often leads to different roots.

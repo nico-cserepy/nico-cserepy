@@ -16,4 +16,4 @@ A predicate is a [statement](/statement) that turns every input into a yes or a 
 5. [indoeuropean](/indoeuropean): [Deik](/deik) meant to show or declare and gave Latin both dicare and dicere, the verb behind dictionary.
 6. [latin](/latin): [Dicare](/dicare) meant to proclaim, and a praedicatum was what someone said about a subject.
 
-Kinds of **predicate**: [boundary](/boundary), [equal](/equal), [exceed](/exceed), [most](/most), [same](/same)
+Kinds of **predicate**: [boundary](/boundary), [equal](/equal), [equality](/equality), [exceed](/exceed), [most](/most), [relation](/relation), [PER](/relation/equivalence/partial), [same](/same)
